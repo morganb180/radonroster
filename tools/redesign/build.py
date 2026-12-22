@@ -658,7 +658,7 @@ def build_home():
 
 
 # ---------------------------------------------------------------- listing pages (county + city)
-def listing(path, *, crumbs, h1, place, firm_ids, local_ids, stat, faq_items, related, quote_q, county_slug, pct=None, copy="", direct=None):
+def listing(path, *, crumbs, h1, place, firm_ids, local_ids, stat, faq_items, related, quote_q, county_slug, pct=None, copy="", direct=None, extra=""):
     firms = sort_firms(dedupe(firm_ids))
     local = {f["id"] for f in dedupe(local_ids)}
     n = len(firms)
@@ -731,7 +731,7 @@ def listing(path, *, crumbs, h1, place, firm_ids, local_ids, stat, faq_items, re
 <div class="side">{ask_card(f"Get quotes in {place}", "Tell us what you need. We connect you with up to 3 certified pros nearby and show you who. They contact you directly.", quote_q)}</div>
 </div>
 {radband}
-{('<section class="band" id="hiring"><div class="wrap lcopy">' + copy + '</div></section>') if copy else ''}
+{extra}{('<section class="band" id="hiring"><div class="wrap lcopy">' + copy + '</div></section>') if copy else ''}
 <section class="band"><div class="wrap">{related}</div></section>
 <section class="band"><div class="wrap"><div class="sec-h"><h2>Answers</h2></div>{faq(faq_items)}</div></section>
 <section class="band"><div class="wrap">{how_it_works()}</div></section>
@@ -805,11 +805,132 @@ def build_cities():
         rel.append(related_links("Nearby", [(f"/pa/county/{c['county_slug']}/", f"{c['county']} County")] + [(f"/pa/city/{k}/", CITIES[k]["name"]) for k in others]))
         local = firms_based_in(c["name"], c.get("county_slug"))
         direct = testing_direct_answer(f"{c['name']}, PA", local, c.get("pct"), c.get("tests"))
+        faq_items = [(q, e(a)) for q, a in c.get("faq", [])]
+        extra = ""
+        if slug in CITY_QUERY_PAGES:
+            qq, qa, extra, _md = city_query_answer(slug, c)
+            faq_items = faq_items + [(qq + "?", e(qa))]
         listing(path, crumbs=crumbs, h1=f"Radon testing & mitigation in {c['name']}, PA", place=c["name"],
-                firm_ids=c["firms"], local_ids=c["firms"], stat=stat, faq_items=[(q, e(a)) for q, a in c.get("faq", [])],
+                firm_ids=c["firms"], local_ids=c["firms"], stat=stat, faq_items=faq_items,
                 related='<div style="display:grid;gap:40px">' + "".join(rel) + "</div>",
                 quote_q=f"/quotes/?county={c['county_slug']}", county_slug=c["county_slug"], pct=c.get("pct"), copy=local_copy("city", slug),
-                direct=direct)
+                direct=direct, extra=extra)
+
+
+# ---------------------------------------------------------------- city query answer blocks (Dec 2026)
+# Answer-first block for the query "radon testing in <city>, pa" on city pages that already get
+# impressions for it. Data-driven: only PA DEP test figures, DEP certification counts and
+# certification rules already on the site. Placed below the radon data and firm list so the
+# listing order and the header direct answer stay as they are.
+CITY_QUERY_PAGES = ("elizabethtown-pa", "ephrata-pa", "hershey-pa", "lancaster-pa")
+CH240 = "https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf"
+
+
+def _faq_answer(c, prefix):
+    for q, a in c.get("faq", []):
+        if q.startswith(prefix):
+            return a
+    return ""
+
+
+def city_query_answer(slug, c):
+    '''Return (question, plain answer, html block, md block) for one city.'''
+    name, cty, cslug = c["name"], c["county"], c["county_slug"]
+    county = COUNTIES.get(cslug, {})
+    local = firms_based_in(name, cslug)
+    n_local, _, n_local_fix = local_counts(local)
+    firms_txt = _faq_answer(c, "Which DEP-certified radon firms")
+    m_cty = re.search(r"(\d+) more elsewhere in " + re.escape(cty) + r" County", firms_txt)
+    m_nb = re.search(r"(\d+) mitigation firms in neighboring counties", firms_txt)
+    n_cty_more = int(m_cty.group(1)) if m_cty else None
+    n_nb = int(m_nb.group(1)) if m_nb else None
+    cost_txt = _faq_answer(c, "How much does radon mitigation cost")
+    pct, tests, median = c.get("pct"), c.get("tests"), c.get("median")
+    cpct = county.get("pct")
+
+    q = f"Radon testing in {name}, PA"
+    a = (f"Test the lowest lived-in level of your {name} home, and hire a PA DEP-certified tester if you want a professional test. ")
+    if pct is not None and tests:
+        a += f"In PA DEP's records, {pct:.0f}% of {tests:,} basement tests in {name} were at or above EPA's 4 pCi/L action level"
+        a += f" (median {median} pCi/L)" if median is not None else ""
+        if cpct is not None:
+            a += f", compared with {cpct:.0f}% across {cty} County and 37% statewide"
+        a += ". "
+    a += "EPA recommends fixing a home at 4 pCi/L or higher. "
+    a += "We connect you with up to 3 certified firms, and they contact you directly."
+
+    if n_local == 1:
+        loc = f"1 PA DEP-certified radon firm lists a business address in {name}"
+        loc += ", and it installs mitigation systems." if n_local_fix else "."
+    elif n_local == 0:
+        loc = f"No PA DEP-certified radon firm lists a business address in {name}."
+    else:
+        loc = f"{n_local} PA DEP-certified radon firms list a business address in {name}"
+        loc += f", and {n_local_fix} of them install mitigation systems." if n_local_fix else "."
+    if n_cty_more is not None:
+        loc += f" Radon Roster lists {n_cty_more} more elsewhere in {cty} County"
+        loc += f" and {n_nb} mitigation firms in neighboring counties." if n_nb is not None else "."
+    cert = ("Pennsylvania requires anyone who tests for radon, installs mitigation systems or analyzes radon samples "
+            "for the public to be certified by PA DEP and to show a current DEP photo ID card on request. "
+            "Every pro listed here comes from DEP's certification lists, with the certification number shown.")
+    steps = ["Ask for the DEP cert ID and match it to the listing.",
+             "Get at least two written quotes for mitigation if your result is high.",
+             "Retest after any mitigation system is installed."]
+    quote = f"/quotes/?county={cslug}"
+
+    facts = []
+    if pct is not None:
+        facts.append(("Basement tests at or above 4 pCi/L", f"{name}: {pct:.0f}%" + (f" · {cty} County: {cpct:.0f}%" if cpct is not None else "") + " · Pennsylvania: 37%"))
+    if median is not None:
+        facts.append(("Median result", f"{median} pCi/L"))
+    if tests:
+        facts.append(("Tests on record", f"{tests:,}"))
+    facts_html = "".join(f"<li><strong>{e(k)}:</strong> {e(v)}</li>" for k, v in facts)
+    html_block = f'''<section class="band" id="radon-testing-in-city"><div class="wrap lcopy">
+<h2 id="radon-testing-{e(slug)}">{e(q)}</h2>
+<p><strong>{e(a)}</strong></p>
+<ul>{facts_html}</ul>
+<h3>Who does radon testing in {e(name)}?</h3>
+<p>{e(loc)} Certified pros often travel, so ask whether a firm covers your street.</p>
+<h3>Does a radon tester in Pennsylvania have to be certified?</h3>
+<p>{e(cert)} You can check a firm in the <a href="{e(DEP_DIR)}" rel="noopener">PA DEP Radon Services Directory</a> (<a href="{CH240}" rel="noopener">25 Pa. Code Chapter 240</a>).</p>
+<h3>What should I check before hiring?</h3>
+<ul>{"".join(f"<li>{e(x)}</li>" for x in steps)}</ul>
+{f"<p>{e(cost_txt)}</p>" if cost_txt else ""}
+<p><a class="btn" href="{e(quote)}">Get free quotes</a></p>
+<p>Tell us what you need. We connect you with up to 3 certified firms near {e(name)}, and they contact you directly. Learn more about <a href="/radon-testing-pennsylvania/">radon testing in Pennsylvania</a>, <a href="/free-radon-test-kit-pennsylvania/">free test kits</a> or the <a href="/pa/city/{e(slug)}/radon-guide/">{e(name)} radon hiring guide</a>.</p>
+<p class="srcs">Sources: <a href="{e(DEP_TESTS)}" rel="noopener">PA DEP Radon Test Results</a> · <a href="{e(EPA_ACTION)}" rel="noopener">EPA action level</a> · PA DEP certification lists dated 10/01/2026</p>
+</div></section>'''
+    md = [f"## {q}", "", a, ""]
+    md += [f"- **{k}:** {v}" for k, v in facts]
+    md += ["", f"### Who does radon testing in {name}?", "", loc + " Certified pros often travel, so ask whether a firm covers your street.", "",
+           "### Does a radon tester in Pennsylvania have to be certified?", "",
+           cert + f" You can check a firm in the [PA DEP Radon Services Directory]({DEP_DIR}) ([25 Pa. Code Chapter 240]({CH240})).", "",
+           "### What should I check before hiring?", ""] + [f"- {x}" for x in steps] + [""]
+    if cost_txt:
+        md += [cost_txt, ""]
+    md += [f"[Get free quotes](https://radonroster.com{quote})", "",
+           f"Tell us what you need. We connect you with up to 3 certified firms near {name}, and they contact you directly. Learn more about [radon testing in Pennsylvania](https://radonroster.com/radon-testing-pennsylvania/), [free test kits](https://radonroster.com/free-radon-test-kit-pennsylvania/) or the [{name} radon hiring guide](https://radonroster.com/pa/city/{slug}/radon-guide/).", "",
+           f"Sources: [PA DEP Radon Test Results]({DEP_TESTS}) · [EPA action level]({EPA_ACTION}) · PA DEP certification lists dated 10/01/2026", ""]
+    return q, a, html_block, "\n".join(md)
+
+
+def write_city_query_md():
+    for slug in CITY_QUERY_PAGES:
+        c = CITIES.get(slug)
+        path = P("pa", "city", f"{slug}.md")
+        if not c or not os.path.exists(path):
+            continue
+        q, a, _h, md = city_query_answer(slug, c)
+        s = read(path)
+        s = re.sub(r"\n## " + re.escape(q) + r"\n.*?(?=\n## |\Z)", "\n", s, flags=re.S)
+        anchor = "\n## Which cities near"
+        i = s.find(anchor)
+        if i < 0:
+            s = s.rstrip("\n") + "\n\n" + md
+        else:
+            s = s[:i] + "\n" + md + s[i:]
+        write(path, s)
 
 
 # ---------------------------------------------------------------- firm pages
@@ -986,4 +1107,5 @@ def reshell():
 if __name__ == "__main__":
     build_home(); build_quotes(); build_counties(); build_cities(); build_firms()
     n = reshell()
+    write_city_query_md()
     print(f"built home, quotes, {len(COUNTIES)} counties, {len(CITIES)} cities, {len(FIRMS)} firms; new shell on {n} other pages")

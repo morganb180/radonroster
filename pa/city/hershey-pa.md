@@ -537,6 +537,38 @@ Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Curre
 
 **Want firms to contact you?**One request to Hershey mitigators[Request quotes](https://radonroster.com/quotes/?city=hershey)
 
+
+
+## Radon testing in Hershey, PA
+
+Test the lowest lived-in level of your Hershey home, and hire a PA DEP-certified tester if you want a professional test. In PA DEP's records, 41% of 8,814 basement tests in Hershey were at or above EPA's 4 pCi/L action level (median 2.8 pCi/L), compared with 51% across Dauphin County and 37% statewide. EPA recommends fixing a home at 4 pCi/L or higher. We connect you with up to 3 certified firms, and they contact you directly.
+
+- **Basement tests at or above 4 pCi/L:** Hershey: 41% · Dauphin County: 51% · Pennsylvania: 37%
+- **Median result:** 2.8 pCi/L
+- **Tests on record:** 8,814
+
+### Who does radon testing in Hershey?
+
+1 PA DEP-certified radon firm lists a business address in Hershey. Radon Roster lists 8 more elsewhere in Dauphin County and 13 mitigation firms in neighboring counties. Certified pros often travel, so ask whether a firm covers your street.
+
+### Does a radon tester in Pennsylvania have to be certified?
+
+Pennsylvania requires anyone who tests for radon, installs mitigation systems or analyzes radon samples for the public to be certified by PA DEP and to show a current DEP photo ID card on request. Every pro listed here comes from DEP's certification lists, with the certification number shown. You can check a firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)).
+
+### What should I check before hiring?
+
+- Ask for the DEP cert ID and match it to the listing.
+- Get at least two written quotes for mitigation if your result is high.
+- Retest after any mitigation system is installed.
+
+We don't have Hershey-specific price data. PA DEP says most radon mitigation systems typically cost $800-$1,200. Get written quotes from DEP-certified mitigators.
+
+[Get free quotes](https://radonroster.com/quotes/?county=dauphin)
+
+Tell us what you need. We connect you with up to 3 certified firms near Hershey, and they contact you directly. Learn more about [radon testing in Pennsylvania](https://radonroster.com/radon-testing-pennsylvania/), [free test kits](https://radonroster.com/free-radon-test-kit-pennsylvania/) or the [Hershey radon hiring guide](https://radonroster.com/pa/city/hershey-pa/radon-guide/).
+
+Sources: [PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) · [EPA action level](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) · PA DEP certification lists dated 10/01/2026
+
 ## Which cities near Hershey have radon pages?
 
 [Camp Hill](https://radonroster.com/pa/city/camp-hill-pa/) · [Harrisburg](https://radonroster.com/pa/city/harrisburg-pa/) · [Lancaster](https://radonroster.com/pa/city/lancaster-pa/) · [Mechanicsburg](https://radonroster.com/pa/city/mechanicsburg-pa/) · [York](https://radonroster.com/pa/city/york-pa/)

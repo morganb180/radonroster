@@ -185,6 +185,38 @@ We don't have Elizabethtown-specific price data. PA DEP says most radon mitigati
 
 More guides: [Elizabethtown radon hiring guide](https://radonroster.com/pa/city/elizabethtown-pa/radon-guide/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/) · [Free test kits](https://radonroster.com/free-radon-test-kit-pennsylvania/) · [Mitigation in PA](https://radonroster.com/radon-mitigation-pennsylvania/) · [What is radon?](https://radonroster.com/what-is-radon/)
 
+
+
+## Radon testing in Elizabethtown, PA
+
+Test the lowest lived-in level of your Elizabethtown home, and hire a PA DEP-certified tester if you want a professional test. In PA DEP's records, 50% of 6,382 basement tests in Elizabethtown were at or above EPA's 4 pCi/L action level (median 3.9 pCi/L), compared with 55% across Lancaster County and 37% statewide. EPA recommends fixing a home at 4 pCi/L or higher. We connect you with up to 3 certified firms, and they contact you directly.
+
+- **Basement tests at or above 4 pCi/L:** Elizabethtown: 50% · Lancaster County: 55% · Pennsylvania: 37%
+- **Median result:** 3.9 pCi/L
+- **Tests on record:** 6,382
+
+### Who does radon testing in Elizabethtown?
+
+1 PA DEP-certified radon firm lists a business address in Elizabethtown. Radon Roster lists 8 more elsewhere in Lancaster County and 16 mitigation firms in neighboring counties. Certified pros often travel, so ask whether a firm covers your street.
+
+### Does a radon tester in Pennsylvania have to be certified?
+
+Pennsylvania requires anyone who tests for radon, installs mitigation systems or analyzes radon samples for the public to be certified by PA DEP and to show a current DEP photo ID card on request. Every pro listed here comes from DEP's certification lists, with the certification number shown. You can check a firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)).
+
+### What should I check before hiring?
+
+- Ask for the DEP cert ID and match it to the listing.
+- Get at least two written quotes for mitigation if your result is high.
+- Retest after any mitigation system is installed.
+
+We don't have Elizabethtown-specific price data. PA DEP says most radon mitigation systems typically cost $800-$1,200. Get written quotes from DEP-certified mitigators.
+
+[Get free quotes](https://radonroster.com/quotes/?county=lancaster)
+
+Tell us what you need. We connect you with up to 3 certified firms near Elizabethtown, and they contact you directly. Learn more about [radon testing in Pennsylvania](https://radonroster.com/radon-testing-pennsylvania/), [free test kits](https://radonroster.com/free-radon-test-kit-pennsylvania/) or the [Elizabethtown radon hiring guide](https://radonroster.com/pa/city/elizabethtown-pa/radon-guide/).
+
+Sources: [PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) · [EPA action level](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) · PA DEP certification lists dated 10/01/2026
+
 ## Which cities near Elizabethtown have radon pages?
 
 [Columbia](https://radonroster.com/pa/city/columbia-pa/) · [Ephrata](https://radonroster.com/pa/city/ephrata-pa/) · [Downingtown](https://radonroster.com/pa/city/downingtown-pa/) · [Hanover](https://radonroster.com/pa/city/hanover-pa/) · [Lebanon](https://radonroster.com/pa/city/lebanon-pa/) · [Lancaster](https://radonroster.com/pa/city/lancaster-pa/)
