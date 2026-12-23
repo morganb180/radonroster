@@ -933,6 +933,147 @@ def write_city_query_md():
         write(path, s)
 
 
+# ---------------------------------------------------------------- guide upgrades (2026-12-23)
+SITE = "https://radonroster.com"
+UPGRADE_DATE = "2026-12-23"
+FIRM_GUIDE_LINKS = [
+    ("/testing-vs-mitigation/", "Testing vs. mitigation", "Which one you need, and in what order"),
+    ("/radon-mitigation-cost/", "Radon mitigation cost", "What PA homeowners pay, and what drives the price"),
+    ("/free-radon-test-kit-pennsylvania/", "Free radon test kits in PA", "Who qualifies and how to order"),
+    ("/guides/", "All radon guides", "Testing, mitigation, costs and selling a home"),
+]
+
+
+def firm_guide_links():
+    """Compact in-body guide links on firm pages, under the firm details and beside the quote card."""
+    lis = "".join(
+        f'<li style="margin:0"><a class="link" href="{u}" style="display:block;padding:10px 0;min-height:44px">'
+        f'<b>{e(t)}</b><br><span class="mute" style="font-size:.88rem">{e(d)}</span></a></li>'
+        for u, t, d in FIRM_GUIDE_LINKS)
+    return (f'<section class="fsec" id="helpful-guides"><h2>Helpful homeowner guides</h2>'
+            f'<ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0 24px">{lis}</ul></section>')
+
+
+TVM_FAQ = [
+    ("What is the difference between radon testing and radon mitigation?",
+     "A radon test measures your home's radon level in pCi/L. Mitigation lowers the radon level after a test confirms it is 4 pCi/L or higher, usually by installing an active soil depressurization system: a pipe and fan pull soil gas from under the foundation and vent it above the roof."),
+    ("When should I move from testing to mitigation?",
+     "EPA recommends fixing your home if radon is 4 pCi/L or higher, and considering a fix between 2 and 4 pCi/L. PA DEP says that if a result is above 4 pCi/L you should consider a second test. If the result is 4-8 pCi/L, you can do a long-term (365-day) test or another short-term test, and if it is still 4 pCi/L or higher, take corrective action."),
+    ("Should I start with a short-term or a long-term radon test?",
+     "Start with a short-term test, as PA DEP recommends. A short-term test runs for at least 48 hours, and PA DEP says most kits take 2 to 4 days. A long-term test runs for more than 90 days and shows your year-round average, so it is useful to confirm a result near the 4 pCi/L action level."),
+    ("Can I test my own home, or should I hire a certified tester?",
+     "You can test your own home with a kit analyzed by a DEP-certified lab. PA DEP advises hiring a DEP-certified tester when you are buying or selling a home, or if you are not comfortable placing and retrieving the device yourself. In Pennsylvania, testers, mitigators and labs serving the public must hold PA DEP certification and show a current DEP photo ID on request."),
+    ("What happens after a radon mitigation system is installed?",
+     "PA DEP says installing a radon reduction system should take less than a day. After the system has run for at least 24 hours, the installer should do a follow-up test to confirm radon levels dropped. The fan should run all the time, and PA DEP says to retest every two years, preferably in the basement during the heating season."),
+    ("How do I find a certified radon pro in Pennsylvania?",
+     "Every listing on Radon Roster comes from PA DEP's certified lists and shows the firm's DEP certification number, which you can check with PA DEP. Tell us what you need and we connect you with up to 3 certified firms. They contact you directly."),
+]
+
+
+def _ld(obj):
+    return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False) + "</script>"
+
+
+def _drop_ld(h, pred):
+    def keep(m):
+        try:
+            d = json.loads(m.group(1))
+        except Exception:
+            return m.group(0)
+        return "" if isinstance(d, dict) and pred(d) else m.group(0)
+    return re.sub(r'<script type="application/ld\+json">(.*?)</script>', keep, h, flags=re.S)
+
+
+def upgrade_guides_index():
+    """/guides/: add CollectionPage + ItemList + BreadcrumbList JSON-LD built from the guide links on the page."""
+    path = P("guides", "index.html")
+    s = read(path)
+    m = re.search(r"<main[^>]*>(.*?)</main>", s, re.S)
+    inner = m.group(1)
+    items, seen = [], set()
+    for u, title in re.findall(r"<a class='card' href='([^']+)'><h2[^>]*>(.*?)</h2>", inner):
+        items.append((u, html.unescape(strip_tags(title))))
+        seen.add(u)
+    for u, title in re.findall(r"<li><a href='(/pa/city/[^']+/radon-guide/)'>(.*?)</a></li>", inner):
+        if u not in seen:
+            items.append((u, html.unescape(strip_tags(title)) + " radon hiring guide"))
+    url = SITE + "/guides/"
+    title = html.unescape(re.search(r"<title>(.*?)</title>", s, re.S).group(1))
+    desc = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', s).group(1))
+    graph = {"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "@id": url + "#collection", "url": url, "name": title, "description": desc,
+         "inLanguage": "en-US", "isPartOf": {"@type": "WebSite", "@id": SITE + "/#website", "name": "Radon Roster", "url": SITE + "/"},
+         "breadcrumb": {"@id": url + "#breadcrumb"}, "mainEntity": {"@id": url + "#guides"}},
+        {"@type": "ItemList", "@id": url + "#guides", "name": "Radon guides for Pennsylvania homeowners", "numberOfItems": len(items),
+         "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "url": SITE + u} for i, (u, n) in enumerate(items)]},
+        {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Radon Roster", "item": SITE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Guides", "item": url}]},
+    ]}
+    h, body = s[: s.find("<body")], s[s.find("<body"):]
+    h = _drop_ld(h, lambda d: "@graph" in d or d.get("@type") in ("CollectionPage", "ItemList", "BreadcrumbList"))
+    h = h.replace("</head>", _ld(graph) + "</head>")
+    write(path, h + body)
+    return len(items)
+
+
+def upgrade_testing_vs_mitigation():
+    """/testing-vs-mitigation/: homeowner FAQ (visible) + matching FAQPage JSON-LD, and the same FAQ in the .md twin."""
+    path = P("testing-vs-mitigation", "index.html")
+    s = read(path)
+    faq_html = ('<h2 id="frequently-asked-questions">Frequently asked questions</h2>'
+                + "".join(f"<details class='faq'><summary><strong>{e(q)}</strong></summary><p>{e(a)}</p></details>" for q, a in TVM_FAQ))
+    # remove a previously injected FAQ, then insert before the closing county-search button paragraph
+    s = re.sub(r'<h2 id="frequently-asked-questions">Frequently asked questions</h2>(?:<details class=\'faq\'>.*?</details>)+', "", s, flags=re.S)
+    anchor = '<p><a class="btn" href="/pa/counties/">Find certified pros by county</a></p>'
+    assert anchor in s
+    s = s.replace(anchor, faq_html + anchor, 1)
+    s = s.replace('<li><a href="#frequently-asked-questions">Frequently asked questions</a></li>', "")
+    s = s.replace('</ol></nav>', '<li><a href="#frequently-asked-questions">Frequently asked questions</a></li></ol></nav>', 1)
+    h, body = s[: s.find("<body")], s[s.find("<body"):]
+    h = _drop_ld(h, lambda d: d.get("@type") == "FAQPage")
+    h = h.replace("</head>", faq_jsonld(TVM_FAQ) + "</head>")
+    h = re.sub(r'("dateModified":\s*")[0-9-]+(")', r"\g<1>" + UPGRADE_DATE + r"\g<2>", h)
+    write(path, h + body)
+
+    md_path = P("testing-vs-mitigation.md")
+    md = read(md_path)
+    md = re.sub(r"\n## Frequently asked questions\n.*?(?=\n\[Find certified pros by county\])", "\n", md, flags=re.S)
+    block = "\n## Frequently asked questions\n\n" + "".join(f"### {q}\n\n{a}\n\n" for q, a in TVM_FAQ)
+    a2 = "\n[Find certified pros by county]"
+    assert a2 in md
+    md = md.replace(a2, block.rstrip("\n") + "\n" + a2, 1)
+    write(md_path, md)
+
+
+def update_sitemap_lastmod():
+    path = P("sitemap.xml")
+    s = read(path)
+    urls = [SITE + "/guides/", SITE + "/testing-vs-mitigation/"] + [f"{SITE}/pa/firms/{f['slug']}/" for f in FIRMS.values()]
+    for u in urls:
+        s = re.sub(r"(<loc>" + re.escape(u) + r"</loc><lastmod>)[0-9-]+(</lastmod>)", r"\g<1>" + UPGRADE_DATE + r"\g<2>", s)
+    write(path, s)
+
+
+def update_llms():
+    note_tvm = ": testing measures radon and mitigation lowers it; when to fix; plus a homeowner FAQ on test types, confirming a high result, certified pros and what happens after mitigation"
+    note_guides = ": index of Radon Roster's radon guides for Pennsylvania homeowners, including testing, mitigation, costs, free test kits, real estate disclosure and local city hiring guides"
+    for name in ("llms.txt", "llms-full.txt"):
+        path = P(name)
+        s = read(path)
+        for u, note in ((SITE + "/testing-vs-mitigation/", note_tvm), (SITE + "/guides/", note_guides)):
+            s = re.sub(r"(\n- \[[^\]]+\]\(" + re.escape(u) + r"\))(?::[^\n]*)?\n", lambda m: m.group(1) + note + "\n", s, count=1)
+        write(path, s)
+
+
+def upgrade_guides():
+    n = upgrade_guides_index()
+    upgrade_testing_vs_mitigation()
+    update_sitemap_lastmod()
+    update_llms()
+    return n
+
+
 # ---------------------------------------------------------------- firm pages
 def person_name(n):
     if "," in n:
@@ -978,6 +1119,7 @@ def build_firms():
             kv += f'<dt>County</dt><dd><a class="link" href="/pa/county/{f["county_slug"]}/">{e(f["county"])} County</a></dd>'
         sections.append(f'<section class="fsec"><h2>Location</h2><dl class="kv">{kv}</dl></section>')
         sections.append(f'<section class="fsec"><div class="own"><p><b>Is this your business?</b> Add your website, service area and photos for free.</p><a class="btn quiet" href="/claim-listing/?firm={fid}">Claim this listing</a></div></section>')
+        sections.append(firm_guide_links())
 
         more = ""
         if f.get("county"):
@@ -1108,4 +1250,5 @@ if __name__ == "__main__":
     build_home(); build_quotes(); build_counties(); build_cities(); build_firms()
     n = reshell()
     write_city_query_md()
-    print(f"built home, quotes, {len(COUNTIES)} counties, {len(CITIES)} cities, {len(FIRMS)} firms; new shell on {n} other pages")
+    ng = upgrade_guides()
+    print(f"built home, quotes, {len(COUNTIES)} counties, {len(CITIES)} cities, {len(FIRMS)} firms; new shell on {n} other pages; guides index JSON-LD lists {ng} guides")

@@ -13,9 +13,9 @@ Radon Roster is for Pennsylvania homeowners, buyers, sellers, landlords and real
 - [Out-of-state firms certified in PA](https://radonroster.com/pa/out-of-state/)
 
 ## Guides
-- [All radon guides](https://radonroster.com/guides/)
+- [All radon guides](https://radonroster.com/guides/): index of Radon Roster's radon guides for Pennsylvania homeowners, including testing, mitigation, costs, free test kits, real estate disclosure and local city hiring guides
 - [What is radon?](https://radonroster.com/what-is-radon/)
-- [Radon testing vs mitigation](https://radonroster.com/testing-vs-mitigation/)
+- [Radon testing vs mitigation](https://radonroster.com/testing-vs-mitigation/): testing measures radon and mitigation lowers it; when to fix; plus a homeowner FAQ on test types, confirming a high result, certified pros and what happens after mitigation
 - [Radon testing in Pennsylvania](https://radonroster.com/radon-testing-pennsylvania/): DIY kits vs DEP-certified testers, results, home-sale rules, cost, with sources
 - [Radon mitigation cost](https://radonroster.com/radon-mitigation-cost/): PA DEP typical range, labeled national ranges (HomeAdvisor 2026, EPA 2010), cost by method, running costs, who pays in a home sale, estimate tool
 - [Radon mitigation in Pennsylvania](https://radonroster.com/radon-mitigation-pennsylvania/): how systems work, certification, follow-up test
