@@ -16,16 +16,15 @@ Dexter, MO · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3749): your request goes to Alison Labee and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 1.0 out of 5 from 1 review · [Reviews on Google](https://maps.google.com/?cid=931810529274701393&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Trying to kick out people of their apartment  and coming into their homes to judge  them not ok
+> Trying to kick out people of their apartment and coming into their homes to judge them not ok
 >
 > 1★ · Kiara Mitchell · a year ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

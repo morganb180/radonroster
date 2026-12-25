@@ -12,20 +12,19 @@ Aliquippa, PA · Beaver County · 2 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3321): your request goes to Alpha Radon, LLC and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 203 reviews · [Reviews on Google](https://maps.google.com/?cid=169006512249690614&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 209 reviews · [Reviews on Google](https://maps.google.com/?cid=169006512249690614&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> The guys from Alpha Radon were absolutely excellent. They provided and accurate estimate to me within hours of our phone call. Scheduled the work promptly and completed the installation in under an hour. All while answering our questions. Excellent work and can't go wrong with this company.
+> I’m so glad I went with Alpha Radon! The service was wonderful, and the team got the work done quickly. Before the installation, the radon level in my basement was around 6–7 pCi/L. My latest test came back at 2.0, which was such a relief. I’m really happy with the results and would gladly…
 >
-> 5★ · David Szuminsky · a month ago
+> 5★ · Olga Plaksina · a week ago
 
-> Alex and Bryce were great at installing my system. They were prompt, courteous and knowledgeable. My radon levels dropped from over 40 to 1.3 in a matter of 1 day. Always available if needed for phone call/text. Would highly recommend.
+> I checked my radon level and it was at 48, it is supposed to be 4 or under. I searched Beaver County radon mitigation specialists and found Alpha Radon. They had excellent reviews and pictures of their work, I set up an appointment with them to come and do the job. They completed the job in…
 >
-> 5★ · Martha Bresnahan · 2 months ago
+> 5★ · D M · 4 weeks ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

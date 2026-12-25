@@ -16,20 +16,19 @@ Newtown, PA · Bucks County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3383): your request goes to Bradley Longosky and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 96 reviews · [Reviews on Google](https://maps.google.com/?cid=1014681326867559115&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 97 reviews · [Reviews on Google](https://maps.google.com/?cid=1014681326867559115&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+
+> I can't say enough good things about Bradley. The level of detail he puts into his inspections is top notch. The previous inspector I had hired missed many critical defects in the house which Bradley was able to spot and provide guidance on how to remediate. He also provides a detailed write up…
+>
+> 5★ · Justin Reynolds · 3 weeks ago
 
 > We had a great experience with Bradley Home Inspections. They were professional, thorough, and helpful throughout the inspection process. They took the time to explain everything clearly and made us feel more confident about our home purchase. We highly recommend Bradley Home Inspections to…
 >
-> 5★ · A B · a month ago
+> 5★ · A B · 2 months ago
 
-> I highly recommend Bradley Home Inspections! After working in real estate for 12 years, flipping several homes myself, and working closely with contractors, plumbers, HVAC professionals, and electricians, I have developed a pretty good understanding of what to look for in a home inspection — and…
->
-> 5★ · Jackie Jumper · 2 months ago
-
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

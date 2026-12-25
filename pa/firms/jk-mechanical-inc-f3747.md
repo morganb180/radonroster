@@ -12,20 +12,19 @@ Willow Street, PA · Lancaster County · 3 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3747): your request goes to Jk Mechanical Inc and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.9 out of 5 from 1,468 reviews · [Reviews on Google](https://maps.google.com/?cid=17663461867423712998&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+4.9 out of 5 from 1,483 reviews · [Reviews on Google](https://maps.google.com/?cid=17663461867423712998&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> After spending a couple of overnight hours hosting some of our dedicated local volunteer firefighters who urged us to get our furnace serviced first thing in the morning, JK Mechanical got back to us right at the start of business for a morning service call.  Mark reached out to give a more…
+> JK mechanical did a great job on our recent heat pump installation. They were responsive, fairly priced, and very accommodating of our schedule. We got a lot of different quotes and JK was the easiest to work with, best value for money, and got us exactly the setup we wanted with no delays or…
 >
-> 5★ · Sarah Roberts · 3 weeks ago
+> 5★ · Ryan Cummiskey · a week ago
 
-> JK installed the ground-source heat pump when I had this house built 10 years ago. Since then they have provided the semi-annual preventative maintenance. The technician have all been great. JK obviously treats their employees fairly. I am a very satisfied customer.
+> Waited a month before writing this review to make sure our new heating system had no hiccups! Matt K the salesman was so knowledgeable and listened to all our questions and made sure we knew exactly what we were buying. Switching from oil to propane was a no brainer with JK. The install team…
 >
-> 5★ · Stephen Marone · 4 weeks ago
+> 5★ · Jeff Roten · a week ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

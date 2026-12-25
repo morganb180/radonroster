@@ -14,20 +14,19 @@ Wellsville, PA · York County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F1800): your request goes to Meyer, Jr., Robert and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 3.7 out of 5 from 9 reviews · [Reviews on Google](https://maps.google.com/?cid=9678499142886783014&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Bob from Central Penn Radon was able to fix our Radon Mitigation system and get our reading down to a EPA acceptable level.  He was quick, professional and got the job done at a fair price.
+> Bob was very quick to respond to my message and called me within an hour of letting my voicemail. He came out the same day and took a look to plan where the system would go. The system was installed by the end of the same week at a fair price. He was professional, kind, respectful of property…
 >
-> 5★ · Joe Hainey · 10 months ago
+> 5★ · Samantha Ruppert · a month ago
 
-> I had a radon system installed by Bob at Central Penn Radon, and the post-remediation test was still way above the 4 Pci/L that the system was guaranteed for. I informed him of the high result but he was avoiding my calls and emails about repairing the system to bring it down within levels. I…
+> Bob from Central Penn Radon was able to fix our Radon Mitigation system and get our reading down to a EPA acceptable level. He was quick, professional and got the job done at a fair price.
 >
-> 1★ · Jethro Nolt · 2 years ago
+> 5★ · Joe Hainey · 11 months ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

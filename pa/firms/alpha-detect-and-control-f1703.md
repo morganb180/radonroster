@@ -14,7 +14,6 @@ Connellsville, PA · Fayette County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F1703): your request goes to Alpha Detect & Control and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 5.0 out of 5 from 6 reviews · [Reviews on Google](https://maps.google.com/?cid=1186769214839798015&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
@@ -23,11 +22,11 @@ Connellsville, PA · Fayette County · 1 certified person
 >
 > 5★ · Bonnie Herrilko · 6 years ago
 
-> Our house tested very high for the cancer causing radon gas.  Alpha Detection mitigated  the problem in one day.  Very professional job.  The equipment they installed is very un-intrusive.  Very quiet and we hardly know it's there..Best part almost no radon now..We have peace of mind.
+> Our house tested very high for the cancer causing radon gas. Alpha Detection mitigated the problem in one day. Very professional job. The equipment they installed is very un-intrusive. Very quiet and we hardly know it's there..Best part almost no radon now..We have peace of mind.
 >
 > 5★ · David Brown · 6 years ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

@@ -12,7 +12,6 @@ Blue Bell, PA · Montgomery County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F0317): your request goes to D-Tech, Inc. and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 4.1 out of 5 from 7 reviews · [Reviews on Google](https://maps.google.com/?cid=9031154470277309159&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
@@ -25,7 +24,7 @@ Blue Bell, PA · Montgomery County · 1 certified person
 >
 > 5★ · Amy Brennan · 6 years ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

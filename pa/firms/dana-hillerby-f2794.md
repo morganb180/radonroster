@@ -16,12 +16,11 @@ Hatfield, PA · Montgomery County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F2794): your request goes to Dana Hillerby and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 3.3 out of 5 from 7 reviews · [Reviews on Google](https://maps.google.com/?cid=15806491987893067661&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Do not recommend!  Dana recently performed a home inspection on my property. His report is littered with misinformation and misinterpretations of the code. He is thorough with his process but unfortunately does not provide legitimate information in his report and will create additional problems…
+> Do not recommend! Dana recently performed a home inspection on my property. His report is littered with misinformation and misinterpretations of the code. He is thorough with his process but unfortunately does not provide legitimate information in his report and will create additional problems…
 >
 > 1★ · Nick Rossini · 3 years ago
 
@@ -29,7 +28,7 @@ Hatfield, PA · Montgomery County · 1 certified person
 >
 > 5★ · Stefan Shoup · 6 years ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

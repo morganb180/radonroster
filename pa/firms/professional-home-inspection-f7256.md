@@ -12,20 +12,19 @@ Binghamton, NY · 4 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F7256): your request goes to Professional Home Inspection and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 4.8 out of 5 from 195 reviews · [Reviews on Google](https://maps.google.com/?cid=12497785076643044040&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
 > I bought a small radon monitor because I was curious to find out what the radon levels were in my 166 year old house. The radon levels varied between 10-15 pCi/L which is (was) well above safe limits. I called PHIS, talked with Stacy, and made an appointment. I'm an hour and a half away but Fred…
 >
-> 5★ · Steven Currier · 2 weeks ago
+> 5★ · Steven Currier · a month ago
 
 > Hired George and his crew to do a radon mitigation system in Horseheads. They did an OUTSTANDING job earlier this year on my daughter’s house and avoided drilling beneath a slab which another local vendor said was probably the only option. Not only was this incorrect but could have damaged the…
 >
-> 5★ · MJ · 3 weeks ago
+> 5★ · MJ · a month ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

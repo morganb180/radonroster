@@ -16,20 +16,19 @@ Clarks Summit, PA · Lackawanna County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3441): your request goes to Jim Kotz and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 5.0 out of 5 from 4 reviews · [Reviews on Google](https://maps.google.com/?cid=984588278356843113&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
 > Jim was amazing…got the job done for a fair price. He was responsive, got out quick, and thoroughly explained the whole system. I’d feel comfortable recommending him to anyone needing a system installed! 5⭐️
 >
-> 5★ · Dylan Cianciolo · a month ago
+> 5★ · Dylan Cianciolo · 2 months ago
 
 > Amazing service! Quick to respond and does quality work! Highly recommend Attack Radon!
 >
 > 5★ · Jeff W · a year ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

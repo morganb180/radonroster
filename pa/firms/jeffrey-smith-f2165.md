@@ -16,7 +16,6 @@ Ebensburg, PA · Cambria County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F2165): your request goes to Jeffrey Smith and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 3.4 out of 5 from 5 reviews · [Reviews on Google](https://maps.google.com/?cid=16853040063405508564&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
@@ -25,7 +24,7 @@ Ebensburg, PA · Cambria County · 1 certified person
 >
 > 1★ · PK Tompson · a year ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

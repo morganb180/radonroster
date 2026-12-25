@@ -12,20 +12,19 @@ York, PA · York County · 2 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F1965): your request goes to Absolute Radon Mitigation, LLC and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 4.2 out of 5 from 25 reviews · [Reviews on Google](https://maps.google.com/?cid=18286140415782445545&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
 > I don't leave a lot of reviews, but it's 100% worth it for these guys. First, I found Jeff with Absolute Radon Mitigation on the York PA Radon Pros directory. That alone made it helpful that I didn't have to call a ton of people. They were knowledgeable, helpful, did exactly what they said they…
 >
-> 5★ · Jesse Barton · 2 months ago
+> 5★ · Jesse Barton · 3 months ago
 
 > best radon mitigation company in York PA!! Jeff was great to deal with. I had to navigate getting a radon test and radon pipe installed in my parents house in York from out of state. They are both elderly and this was beyond what they could handle. Dealing with Jeff was seamless and easy. We…
 >
-> 5★ · Blair Witkowski · 2 months ago
+> 5★ · Blair Witkowski · 3 months ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

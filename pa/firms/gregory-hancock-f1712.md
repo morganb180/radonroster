@@ -16,20 +16,19 @@ Woolrich, PA · Clinton County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F1712): your request goes to Gregory Hancock and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 4.3 out of 5 from 12 reviews · [Reviews on Google](https://maps.google.com/?cid=9720174041945810830&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
 > Getting spam emails from this business, they are forwarding me information from people using their company. I don’t even live in the US. This is the second time they have emailed me. I’ve never even heard of this business before, nor do I have a home for inspecting
 >
-> 1★ · Marissa · 2 months ago
+> 1★ · Marissa · 3 months ago
 
 > Vickie and Greg are the absolute best! I've had them do all 3 of my home inspections and they are thorough, fast, and so kind! Not enough good things to say about every interaction!
 >
 > 5★ · Mikaela H · a year ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

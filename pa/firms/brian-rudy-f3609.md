@@ -16,20 +16,19 @@ Middletown, NY · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3609): your request goes to Brian Rudy and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 34 reviews · [Reviews on Google](https://maps.google.com/?cid=15205065152646172146&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 35 reviews · [Reviews on Google](https://maps.google.com/?cid=15205065152646172146&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> It was a pleasure working with Brian. He returns phone calls, he replies to text, and he actually shows up when he says he does. It has been such a pleasure dealing with him for business. He is quick and got a report in same day and had everything set up. He is kind and he is 100% for his…
+> Booked Brian for a home inspection. He was very professional, knowledgeable and resourceful. Overall a great experience. He offered a first responder discount and allowed a card payment which was helpful. Report came via email about 40hrs after inspection and was very detailed. He took the time…
 >
-> 5★ · Tiffany Aja · in the last week
+> 5★ · Brittney Butor · a week ago
 
-> We hired Brian O. Rudy Jr. from INSPXPRO HOME INSPECTIONS for a pre-purchase home inspection and received a very detailed and impressive inspection report! Thanks to Brian’s thorough inspection, we now have a much better understanding of the property and its condition. Thank you so much, Brian,…
+> Brian is incredibly responsive, knowledgeable, and informative. He takes the time to educate his clients and guide them through every step of the process, which is especially valuable for first-time homebuyers. I was extremely impressed with his professionalism, expertise, and dedication. He…
 >
-> 5★ · June Tang · 2 weeks ago
+> 5★ · Felix Diaz · a month ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

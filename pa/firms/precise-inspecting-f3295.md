@@ -12,20 +12,19 @@ Lancaster, PA · Lancaster County · 2 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3295): your request goes to Precise Inspecting and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 1,154 reviews · [Reviews on Google](https://maps.google.com/?cid=6942800173682823137&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 1,164 reviews · [Reviews on Google](https://maps.google.com/?cid=6942800173682823137&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Matt inspected the house we're buying in Lancaster City, and we couldn't have asked for a better experience. He was detailed and thorough, took his time walking us through everything, and explained each issue in a way that made sense to first-time buyers. The report came back the next day with…
+> Great across the board. Thank you Bill!! He is thorough and also quick at producing a thoughtful report. I learned a lot about my house in this process that I otherwise wouldn’t have known. If you want a service that will help you sleep better at night, this is the one. Look no further and book it!
 >
-> 5★ · malik black · a week ago
+> 5★ · Emily Reedy · a week ago
 
-> I reached out to Precise Inspecting and they got me on the schedule right away. Bill did a thorough home inspection on my new build and the turnaround time for the report was very quick within the same day. Highly recommend their services!
+> First-time homebuyer - Had an inspection done by Bill and he did a fantastic job walking me through the findings and what to expect going forward. Solid advice, and experience that shows. Even though you might not always get the news you want to hear, it's very reassuring to have someone on your…
 >
-> 5★ · Char L · a week ago
+> 5★ · Crispin David Ferreira · 2 weeks ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

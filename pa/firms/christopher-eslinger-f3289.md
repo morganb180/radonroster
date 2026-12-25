@@ -16,20 +16,19 @@ Lansdale, PA · Montgomery County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3289): your request goes to Christopher Eslinger and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 406 reviews · [Reviews on Google](https://maps.google.com/?cid=3721864898010620643&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 410 reviews · [Reviews on Google](https://maps.google.com/?cid=3721864898010620643&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Chris was great for my home inspection. He was thorough and provided information through every step of the inspection. His experience really helped me make tough calls during the home buying process and I really appreciate it
+> Chris was great. His knowledge from decades of experience in inspection and construction helped give us a deeper knowledge of what to look out for and how to care for our home. He even tightened some cabinets and loosened a stuck drain stopper!
 >
-> 5★ · Timothy Nessel · 2 weeks ago
+> 5★ · R. Watson · a week ago
 
-> Chris did an outstanding job giving the home we were purchasing the best possible inspection, but his great service started before the inspection.... He was incredibly accommodating with our schedules, prompt offering information about the process always being professional and kind.  Highly…
+> Chris was great! He walked us through his report and triaged the items that needed to be done. I would highly recommend him for any home inspection - his professionalism, skills and manner were top notch~
 >
-> 5★ · Gabriella Posly · a month ago
+> 5★ · LouAnne Leon · 3 weeks ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

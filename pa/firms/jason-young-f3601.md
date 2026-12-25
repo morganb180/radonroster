@@ -16,7 +16,6 @@ Waynesboro, PA · Franklin County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3601): your request goes to Jason Young and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 5.0 out of 5 from 4 reviews · [Reviews on Google](https://maps.google.com/?cid=12377160677804820313&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
@@ -25,7 +24,7 @@ Waynesboro, PA · Franklin County · 1 certified person
 >
 > 5★ · Leslie DeMott · a year ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

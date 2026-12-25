@@ -16,20 +16,19 @@ Montoursville, PA · Lycoming County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3414): your request goes to Joshua Mcclain and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 259 reviews · [Reviews on Google](https://maps.google.com/?cid=17751404463254740797&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 264 reviews · [Reviews on Google](https://maps.google.com/?cid=17751404463254740797&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Josh always delivers superb workmanship and knowledge for my Buyers! I highly recommend his business. He is kind, professional and diligent with communication  and fulfilling my Buyers needs. Thank you Josh so much.
+> Josh was prompt, professional, and very thorough. He pointed out items that I would never have seen. He was helpful ensuring that our new home would be safe and free of pitfalls.
 >
-> 5★ · Alison Braim · 3 weeks ago
+> 5★ · Sara Carson · a month ago
 
-> Home inspector Josh McClain performed a very thorough inspection both outside & inside of the home. He was very professional and very helpful in answering all my questions. He provided results of all concerned issues in a timely manner. I definitely would recommend West Branch Inspections, LLC.
+> Josh always delivers superb workmanship and knowledge for my Buyers! I highly recommend his business. He is kind, professional and diligent with communication and fulfilling my Buyers needs. Thank you Josh so much.
 >
-> 5★ · Vickie Weigel · a month ago
+> 5★ · Alison Braim · a month ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

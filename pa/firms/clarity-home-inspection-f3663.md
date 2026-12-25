@@ -12,20 +12,19 @@ Moon Township, PA · Allegheny County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3663): your request goes to Clarity Home Inspection and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 481 reviews · [Reviews on Google](https://maps.google.com/?cid=10305771246796111965&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 496 reviews · [Reviews on Google](https://maps.google.com/?cid=10305771246796111965&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> The team was extremely professional.  Providing last minute adjustments on the day of the inspection, due to me with absolutely no hesitation or missed steps. During the inspection.  They were thorough while providing real time feedback and explanations. After the inspection.  The follow up…
+> I in the past week Brandon performed a home inspection that included sewer line and pest control. He walked me through everything he was doing while showing ànd explaining what i was seeing. He did a very thorough as well as very professional inspection. Brandon was easy to talk to and…
 >
-> 5★ · Justin Stephens · a week ago
+> 5★ · Bruce Patton · a week ago
 
-> I highly recommend Clarity Home Inspection. Brandon did my home inspection. He walked me through ever part of the house and pointed out everything I should be concern about, difficult fixes, and how to best mantain the house. All the information was very helpful for a first time home buyer.…
+> Brandon was great to work with on our home inspection. He did a thorough job and was friendly and helpful. We attended the inspection and he answered all of our questions and addressed our concerns as we went through the home. I recommend him highly.
 >
-> 5★ · Khalil Parker · a month ago
+> 5★ · Rachel Nawrocki · 2 weeks ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

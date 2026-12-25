@@ -16,20 +16,19 @@ Reading, PA · Berks County · 2 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F2398): your request goes to David Artigliere and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 4.9 out of 5 from 83 reviews · [Reviews on Google](https://maps.google.com/?cid=11266647415786167116&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
 > David is a fantastic inspector. He was thorough, patient, and answered all my questions as I walked through the house during the inspection. Would use ARTI again for sure!
 >
-> 5★ · Jack Ford · a week ago
+> 5★ · Jack Ford · a month ago
 
-> I have used ARTI multiple times for multiple different home purchases.  I've been very pleased with the communication and the flexibility and most importantly the quality of work.  Attention to detail is the most important thing for a home inspection because obviously they have found things that…
+> I have used ARTI multiple times for multiple different home purchases. I've been very pleased with the communication and the flexibility and most importantly the quality of work. Attention to detail is the most important thing for a home inspection because obviously they have found things that…
 >
-> 5★ · Andrew Bruno · 2 weeks ago
+> 5★ · Andrew Bruno · a month ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

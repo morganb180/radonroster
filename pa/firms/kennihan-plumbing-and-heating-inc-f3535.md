@@ -12,20 +12,19 @@ Valencia, PA · Butler County · 4 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3535): your request goes to Kennihan Plumbing And Heating Inc and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.7 out of 5 from 920 reviews · [Reviews on Google](https://maps.google.com/?cid=9050935511018295034&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+4.7 out of 5 from 925 reviews · [Reviews on Google](https://maps.google.com/?cid=9050935511018295034&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Greg,  Jerid, and Sean did a fantastic job for me in October of this year... they were professional, neat, considerate of my home, polite, and explained every part of the job to me, which I personally appreciate.  Greg also explained to me about my furnace,  which is extremely old and is leaking…
+> The installers were awesome. Professional, knowledgeable, and polite. We were kept aware of the schedule that day and notified 1/2 hr before the expected arrival. The work was completed as described. We are extremely satisfied and the rates are competitive. HVAC ductwork changes.
 >
-> 5★ · Joyce Carter · a week ago
+> 5★ · T D · 2 weeks ago
 
-> They were very nice and a quick response time. However their fee just to come is $159. This does not include a diagnostic apparently and also does not go toward any work done. I ended up paying $159 for them to come out and $637 for labor for them to replace a blower motor that was still UNDER…
+> Firstly, customer service and timing was fine, fast. Price not too bad BUT, I Paid for a hookup to a passive system that was already installed, was charged for the full job of a slab cut and digout, that never happened, the pipe and digout was already on the house... Secondly, Installed fan with…
 >
-> 2★ · Natalie Argeras · a month ago
+> 2★ · Brad Archie · 3 weeks ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

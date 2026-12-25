@@ -16,20 +16,19 @@ Templeton, PA · Armstrong County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3100): your request goes to Robert Morrow and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.9 out of 5 from 284 reviews · [Reviews on Google](https://maps.google.com/?cid=6544846708704071625&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+4.9 out of 5 from 286 reviews · [Reviews on Google](https://maps.google.com/?cid=6544846708704071625&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+
+> Hard to imagine a better inspector than Rob. He was remarkably thorough and easy to communicate with. If we ever need more home inspections in the future we will be going with Rob and inspectioneering. Highly recommend
+>
+> 5★ · Joseph Manilla · 3 weeks ago
 
 > Rob was fantastic to work with. Our realtor (Pam, also great!) referred him to us, and he scheduled our inspection just one day after our offer was accepted. He showed up right on time and took his time with the inspection; he was clearly very thorough and detail-oriented. We arrived as he was…
 >
-> 5★ · Adrianna I. Acevedo · a month ago
+> 5★ · Adrianna I. Acevedo · 2 months ago
 
-> We had a great experience working with Rob! We were on a tight timeline, and he was able to schedule the inspection quickly and turn around the report incredibly fast, which was so helpful throughout the home-buying process.  Rob was extremely thorough and took the time to explain everything he…
->
-> 5★ · Lauren Sion · 2 months ago
-
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

@@ -16,20 +16,19 @@ Macungie, PA · Lehigh County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3388): your request goes to Anthony Kovatto and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 165 reviews · [Reviews on Google](https://maps.google.com/?cid=1771507569167920346&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 166 reviews · [Reviews on Google](https://maps.google.com/?cid=1771507569167920346&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
 > I highly recommend Valley Home inspectors! Worth every single penny! Tony completed our home inspection and was intensely detailed, patient, and took the time to check every corner of the house. The final report was clear and thorough. I will definitely refer to friends and family!
 >
-> 5★ · Chinn Bowen · in the last week
+> 5★ · Chinn Bowen · a month ago
 
 > We had a great experience with our home inspector! He was professional, thorough, and knowledgeable throughout the entire process. We really appreciate his attention to detail and excellent service. Highly recommend!
 >
-> 5★ · Wong Joyce · 2 weeks ago
+> 5★ · Wong Joyce · a month ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

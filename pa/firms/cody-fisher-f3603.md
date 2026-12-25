@@ -16,20 +16,19 @@ Mountain Top, PA · Luzerne County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3603): your request goes to Cody Fisher and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 153 reviews · [Reviews on Google](https://maps.google.com/?cid=11722765121901493017&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 160 reviews · [Reviews on Google](https://maps.google.com/?cid=11722765121901493017&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Had a great experience with Fisher Inspections! They were on time and thorough, I met with Frank on site. He did my home inspection, took time to explain and answer any questions I had. Very personable and easy to understand, it was a total breeze!
+> Cody & Frank are awesome! I've used them for a couple home inspections and they've been great. The clients are always satisfied with their expertise, knowledge, and willingness to answer their questions throughout the inspection process. Highly recommend!
 >
-> 5★ · Amber Mtns · a month ago
+> 5★ · Matt · a week ago
 
-> Cody and Frank were excellent! Their inspection was thorough and they walked me through every important detail. I went into my home purchase well informed and confident. I cannot recommend this team enough! 5 stars!
+> Very thorough pre-purchase home inspection. Answered all my questions and educated me on all aspects of the inspection. Quick report turnaround. Highly recommend, schedule Fisher Inspections for your next home inspection.
 >
-> 5★ · Rin Walsh · a month ago
+> 5★ · Kerry Hannon · 2 weeks ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

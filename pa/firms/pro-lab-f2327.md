@@ -12,20 +12,19 @@ Weston, FL · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F2327): your request goes to Pro-Lab and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 3.7 out of 5 from 130 reviews · [Reviews on Google](https://maps.google.com/?cid=11785833328923070825&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
 > I have been working with Fidel from Pro Lab for over 20 years he is by far the best in the business. He get results faster then Uber Eats
 >
-> 5★ · Phillip Straghalis · a month ago
+> 5★ · Phillip Straghalis · 2 months ago
 
 > They sell these test kits and do not tell you that some states require the samples to be sent to the lab overnight. Then they discard your samples and tell you so. You are given the chance to have another sent to you after they call and email you several times to verify your address when they…
 >
-> 1★ · Me ? · 6 months ago
+> 1★ · Me ? · 7 months ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

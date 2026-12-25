@@ -12,20 +12,19 @@ Emmaus, PA · Lehigh County · 2 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3446): your request goes to Cda Inspection Services and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 616 reviews · [Reviews on Google](https://maps.google.com/?cid=8126979861002242184&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 622 reviews · [Reviews on Google](https://maps.google.com/?cid=8126979861002242184&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> CDA was recommended to me by a family member who carefully researched local inspection companies. I'm glad I went with the recommendation. CDA is a remarkable and highly professional company with great customer service, communication, scheduling, and access to a real person! The inspector…
+> CDA inspection services are very good. Their work are high quality without bias, in my view. You can always call them to ask questions for items if you do not understand, and they always answer with good patients. Also, they will try to do the inspection ASAP, and this is also important for the…
 >
-> 5★ · Lewis Speech · in the last week
+> 5★ · XM Gao · a week ago
 
-> Sean did a wonderful job with my septic inspection. He was very knowledgeable and explained everything to me in depth. Was very kind and personable. Just from talking with him for a few moments I knew he was an honest caring man who genuinely cared about doing he’s job which reassured me since I…
+> Outstanding Service – Highly Recommended! I had an excellent experience with CDA Inspection Services, especially with Eric Kirsch. Eric did an outstanding job inspecting my future home. He was extremely knowledgeable, professional, thorough, and detail-oriented. He took the time to explain his…
 >
-> 5★ · Rebecca · a week ago
+> 5★ · Maamon Mukhlis · a month ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

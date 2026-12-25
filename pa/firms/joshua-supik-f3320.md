@@ -16,20 +16,19 @@ Cabot, PA · Butler County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3320): your request goes to Joshua Supik and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 351 reviews · [Reviews on Google](https://maps.google.com/?cid=15533443310364508903&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 354 reviews · [Reviews on Google](https://maps.google.com/?cid=15533443310364508903&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Josh inspected a 125 year old home in the city of Pittsburgh.  The inspection was very comprehensive beginning with the exterior  and roof, the attic, 2nd floor, first floor, and basement ( dirt floor).  Josh discovered 2 minor gas leaks, one by the furnace and one by the water heater.  He also…
+> Josh was an excellent home inspector with the proper tools and experience necessary to identify issues and communicate them. During our walkthrough, he individually identified all items later included on his detailed report, which was received same day. After reviewing some items, I requested…
 >
-> 5★ · Robert Williams · a week ago
+> 5★ · Kyle Leverett · a week ago
 
-> We recently had home inspections completed by Josh Supik, and I couldn't be more impressed with the service. Josh was extremely thorough and took the time to carefully inspect every aspect of the property. His knowledge and experience were evident throughout the entire process. What really stood…
+> Josh inspected a 125 year old home in the city of Pittsburgh. The inspection was very comprehensive beginning with the exterior and roof, the attic, 2nd floor, first floor, and basement ( dirt floor). Josh discovered 2 minor gas leaks, one by the furnace and one by the water heater. He also…
 >
-> 5★ · Ken P · a week ago
+> 5★ · Robert Williams · a month ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

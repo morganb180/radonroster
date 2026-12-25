@@ -16,20 +16,19 @@ Forest City, PA · Wayne County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3580): your request goes to Daniel Frederici and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.9 out of 5 from 156 reviews · [Reviews on Google](https://maps.google.com/?cid=17927136487461664726&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+4.9 out of 5 from 159 reviews · [Reviews on Google](https://maps.google.com/?cid=17927136487461664726&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
 > Daniel was awesome to work with. Very thorough and knowledgeable. Explained everything he was seeing in great detail and gave me some tips to improve certain aspects of the property. Looking forward to working with him again for annual maintenance inspections.
 >
-> 5★ · John Grey · a month ago
+> 5★ · John Grey · 2 months ago
 
 > Don't look any further Dan is the man. Dan is very professional was very prompt and very thorough with his inspection. He answered all my questions and was very prompt and answering my phone calls or texts messages. He was very prompt on presenting his report and the report was very easy to read…
 >
-> 5★ · David Morton · 2 months ago
+> 5★ · David Morton · 3 months ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

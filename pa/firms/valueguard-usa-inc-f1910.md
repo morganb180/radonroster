@@ -14,20 +14,19 @@ Philadelphia, PA · Philadelphia County · 6 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F1910): your request goes to Valueguard Usa, Inc. and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.9 out of 5 from 1,440 reviews · [Reviews on Google](https://maps.google.com/?cid=1322052170135831250&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+4.9 out of 5 from 1,455 reviews · [Reviews on Google](https://maps.google.com/?cid=1322052170135831250&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> I had an excellent experience with ValueGuard Home Inspections! Tyler was phenomenal from start to finish. He was extremely knowledgeable, professional, thorough, and informative throughout the entire inspection. He took his time, explained everything clearly, and made sure I understood his…
+> Todd was so thorough and knowledgeable about every aspect of the home. We appreciated him taking the time to point out and explain things to us during his visit as well as the care and detail he put into the report. We feel so much more prepared with regard to this home with all of Todd's…
 >
-> 5★ · Bridg'ette Bagner · in the last week
+> 5★ · Lauren Olsen · a week ago
 
-> Easy to schedule, arrived on time and very professional. I requested Steve Haslam specifically and it was worth it. Thorough inspection (3.5 hours) and he explained his reasoning on every flag instead of just leaving me with a scary-looking report. He made clear what actually needed to be…
+> We are very pleased with the communication, responsiveness and breath of inspection services provided by ValueGuard. We better understand the property and its strong and weak points of an older row house. They did the sewer line camera check twice to ensure no issues. The report structure…
 >
-> 5★ · Claudia Ranalli-Gross · a week ago
+> 5★ · Michael Kirk · 3 weeks ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

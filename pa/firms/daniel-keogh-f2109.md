@@ -16,20 +16,19 @@ Phoenixville, PA · Chester County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F2109): your request goes to Daniel Keogh and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 187 reviews · [Reviews on Google](https://maps.google.com/?cid=15470758342635074347&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 190 reviews · [Reviews on Google](https://maps.google.com/?cid=15470758342635074347&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Dan was an incredibly helpful and educational inspector during my home walkthrough. Even after identifying several minor issues, his thoroughness left me feeling much more confident in my buying decision. I truly appreciate his professional guidance and would highly recommend his services to…
+> Dan, the owner, was a pleasure to work with, responsive, on time, and thorough. He spent at least two hours inspecting my wife’s and my new home. He communicated well what he found, both while on the premises and early the next day in an excellent detailed report. His advice and recommendations…
 >
-> 5★ · Mason Miller · in the last week
+> 5★ · Harvey Kipper · in the last week
 
-> Dan was extremely thorough, professional, and knowledgeable throughout the entire inspection.  He took the time to explain his findings, answer all of our questions, and make sure we understood everything we needed to know about the home.  We would recommend him to anyone looking for a home…
+> Dan was able to schedule very quickly for us, and did a phenomenal job. He was thorough, and educational during his inspection. His report was detailed and explained every finding quickly. We would use him again in a heartbeat, and would recommend him to anyone!
 >
-> 5★ · Molly Brennan · a month ago
+> 5★ · Jazzy Steele · a week ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

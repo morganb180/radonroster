@@ -1,6 +1,6 @@
 ---
 title: "American Radon Solutions, Camp Hill PA: Radon Mitigation"
-description: "American Radon Solutions, Inc. (Camp Hill, Cumberland County) is PA DEP-certified for radon mitigation. Google 5.0 from 44 reviews. DEP cert IDs, contacts and a free quote."
+description: "American Radon Solutions, Inc. (Camp Hill, Cumberland County) is PA DEP-certified for radon mitigation. Google 5.0 from 46 reviews. DEP cert IDs, contacts and a free quote."
 canonical: https://radonroster.com/pa/firms/american-radon-solutions-inc-f1418/
 ---
 
@@ -12,20 +12,19 @@ Camp Hill, PA · Cumberland County · 2 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F1418): your request goes to American Radon Solutions, Inc. and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 44 reviews · [Reviews on Google](https://maps.google.com/?cid=534968509854414193&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 46 reviews · [Reviews on Google](https://maps.google.com/?cid=534968509854414193&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> I am very pleased with the service we received from American Radon Solutions. Our aged radon mitigation system was installed by this company 21 years ago, well before we purchased the house. The system needed service so I called the number on the panel. They came out the same day and replaced…
+> We moved into our house this fall and initially had radon levels around 29 pCi/L. We contacted American Radon Solutions, and they were quick to respond and come out to assess everything. Within a couple of weeks, they had our mitigation system installed. Everyone was very nice and friendly…
 >
-> 5★ · Beth Hahn · a month ago
+> 5★ · Reagan Newswanger · in the last week
 
-> I had American Radon Solutions complete a sub-slab and sub-membrane depressurization install in my basement and crawlspace.  I am very pleased with their quality of work. A few contractors have completed work at my home and none were as top-notch as American Radon Solutions.
+> I had it done December 2, 2026. My levels were averaging around 10. They drilled a hole under my ground level slab and one hole into my basement slab, beside my sump pump. They also added a sump pump cover and some foam around certain areas. They worked from about 9am to 3:30pm and my final bill…
 >
-> 5★ · Dillon Kerstetter · 3 months ago
+> 5★ · Tiffany M. · 2 weeks ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

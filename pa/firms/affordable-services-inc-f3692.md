@@ -12,20 +12,19 @@ Pittsburgh, PA · Allegheny County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3692): your request goes to Affordable Services, Inc. and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 5.0 out of 5 from 13 reviews · [Reviews on Google](https://maps.google.com/?cid=11526839530857014018&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Dan is amazing! We called him to schedule asbestos testing of our siding.  He asked us to send a picture of the siding to save us time.  After reviewing the photo, he confirmed that yes our siding was transite cement which contains asbestos, and gave us the safety protocol on how to proceed with…
+> Dan Casciato with Affordable Services Inc. was a pleasure to work with on our buyer's home in Pittsburgh. When the lender asked for an asbestos inspection, Dan got out to the property within a day, collected the sample, and had the lab results back to us quickly. His report was clear and easy to…
 >
-> 5★ · Julia Hill · 3 weeks ago
+> 5★ · MK Villesis · a month ago
 
-> Delighted to give a 5-Star review and highly recommend Affordable Services!  Easy to work with, very professional and responsive, and as the company name says "Affordable".  No asbestos found in sample!  Thank you Daniel and Affordable Services for turning a stressful situation into a positive…
+> Dan has great communication and fast turn around. I dropped off a sample Saturday and he told me he would have results tuesday. Got the call tuesday like he said and was given a copy of the test for asbestos. Would recommend if you are looking to know if you have asbestos in your house!
 >
-> 5★ · Mlr53 Mlr53 · a year ago
+> 5★ · Grant wolf · a month ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

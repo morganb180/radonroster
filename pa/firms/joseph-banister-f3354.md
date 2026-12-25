@@ -16,20 +16,19 @@ Edinboro, PA · Erie County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3354): your request goes to Joseph Banister and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.9 out of 5 from 78 reviews · [Reviews on Google](https://maps.google.com/?cid=5282547070221497008&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+4.9 out of 5 from 79 reviews · [Reviews on Google](https://maps.google.com/?cid=5282547070221497008&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
 > If you go with Homewell Property Inspections you won’t be disappointed. I am a first-time homebuyer, and this was a pretty easy process truly. I went online and filled out the form pretty late in the day and was responded to the same evening.My appointment was scheduled that night. Roughly less…
 >
-> 5★ · Destany Bierig · 3 weeks ago
+> 5★ · Destany Bierig · a month ago
 
 > Joe took time to walk us through every finding. He also answered any questions we had so we felt comfortable making our decision. His inspection report was easy to read and very insightful! I will be using Home well again when the time comes!
 >
-> 5★ · Sarah Rice · 4 weeks ago
+> 5★ · Sarah Rice · a month ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

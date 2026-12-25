@@ -16,7 +16,6 @@ Ashley, PA · Luzerne County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F2473): your request goes to Paul Bukeavich and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 4.3 out of 5 from 16 reviews · [Reviews on Google](https://maps.google.com/?cid=12969342721341627361&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
@@ -25,11 +24,11 @@ Ashley, PA · Luzerne County · 1 certified person
 >
 > 5★ · Samantha Gasper · a year ago
 
-> The team is easy to work with. While it is a little expensive, you get what you pay for.  Very thorough and detailed.  I have used them twice and both times have been very pleased.
+> The team is easy to work with. While it is a little expensive, you get what you pay for. Very thorough and detailed. I have used them twice and both times have been very pleased.
 >
 > 5★ · Chris Rivera · 3 years ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

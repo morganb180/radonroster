@@ -14,20 +14,19 @@ Philadelphia, PA · Philadelphia County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F7735): your request goes to Rvs Radon Mitigation and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 125 reviews · [Reviews on Google](https://maps.google.com/?cid=16678611192656778948&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 129 reviews · [Reviews on Google](https://maps.google.com/?cid=16678611192656778948&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> RVS Radon did a great job from start to finish. I needed mitigation done quickly for home closure and they came out within a day to quote and did the job within a week. Job looked professional and cleaned up everything. Job well done.
+> We used RVS Radon Mitigation for our home. They installed a radon mitigation system, and the entire process was seamless. Their whole team is highly responsive and professional. Highly recommend!
 >
-> 5★ · Michael Harvey · in the last week
+> 5★ · Cailyn Faino · a week ago
 
-> Impressed with their professionalism, design ideas, hassle free installation and mitigation results! Highly recommended for any family.
+> Tony and the RVS team did an amazing job mitigating the radon in my house. Prior to the work we were getting readings >20 in the basement and >10 in our bedrooms. Now we are nearly at 0 across the board. Not only was the job completed perfectly, the service and care provided during was the icing…
 >
-> 5★ · Jonathan Slomka · in the last week
+> 5★ · Bryant Keal · a week ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

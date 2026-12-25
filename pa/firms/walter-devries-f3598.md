@@ -16,20 +16,19 @@ Millville, PA · Columbia County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3598): your request goes to Walter Devries and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 341 reviews · [Reviews on Google](https://maps.google.com/?cid=8369184612816519554&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 346 reviews · [Reviews on Google](https://maps.google.com/?cid=8369184612816519554&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Walt was very easy to work with when we needed a home inspection on a house  we are planning to purchase. We never had to wait on a call back. He himself answers the phone directly. He was able to fit us in fairly quickly and made the whole process very easy. We will use him again in the near…
+> Walt is very personable. He completed his inspections in a timely manner then met and reviewed every aspect with me. He took the time to listen to my questions and concerns. He didn’t make me feel like they were “silly” questions. I feel he did a thorough house and pest inspection. Walt also…
 >
-> 5★ · Colleen Fox · a week ago
+> 5★ · JANE GROVE · in the last week
 
-> We hired Walt to perform a home inspection on a property we're interested in purchasing. He was able to get us scheduled right away for just a few days later. Walt was very friendly and kind. He seems to really care about the work he does. He is very thorough with his job and easy to work with.…
+> I used Rock House Inspections for a pre-purchase home and pest inspection. Walt was very knowledgable, thorough and easy to work with. The report was very detailed with lots of pictures identifying defects. Highly recommend and would use again if purchasing another home in the area.
 >
-> 5★ · Lillie Stone · 3 weeks ago
+> 5★ · Jason Schadel · 2 weeks ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

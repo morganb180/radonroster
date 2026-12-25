@@ -10,8 +10,6 @@ canonical: https://radonroster.com/pa/firms/house-inspect-inc-f8063/
 
 Media, PA · Delaware County · 2 certified people
 
-
-
 ## Google rating
 
 4.4 out of 5 from 35 reviews · [Reviews on Google](https://maps.google.com/?cid=1995470689098813098&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
@@ -24,7 +22,7 @@ Media, PA · Delaware County · 2 certified people
 >
 > 5★ · LeAndra Thompson · 5 years ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

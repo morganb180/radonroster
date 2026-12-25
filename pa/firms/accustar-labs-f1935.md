@@ -12,16 +12,15 @@ Harrisburg, PA · Dauphin County · 2 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F1935): your request goes to Accustar Labs and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-3.4 out of 5 from 5 reviews · [Reviews on Google](https://maps.google.com/?cid=2583019346891154085&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+3.7 out of 5 from 6 reviews · [Reviews on Google](https://maps.google.com/?cid=2583019346891154085&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> I purchased a radon test and called the telephone number provided. When I spoke to the representative on the phone, she informed me the "directions were outdated and all I needed to do was record the time the test was placed." I thought, simple enough so proceeded with the test as per the…
+> Great customer service.
 >
-> 1★ · Kaitlyn A · 3 years ago
+> 5★ · Kristina J · a week ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

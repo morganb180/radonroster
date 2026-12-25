@@ -12,20 +12,19 @@ Venetia, PA · Washington County · 9 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3238): your request goes to Home Radon Pros and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 4.8 out of 5 from 22 reviews · [Reviews on Google](https://maps.google.com/?cid=12758176608857443426&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Bill and his team did a great, efficient job installing my mitigation system. Already am seeing a huge drop in indoor radon levels compared to the previous baseline.
->
-> 5★ · P M · a week ago
-
 > Home Radon pros installed a radon mitigation system at our home in Windmont Farms. They did an excellent job with the installation. Radon decreased from 27 to I in slightly less than 72 hours.
 >
-> 5★ · Raj Ranjan · 2 weeks ago
+> 5★ · Raj Ranjan · a month ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+> FYI if you are wondering why Home Radon Pros only has a few reviews, check out their other listing on Google Maps. They did an install for our house. It was professional and effective, and Bill answered all of our questions (including coming back an extra time before install to go over…
+>
+> 5★ · Josh Joyce · 2 months ago
+
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

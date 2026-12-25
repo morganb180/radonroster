@@ -12,20 +12,19 @@ New Castle, PA · Lawrence County · 3 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3549): your request goes to Lawrence County Community Action and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.1 out of 5 from 15 reviews · [Reviews on Google](https://maps.google.com/?cid=483577917054602804&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+4.2 out of 5 from 16 reviews · [Reviews on Google](https://maps.google.com/?cid=483577917054602804&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+
+> Helped me a so much! My case worker Wendy was awesome! She was so kind and Caring and got things moving and done very quick! And explained everything...very nice people there
+>
+> 5★ · Jaquaya · 2 weeks ago
 
 > I did not go there. I was close to there, but I did not go.
 >
-> 1★ · Dee McKinney · 6 months ago
+> 1★ · Dee McKinney · 7 months ago
 
-> They have helped me so much the staff is excellent thank you for everything you have done for me this year I'm a disabled veteran
->
-> 5★ · franklin goss · 10 months ago
-
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

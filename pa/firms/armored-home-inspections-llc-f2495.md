@@ -1,6 +1,6 @@
 ---
 title: "Armored Home Inspections, Pottstown PA: Radon Testing"
-description: "Armored Home Inspections, LLC (Pottstown, Montgomery County) is PA DEP-certified for radon testing, 3 certified people. Google 5.0 from 283 reviews. DEP cert IDs, free quote."
+description: "Armored Home Inspections, LLC (Pottstown, Montgomery County) is PA DEP-certified for radon testing, 3 certified people. Google 5.0 from 284 reviews. DEP cert IDs, free quote."
 canonical: https://radonroster.com/pa/firms/armored-home-inspections-llc-f2495/
 ---
 
@@ -12,20 +12,19 @@ Pottstown, PA · Montgomery County · 3 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F2495): your request goes to Armored Home Inspections, LLC and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 283 reviews · [Reviews on Google](https://maps.google.com/?cid=1182345417780268051&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 284 reviews · [Reviews on Google](https://maps.google.com/?cid=1182345417780268051&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Curtis and his team were PHENOMENAL. 10/10 would recommend. They were prompt with their arrival and thorough with their inspections. We were able to ask questions and have the answers explained to us in a language we could understand. Curtis was helpful, informative, and most importantly, we…
+> We had a great experience having Armored Home Inspection do our home inspection on our new home. The inspector was easy to work with and very thorough. The process was easy, and we received our report in a timely manner. Highly recommend!
 >
-> 5★ · Sarah Ingram · a month ago
+> 5★ · Family Campuzano · in the last week
 
-> This is a family run business that we've used 3 times for home inspections over the past year. Responsive, professional, and incredibly knowledgable and full of helpful advice. Curtis helped us 1) avoid buying a flip that looked good but had some potential hidden issues 2) market our house with…
+> Total pros. New home purchase, had the works done. Home inspection, termite, radon, and sewer line scope. Very thorough, let me know everything I need to do. Great work.
 >
-> 5★ · Cara Dixon · 4 months ago
+> 5★ · Michael Mayle · a month ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

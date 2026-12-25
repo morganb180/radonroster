@@ -12,20 +12,19 @@ Lansdale, PA · Montgomery County · 3 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F2741): your request goes to Airotox and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 207 reviews · [Reviews on Google](https://maps.google.com/?cid=14793340122527452761&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 209 reviews · [Reviews on Google](https://maps.google.com/?cid=14793340122527452761&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+
+> AiroTox did a fantastic job with our radon mitigation. They found the right solution for our home and brought our radon level down to below 1 pCi/L. They were professional and knowledgeable, and the results are great. Highly recommend!
+>
+> 5★ · Michael Son · 3 weeks ago
 
 > Airotox did a fantastic job installing my remediation system. Their quote was reasonable and final cost did not change. They also did a great job sealing everything up. I had been monitoring radon for a few years on all levels of my home, and within a day or so I already saw a notable drop in…
 >
-> 5★ · Mike Landi · 3 weeks ago
+> 5★ · Mike Landi · a month ago
 
-> By far the easiest and most responsive contractors we have ever worked with! Communication was excellent. They sent information when promised and always showed up on time. In fact, they even followed up with me! If you have ever had to chase a company down, you know how refreshing that is.…
->
-> 5★ · Deirdre Mulhern · a month ago
-
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

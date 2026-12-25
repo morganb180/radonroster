@@ -14,20 +14,19 @@ Freeport, PA · Armstrong County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3261): your request goes to Wolfe, Jr., Jerry and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 463 reviews · [Reviews on Google](https://maps.google.com/?cid=7813600483877872692&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 464 reviews · [Reviews on Google](https://maps.google.com/?cid=7813600483877872692&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> First off...Jerry Wolfe was the  utmost professional.  He treated all my concerns and questions  with honest feedback and clarity. He explained in detail,from start to finish, the entire home -nspection  process in ways I could completely understand for the 1st-time homebuyer I am. If you are…
+> First off...Jerry Wolfe was the utmost professional. He treated all my concerns and questions with honest feedback and clarity. He explained in detail,from start to finish, the entire home -nspection process in ways I could completely understand for the 1st-time homebuyer I am. If you are…
 >
-> 5★ · Lee · 3 weeks ago
+> 5★ · Lee · a month ago
 
 > I had a fantastic experience with Jerry and couldn’t recommend him enough! He did an amazing job with my home inspection and was extremely thorough, knowledgeable, and patient throughout the entire process. He took the time to explain things I didn’t know and showed me everything that was…
 >
-> 5★ · Cheyenne Beam · a month ago
+> 5★ · Cheyenne Beam · 2 months ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

@@ -12,20 +12,19 @@ Trenton, NJ · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3055): your request goes to Radon Shield LLC and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 44 reviews · [Reviews on Google](https://maps.google.com/?cid=8755409655893738399&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 47 reviews · [Reviews on Google](https://maps.google.com/?cid=8755409655893738399&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
 > Radon savior! Very high levels remediated to
 >
-> 5★ · John Gustad · a week ago
+> 5★ · John Gustad · a month ago
 
-> 5 Stars — Exceptional Service and Expertise  Radon Shield delivered one of the best contractor experiences I’ve ever had. Their team is highly experienced and took the time to fully explain the science behind radon, how mitigation works, and why certain choices were recommended for my home. The…
+> 5 Stars — Exceptional Service and Expertise Radon Shield delivered one of the best contractor experiences I’ve ever had. Their team is highly experienced and took the time to fully explain the science behind radon, how mitigation works, and why certain choices were recommended for my home. The…
 >
-> 5★ · Jay Woolston · a month ago
+> 5★ · Jay W. · 2 months ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

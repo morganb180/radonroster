@@ -12,20 +12,19 @@ Mechanicsburg, PA · Cumberland County · 4 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F2404): your request goes to Precision Inspections & Radon Solutions and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 99 reviews · [Reviews on Google](https://maps.google.com/?cid=3640696486190170366&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 102 reviews · [Reviews on Google](https://maps.google.com/?cid=3640696486190170366&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> I can't say enough good things about Precision Radon Solutions! From start to finish, the entire experience was excellent. The people were incredibly friendly, professional, and a pleasure to deal with. Their response time was impressive, and the service was absolutely phenomenal! It's…
+> Precision Radon is a very professional team. From the initial calls, to the estimate, installation and clean up of the job site. I had a radon system before Jeremy and the quality of sleep for the past two years has been horrific. Jeremy moved my original system and I have immediately been…
 >
-> 5★ · James crist · 2 weeks ago
+> 5★ · Kristi Evans · in the last week
 
-> I have been working with Jeremy for over 5 years and he is the best radon contractor around. His prices are very reasonable. The College I work at has been using PIRS for over 10 years and have never proposed finding another radon vendor. The office manager,  Selena, could run a master class on…
+> I highly recommend Precision Inspections & Radon Solutions. This is the best company around for installing Radon Mitigation Systems. Jeremy is absolutely wonderful to work with. Connor did excellent job with the installation and Selena has great communication. They are super friendly,…
 >
-> 5★ · Kevin Walters · a month ago
+> 5★ · Remon Grees · in the last week
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

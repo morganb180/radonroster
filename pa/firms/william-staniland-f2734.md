@@ -16,7 +16,6 @@ Cranberry Townsh, PA · Butler County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F2734): your request goes to William Staniland and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 5.0 out of 5 from 6 reviews · [Reviews on Google](https://maps.google.com/?cid=8761273718986109917&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
@@ -29,7 +28,7 @@ Cranberry Townsh, PA · Butler County · 1 certified person
 >
 > 5★ · Laura Willoughby · 3 years ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

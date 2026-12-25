@@ -14,20 +14,19 @@ New Kensington, PA · Westmoreland County · 3 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3219): your request goes to Restoration Contracting Services In and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.9 out of 5 from 174 reviews · [Reviews on Google](https://maps.google.com/?cid=18339220124035374122&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+4.9 out of 5 from 175 reviews · [Reviews on Google](https://maps.google.com/?cid=18339220124035374122&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> I am renting and had Ken and E Maxwell as my crew for the afternoon to help clean. Let’s start with their professional.. it was on point. Polite and listened to my concerns. Reacted and understood appropriately every area I needed addressed. Ken was very knowledgeable and was the leader. He…
+> Ken and Maxwell were fantastic! They did an excellent job restoring our basement after a sewage flood, including water removal, cleaning and sanitizing. They were professional, thorough, and great to work with throughout the process. What could have been a stressful experience turned out to be…
 >
-> 5★ · Holly Fury · a week ago
+> 5★ · C Parrendo · in the last week
 
-> Our carpeted basement flooded.  I called RCS and that day water removal, dry-out, and removal of damaged plaster board and woodwork started.  Ken, Ethan, Maxwell, and Rich did outstanding work.  They were detailed and thorough.  They clearly took pride in what they were doing.  I felt like they…
+> RCS responded quickly, even on a Sunday evening, and figured out the issue with no problem. They communicated well and had the issue fixed and dried in a short amount of time. The contractors and the office employees were all nice and easy to work with. We are very grateful happy with the…
 >
-> 5★ · Bill Schenck · 2 weeks ago
+> 5★ · Olivia Griffis · a month ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

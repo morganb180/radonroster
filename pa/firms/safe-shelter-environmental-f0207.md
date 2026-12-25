@@ -12,20 +12,19 @@ West Chester, PA · Chester County · 6 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F0207): your request goes to Safe Shelter Environmental and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.8 out of 5 from 622 reviews · [Reviews on Google](https://maps.google.com/?cid=9962930545137061868&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+4.8 out of 5 from 627 reviews · [Reviews on Google](https://maps.google.com/?cid=9962930545137061868&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Jesse and Chris from Safe Shelter Environmental were fantastic. They showed up on time, explained everything clearly, and worked efficiently. The installation looks clean and professional. They also installed my Jackel radon sump pump cover and went over and above by extending the pipes so I can…
+> Safe Shelter is licensed by the Pennsylvania DEP and NRSB certified. They provided a competitive price and an easy online proposal acceptance process. Their technician (Joe) arrived punctually and completed all necessary work in a day, as promised. Using our digital Radon meter, the basement…
 >
-> 5★ · Spencer M · a week ago
+> 5★ · Architect Mike · 2 weeks ago
 
-> Excellent experience and highly recommend! My 29 year old radon mitigation system had to be reconfigured and the fan replaced. I called Safe Shelter based on their reviews. Scheduling was easy- I talked with a live person (Jillian). Technician (Jesse) came out and after doing a quick evaluation…
+> It was very hard to communicate with Safe Shelter. No one ever answers the phone or calls you back. Texting was suggested on their voicemail but the texts were rarely ever answered. I asked that the system be almond to match the trim on my house. The tech installed part in almond and part in…
 >
-> 5★ · Joanne S. · 3 weeks ago
+> 1★ · Eve Marberger · 3 weeks ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

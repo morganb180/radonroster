@@ -14,20 +14,19 @@ Enola, PA · Cumberland County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F2691): your request goes to Mike Sheely and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.0 out of 5 from 36 reviews · [Reviews on Google](https://maps.google.com/?cid=964081977942323300&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+4.0 out of 5 from 35 reviews · [Reviews on Google](https://maps.google.com/?cid=964081977942323300&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
 > I witnessed a very disappointing and unprofessional incident involving an individual driving a company work truck at a local gas station. The driver began yelling at another customer for using his phone while pumping gas. Although his initial statement was understandable, his delivery was…
 >
-> 1★ · Alexandr Tretiak · in the last week
+> 1★ · Alexandr Tretiak · a month ago
 
 > Had them do a mitigation system. It was buyer's choice and realtors pushed him to make the sale. We wanted to use our choice. A little pricey but okay. Reached out for estimate after setting into new house. Very rude and uncooperative.
 >
-> 2★ · Ray Gibney · 3 weeks ago
+> 2★ · Ray Gibney · a month ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

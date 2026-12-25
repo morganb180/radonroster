@@ -16,20 +16,19 @@ York, PA · York County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3493): your request goes to Dan Hoffman and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 93 reviews · [Reviews on Google](https://maps.google.com/?cid=6200026695432219382&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 96 reviews · [Reviews on Google](https://maps.google.com/?cid=6200026695432219382&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+
+> Dan with TEK helped me make an informed decision. Very professional, personable and would definitely recommend or use again. He was able to do my inspection promptly as I was in a time crunch.
+>
+> 5★ · Stephanie Strausbaugh · 2 weeks ago
 
 > Dan was thorough, professional, punctual, and so easy to work with. We had to move the inspection date, and he was very understanding. I would call him again -- and, as a matter of fact, we already have him coming out again to inspect another home!
 >
-> 5★ · Jen Standen · 2 months ago
+> 5★ · Jen Standen · 3 months ago
 
-> Dan Hoffman was a pleasure to work with - from scheduling, to the inspection, to the report itself. Awesome job and would recommend to anyone looking for a new home build.
->
-> 5★ · Brent Gates · 2 months ago
-
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

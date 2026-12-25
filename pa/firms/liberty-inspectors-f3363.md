@@ -12,20 +12,19 @@ North Huntingdon, PA · Westmoreland County · 4 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3363): your request goes to Liberty Inspectors and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.9 out of 5 from 222 reviews · [Reviews on Google](https://maps.google.com/?cid=9956699061909391669&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+4.9 out of 5 from 226 reviews · [Reviews on Google](https://maps.google.com/?cid=9956699061909391669&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Dante came out to our new home for our inspection. He called me after he was done and gave me a run down of wverything he found and things that may need attention. When the report itself came I had follow up questions. I called and left him a message and he called back within 20 minutes. Very…
+> Dante did a fantastic job inspecting our home we are buying. He was easy to communicate with and was very personable! I would recommend this company and Dante to anyone looking for a home inspection! Candace and Matt Wingrove
 >
-> 5★ · Angela Best · 3 weeks ago
+> 5★ · CANDACE DOLFI · 2 weeks ago
 
-> We used Liberty Inspectors (Elijah Metzgar) for a recent home inspection. The process was first class beginning to end. The person who answered the phone to schedule was kind, friendly and very efficient. We requested Elijah as we had worked with him before. Elijah is incredibly knowledgeable in…
+> Can’t say enough about this inspector and company. Very professional and thorough. Took time to point out the good things in the house as well as a few of the issues. Very patient and honest answering all our questions Also the report that was sent to us had pictures with the explanation. …
 >
-> 5★ · Sandy Onofray · a month ago
+> 5★ · Patty Eckert · 2 weeks ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

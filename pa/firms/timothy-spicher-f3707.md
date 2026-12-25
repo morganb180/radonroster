@@ -16,20 +16,19 @@ Nanty Glo, PA · Cambria County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3707): your request goes to Timothy Spicher and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 63 reviews · [Reviews on Google](https://maps.google.com/?cid=10238202120482225633&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 65 reviews · [Reviews on Google](https://maps.google.com/?cid=10238202120482225633&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+
+> Tim was fantastic. He was so helpful and insightful. He was very responsive, communicative and flexible with our inspection and gave lots of good feedback based off findings. 10/10!
+>
+> 5★ · Brandon Cook · 2 weeks ago
 
 > Tim was exceptional! Our new home is a family home so safety is the #1 concern! With as thorough of an inspection as we were provided by New Chapter, we have a baseline of what needed to be done prior to close as well as ongoing. Tim was patient, flexible with our timeline and answered every…
 >
-> 5★ · Stephanie Alfonso · a week ago
+> 5★ · Stephanie Alfonso · a month ago
 
-> Tim was prompt, thorough, and took the time to fully explain anything we had questions about. He was very patient and knowledgeable. I highly recommend New Chapter Home Inspections if you are in need of a home inspection!
->
-> 5★ · Gerald Wolford · a week ago
-
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

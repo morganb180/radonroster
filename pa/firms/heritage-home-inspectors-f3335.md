@@ -12,20 +12,19 @@ Canonsburg, PA · Washington County · 3 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3335): your request goes to Heritage Home Inspectors and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 4.6 out of 5 from 19 reviews · [Reviews on Google](https://maps.google.com/?cid=14853520108118512339&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
 > Unfortunately, I cannot recommend Heritage Home Inspectors. Shortly after purchasing our home, subsequent professional evaluations identified significant moisture, mold, and ventilation concerns that left us seriously questioning the thoroughness of the inspection. Some of these concerns…
 >
-> 1★ · Nina Leezenbaum · 2 months ago
+> 1★ · Nina Leezenbaum · 3 months ago
 
 > Steve was recommended by our agent l. We had an absolutely wonderful experience with him. As first time home buyers, we really were entering an uncharted territory for us and had no idea what to expect. Steve was thorough, knowledgeable, and patient with us as we had many questions. He made us…
 >
-> 5★ · Maria Canino · 4 months ago
+> 5★ · Maria Canino · 5 months ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

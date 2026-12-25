@@ -12,20 +12,19 @@ Gettysburg, PA · Adams County · 2 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F2985): your request goes to Top Dawg Inspections and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.8 out of 5 from 73 reviews · [Reviews on Google](https://maps.google.com/?cid=9947047734633426458&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+4.8 out of 5 from 74 reviews · [Reviews on Google](https://maps.google.com/?cid=9947047734633426458&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> This company was contracted to inspect a home I was selling they inspected the septic system and failed it.  We were told they were gonna quote us around $30,000 for a full replacement. I had a thorough inspection done four years ago so both the realtor and I decided I would  pay out-of-pocket…
+> I spoke with Brady to do the scheduling of several inspections. He was very accommodating especially with the many times we had to change the date. I highly recommend Top Dawg
 >
-> 1★ · Holden Grüdges · 4 months ago
+> 5★ · Jeanne Vargo · 3 weeks ago
 
-> Devrynn did an amazing job on my home inspection! He was professional, thorough, and fast. He explained everything to me along the way and was happy to show me any issues that came up (that were thankfully small). The entire process with Top Dawg was super easy from beginning till end. I also…
+> Devrynn was our inspector and he did a great job. Very professional, friendly, happy to explain things throughout and answer any questions, and very informative about what areas need work vs. what is not as immediately serious.
 >
-> 5★ · Austin Buckley · 4 months ago
+> 5★ · Mishal McKinney · a month ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

@@ -12,20 +12,19 @@ Pittsburgh, PA · Allegheny County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F2745): your request goes to Guardian Home Inspection, LLC and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.9 out of 5 from 852 reviews · [Reviews on Google](https://maps.google.com/?cid=6742097594511957758&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+4.9 out of 5 from 854 reviews · [Reviews on Google](https://maps.google.com/?cid=6742097594511957758&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Jason was professional and helpful. He tucked us through each point during our inspection. We left a feeling confident in the decision that we made to purchase this house and equipped to handle the things that could potentially go wrong overall it was a wonderful experience highly recommend.
+> ⭐⭐⭐⭐⭐ I highly recommend Guardian Home Inspection! Jason and his entire team, both in the field and in the office, are an absolute pleasure to work with. Their professionalism, knowledge, attention to detail, and commitment to customer service are outstanding. From scheduling the inspection to…
 >
-> 5★ · Alyson Leake · a week ago
+> 5★ · Brad Michalski · in the last week
 
-> Beau was a great home inspector and would ask him to inspect any home I bought.  I have a 3 star because I ordered an underground sewer line inspection expecting it to occur the day of the inspection or at least by the time they picked up the radon test. I had the home inspection on Thursday…
+> ⭐ 1/5 – Extremely Disappointing Home Inspection Experience Unfortunately, I had a terrible experience with this home inspection team. For such a significant investment as purchasing a home, I expected a thorough, professional and detailed inspection. What I received was far from that. The team…
 >
-> 3★ · Zachary Schmitt · 3 weeks ago
+> 1★ · Antony · 3 weeks ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

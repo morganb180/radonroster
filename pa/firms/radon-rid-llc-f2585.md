@@ -12,20 +12,19 @@ Phoenixville, PA · Montgomery County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F2585): your request goes to Radon-Rid LLC and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 4.7 out of 5 from 59 reviews · [Reviews on Google](https://maps.google.com/?cid=18132363498274617653&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
 > Marc did a great job! Professional clean install and very knowledgeable. Great results just 3 days post install (see pictured readings).
 >
-> 5★ · Brody Nesemann · 2 weeks ago
+> 5★ · Brody Nesemann · a month ago
 
 > Service was phenomenal. I sent an inquiry for a fan replacement since it was on its way out. Mike was very responsive, walked me through identifying the make & model, and ordered the replacement fan within a day. He updated me throughout the process and was able to schedule service within a…
 >
-> 5★ · Annie · 8 months ago
+> 5★ · Annie · 9 months ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

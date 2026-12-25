@@ -1,6 +1,6 @@
 ---
 title: "Pro-Spect Inspection Services: PA DEP Radon Testing (Dover, DE)"
-description: "Pro-Spect Inspection Services Inc (Dover, DE) is on PA DEP's certified radon testing list, with 11 certified people. Google 4.9 from 3,691 reviews. DEP cert IDs, free quote."
+description: "Pro-Spect Inspection Services Inc (Dover, DE) is on PA DEP's certified radon testing list, with 11 certified people. Google 4.9 from 3,737 reviews. DEP cert IDs, free quote."
 canonical: https://radonroster.com/pa/firms/pro-spect-inspection-services-inc-f3402/
 ---
 
@@ -12,20 +12,19 @@ Dover, DE · 11 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3402): your request goes to Pro-Spect Inspection Services Inc and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.9 out of 5 from 3,691 reviews · [Reviews on Google](https://maps.google.com/?cid=11765431321052998070&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+4.9 out of 5 from 3,737 reviews · [Reviews on Google](https://maps.google.com/?cid=11765431321052998070&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Pro-Spect did an excellent job inspecting my home. They are reasonably priced and will also price match. Alex, my inspector, was super helpful. He even changed a light bulb in my high ceiling that I could not reach per my request after the inspection was completed. I wish inspections were less…
+> Pro Spect was easy to work with from scheduling services to answering questions. Steve Byrnes was the inspector who was amazing to work with. Steve was professional, thorough, friendly, answered all my questions in detail and made me feel very comfortable. He pointed things out to me that I…
 >
-> 5★ · Dawn Bennett · in the last week
+> 5★ · Lynn Carroll · a month ago
 
-> I I am writing to express my appreciation for the excellent service Pro-spect Inspection Services provided.  Steve recently inspected my house and did a fantastic job. He arrived early, was friendly and prepared, and completed a thorough inspection of the entire property—including the crawl…
+> I cannot say enough wonderful things about the outstanding experience I had with my home inspector, Sean Klakring. From start to finish, he exceeded every expectation and demonstrated an exceptional level of expertise, knowledge, and professionalism. His attention to detail was truly impressive.…
 >
-> 5★ · Pat K · a week ago
+> 5★ · James Kirchner · a month ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

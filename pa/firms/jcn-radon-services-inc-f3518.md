@@ -12,16 +12,15 @@ Williamsport, PA · Lycoming County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3518): your request goes to Jcn Radon Services Inc and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 5.0 out of 5 from 1 review · [Reviews on Google](https://maps.google.com/?cid=6540614097942397371&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Tim at JCN worked on our high radon level and displayed skill and professionalism during a difficult mitigation process.  I highly recommend his company for anyone looking for radon mitigation!
+> Tim at JCN worked on our high radon level and displayed skill and professionalism during a difficult mitigation process. I highly recommend his company for anyone looking for radon mitigation!
 >
 > 5★ · Rich Moore · a year ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

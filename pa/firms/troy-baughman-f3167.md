@@ -16,20 +16,19 @@ Dubois, PA · Clearfield County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3167): your request goes to Troy Baughman and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.9 out of 5 from 219 reviews · [Reviews on Google](https://maps.google.com/?cid=2364693327352154191&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 223 reviews · [Reviews on Google](https://maps.google.com/?cid=2364693327352154191&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Troy did a great job inspecting the home we are looking to purchase. He kept us in the loop with text messages and emails.  The inspection report was very thorough and included pictures so we could see what he was seeing.
+> I live out of state and was buying a duplex sight unseen. The inspection report was thorough, clear, and laid out in a way that was easy to find things. It was color coded to rate the issues needing immediate attention, and included information on what type of tradesman I would need to correct…
 >
-> 5★ · Cbynja · a month ago
+> 5★ · Betsy Denhart · a week ago
 
-> The most comprehensive and exacting home inspection I have had in over 40 years of needing Home Inspections. No stone was left unturned and every aspect of the house was meticulously evaluated. The final report was superb, easy to read, and very understandable. I highly recommend Toby and his…
+> Troy did a great job inspecting the home we are looking to purchase. He kept us in the loop with text messages and emails. The inspection report was very thorough and included pictures so we could see what he was seeing.
 >
-> 5★ · Joe · 2 months ago
+> 5★ · Cbynja · 2 months ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

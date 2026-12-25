@@ -16,20 +16,19 @@ Alburtis, PA · Berks County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F2885): your request goes to Piotr Podolecki and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 29 reviews · [Reviews on Google](https://maps.google.com/?cid=17964588371798008878&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
-
-> We had a great experience working with Peter on our New radon system. From start to finish, the service was excellent. He was knowledgeable, punctual, professional, and friendly. He took the time to explain everything clearly, answered all of our questions, and made sure the work was done…
->
-> 5★ · Danitza · a week ago
+5.0 out of 5 from 28 reviews · [Reviews on Google](https://maps.google.com/?cid=17964588371798008878&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
 > Highly recommend! Long story short, I have hired Peter for two different projects- both radon remediation. I am impressed by his professionalism, know-how, and the result. Radon readings prior to installation were around 10. Now they are below 1.
 >
-> 5★ · I · a week ago
+> 5★ · I · a month ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+> He did an excellent job at a very competitive price. Extremely knowledgable, kind and professional. Our radon is now well below 1! Highly recommend!
+>
+> 5★ · Faith D'Amico · a month ago
+
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

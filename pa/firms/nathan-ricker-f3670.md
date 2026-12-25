@@ -14,6 +14,21 @@ Delaware, OH · 2 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3670): your request goes to Nathan Ricker and up to 2 other nearby certified pros.
 
+
+## Google rating
+
+5.0 out of 5 from 408 reviews · [Reviews on Google](https://maps.google.com/?cid=10115139190317998523&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+
+> We had a radon mitigation system installed at a condo we purchased recently. The entire project couldn’t have been easier. From start to finish, the process was explained clearly and the actual installation was performed quickly. The guys doing the work arrived on time and within 3 hours,…
+>
+> 5★ · Lora D · a month ago
+
+> We had Radon Reaperz out after I got a high reading on a at home test. They came highly recommended from multiple people in our neighborhood page! I can easily give them 5 stars for a job well done. They were so very informative, worked with us on placement of the system, and their installation…
+>
+> 5★ · Jenny Warrick · a month ago
+
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
+
 ## Contact
 
 * Address: 280 E Central Ave, Delaware, OH

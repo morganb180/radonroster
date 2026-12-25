@@ -12,20 +12,19 @@ Harleysville, PA · Montgomery County · 3 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F2962): your request goes to Musselman Home Inspection LLC and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-5.0 out of 5 from 431 reviews · [Reviews on Google](https://maps.google.com/?cid=17942378852571069177&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+5.0 out of 5 from 433 reviews · [Reviews on Google](https://maps.google.com/?cid=17942378852571069177&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+
+> I have been using Musselman for almost a year. And Dave is great, thorough and very informative. No issue there. However one week ago I needed one specific inspection, not a full home inspection. I got a complete run around. I called and went to voicemail jail several times. I waited for a…
+>
+> 1★ · Richelle Deane · a month ago
 
 > Couldn’t recommend these guys enough. Jon and Dave were incredibly nice and walked us through our future house and explained every single finding. They were able to accommodate our schedule and do a Sunday inspection for us. They are incredibly reasonable with pricing as well. Would 100% use…
 >
-> 5★ · Austin Gattinella · 4 weeks ago
+> 5★ · Austin Gattinella · a month ago
 
-> Hired them for our pre-drywall inspection and they did an excellent job! We had to switch the inspection 2 times and each time I contacted them they were so accommodating and friendly. Our inspector talked through what he was looking for during the process and was very thorough in the report.…
->
-> 5★ · Priscilla Burnside · a month ago
-
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

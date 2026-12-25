@@ -12,20 +12,19 @@ Harrisburg, PA · Dauphin County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F7458): your request goes to Enviroquest, Inc. and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.8 out of 5 from 317 reviews · [Reviews on Google](https://maps.google.com/?cid=6302638923228077971&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+4.8 out of 5 from 320 reviews · [Reviews on Google](https://maps.google.com/?cid=6302638923228077971&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+
+> Brent performed our home inspection and he was absolutely amazing! He did a very thorough job, explained everything he was doing and reasons for his remarks/ findings and was very knowledgeable throughout! The report was super detailed and organized. We appreciated his comments and suggestions.…
+>
+> 5★ · Kayla Wetzel · a week ago
 
 > As a first-time homebuyer, Enviroquest and their employee, Brent, were very helpful. The process was made clear, it was easy to make payment, and I learned a lot about the home I’m in the process of buying. They go above and beyond to make sure you have knowledge of the areas that need attention…
 >
-> 5★ · Alyson Wert · a week ago
+> 5★ · Alyson Wert · a month ago
 
-> Brent Durborow, my home inspector, was very knowledgeable, thorough and helpful for me. He explained everything to me (a first time home buyer) so I could understand easily the issues present within the house and ways to address them. He was also relaxed, friendly and professional. I recommend…
->
-> 5★ · Ryan Ralls · a week ago
-
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

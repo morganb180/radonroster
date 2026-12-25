@@ -16,20 +16,19 @@ Watsontown, PA · Northumberland County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3501): your request goes to Gary Barclay and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
 5.0 out of 5 from 27 reviews · [Reviews on Google](https://maps.google.com/?cid=9953390101582953943&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
+> Gary is a true asset to the first time home owner. He is thorough,knowledgeable and will share advice of the best way to fix something and the best products to use. I highly recommend him.
+>
+> 5★ · Ann Brecht · a month ago
+
 > Gary was very professional and very thorough. He take's his time and talk's with you explaining thing's he see's and will give recommendations on maintenance items and preventive maintenance as well. He knows exactly what to look for plus some. I would recommend Gary to any person who is looking…
 >
-> 5★ · Clayton Stahl · 2 weeks ago
+> 5★ · Clayton Stahl · a month ago
 
-> We had 3 inspections performed by Gary Barclay: residential, radon, and WDI prior to our purchasing a home.  We were very pleased with Gary.  He was very professional, helpful, and courteous.  He explained everything in detail and it was extremely easy to ask him questions.  He also said he…
->
-> 5★ · Barbara · a month ago
-
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

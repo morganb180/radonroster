@@ -1,6 +1,6 @@
 ---
 title: "Protect Environmental, LLC: PA DEP Radon Mitigation & Testing"
-description: "Protect Environmental, LLC (Louisville, KY) is on PA DEP's certified list for radon mitigation and testing, with 12 certified people. Google 4.9 from 88 reviews. Free quote."
+description: "Protect Environmental, LLC (Louisville, KY) is on PA DEP's certified list for radon mitigation and testing, with 12 certified people. Google 4.9 from 106 reviews. Free quote."
 canonical: https://radonroster.com/pa/firms/protect-environmental-llc-f3602/
 ---
 
@@ -12,20 +12,19 @@ Louisville, KY · 12 certified people
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3602): your request goes to Protect Environmental, LLC and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.9 out of 5 from 88 reviews · [Reviews on Google](https://maps.google.com/?cid=2557757631333706610&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+4.9 out of 5 from 106 reviews · [Reviews on Google](https://maps.google.com/?cid=2557757631333706610&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-> Today we had our mitigation system put in and Corey Dickerson was our technician. Cory was very informative and made sure that we understood everything that he was doing and answered any questions that we had.  We could not be more happy to have had a great tech helping us through something we…
+> They came out to replace my radon fan. Corey the technician was very professional, quick and knowledgable. It was an amazing experience from start to finish. I will definately use Protect Environmental again.
 >
-> 5★ · Pam Campbell · 2 weeks ago
+> 5★ · Leonard Parker · a week ago
 
-> Excellent job , our technician Mike Jones did a fantastic and very clean installation for my radon Mitigation system. 100% Recommended.
+> We had a great experience with protect environmental! Justin came out initially to perform our test and answer all of our questions about a potential system. Very knowledgeable and never felt rushed. A couple weeks later Mike and Corbin did a fantastic job with our install and were so efficient…
 >
-> 5★ · Robert Mercado · a month ago
+> 5★ · Meredith Gollinger · a week ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

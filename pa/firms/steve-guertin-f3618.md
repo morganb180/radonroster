@@ -16,20 +16,19 @@ Erie, PA · Erie County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F3618): your request goes to Steve Guertin and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.4 out of 5 from 33 reviews · [Reviews on Google](https://maps.google.com/?cid=21761986483907270&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+4.4 out of 5 from 34 reviews · [Reviews on Google](https://maps.google.com/?cid=21761986483907270&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+
+> We just used Steve for our home inspection. He was on time, courteous, knowledgable, and answered all the questions I had. We were pleased with his service and would recommend him to others.
+>
+> 5★ · LJ Miller · 2 weeks ago
 
 > Steve and Lisa were friendly and easy to work with. Steve was very knowledgeable and was able to answer all of my questions and put my concerns at ease. I feel much better after going over the property with him and am excited to buy my first home! Thank you Barn Owl!!
 >
-> 5★ · Leslie Young · a year ago
+> 5★ · Leslie Young · 2 years ago
 
-> I set up a home inspection for a property purchase. Steve was professional and courteous throughout the inspection, and was willing to share his expertise, stating what needed to be immediately fixed and what could possibly held off. He also offered advice on a few ways to fix certain issues.  A…
->
-> 5★ · Eric Peirce · 2 years ago
-
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

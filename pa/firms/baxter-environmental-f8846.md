@@ -12,20 +12,19 @@ Chambersburg, PA · Franklin County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F8846): your request goes to Baxter Environmental and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.6 out of 5 from 62 reviews · [Reviews on Google](https://maps.google.com/?cid=10090432643271433374&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+4.6 out of 5 from 61 reviews · [Reviews on Google](https://maps.google.com/?cid=10090432643271433374&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
 > Quick, efficient with the asbestos removal, friendly technicians and all very clean work. Would not hesitate to book services with Baxter again.
 >
-> 5★ · Harold Eugene · 2 weeks ago
+> 5★ · Harold Eugene · a month ago
 
-> We had a great experience with Baxter Environmental for mold remediation. Their team was professional, knowledgeable, and responsive throughout the entire process. They communicated clearly, completed the work efficiently, and gave us confidence that the job was done right. As a commercial real…
+> Arrived as promised, very professional about their service. Share with me their progress and finished as promised. Very neat Well kept work area.
 >
-> 5★ · Crystal Pheulpin · 4 months ago
+> 5★ · Larry Schwartz · a month ago
 
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact

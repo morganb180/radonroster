@@ -14,20 +14,19 @@ Pittsburgh, PA · Allegheny County · 1 certified person
 
 [Get a quote](https://radonroster.com/quotes/?firm=F8512): your request goes to Absolute Safeguard Ho and up to 2 other nearby certified pros.
 
-
 ## Google rating
 
-4.5 out of 5 from 100 reviews · [Reviews on Google](https://maps.google.com/?cid=10225604044794178279&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+4.5 out of 5 from 101 reviews · [Reviews on Google](https://maps.google.com/?cid=10225604044794178279&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
+
+> **Read the other one-star reviews and DO NOT HIRE THEM.** Our experience was an absolute nightmare. Dino was late delivering our inspection report, stopped responding after collecting ~$800, and was rude and condescending when we asked routine questions. We ultimately hired a competent…
+>
+> 1★ · Mark O · a week ago
 
 > Dino was great to work with. Super knowledgeable and very thorough, taking his time to work through the entire house. And the report arrived in a timely fashion. I would highly recommend using Dino to inspect your house.
 >
-> 5★ · Julie · a month ago
+> 5★ · Julie · 2 months ago
 
-> As soon as we started house hunting, we knew we would get our inspections done by Dino. What we didn’t know was how valuable his expertise would be in negotiating with sellers. His inspection on one property saved us at least $30,000 AND taught us what to look for in other homes. We made a…
->
-> 5★ · Larissa Symington · a month ago
-
-Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Nov 25, 2026.
+Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
 
 ## Contact
