@@ -12,7 +12,7 @@ html[data-site] body:has(.guide){background:#fff}
 #main .guide .g-lede{margin:0 0 14px;max-width:none;font-size:1.25rem;line-height:1.5;color:var(--ink);text-wrap:pretty}
 #main .guide .g-date{margin:0 0 40px;font-size:.875rem;color:var(--mute)}
 #main .guide h2{margin:52px 0 14px;padding:0;border:0;font-size:1.5rem;line-height:1.25;font-weight:650;letter-spacing:-.02em;color:var(--ink);text-wrap:balance}
-#main .guide .nb{white-space:nowrap}
+#main .guide .nb{white-space:nowrap;font-size:inherit}
 #main .guide h3{padding:0;border:0;margin:28px 0 6px;font-size:1.0625rem;line-height:1.4;font-weight:650;letter-spacing:-.005em;color:var(--ink)}
 #main .guide p{margin:0 0 16px;max-width:none;color:inherit;line-height:inherit}
 #main .guide ul,#main .guide ol{margin:0 0 20px;padding-left:1.25rem;max-width:none}
@@ -45,6 +45,16 @@ html[data-site] body:has(.guide){background:#fff}
 #main .guide .g-cta b{display:block;margin:0 0 4px;font-size:1.125rem;line-height:1.35;font-weight:650;color:var(--ink)}
 #main .guide .g-cta p{margin:0;font-size:.9375rem;line-height:1.5;color:var(--ink2)}
 #main .guide .g-cta .btn{flex:none;min-height:48px;padding:0 20px;margin:0;color:#fff;white-space:nowrap;text-decoration:none}
+/* data tables: compact, first column stays put when the table is wider than the screen */
+#main .guide .g-scroll{overflow-x:auto;margin:8px 0 12px;-webkit-overflow-scrolling:touch}
+#main .guide .g-data{width:100%;margin:0;font-size:.9375rem;line-height:1.4;font-variant-numeric:tabular-nums;border-collapse:separate;border-spacing:0}
+#main .guide .g-data th,#main .guide .g-data td{padding:10px 0 10px 16px;text-align:left;vertical-align:middle;border-bottom:1px solid var(--line)}
+#main .guide .g-data .r{text-align:right}
+#main .guide .g-data td.r{white-space:nowrap}
+#main .guide .g-data thead th{vertical-align:bottom;font-size:.8125rem;line-height:1.35}
+#main .guide .g-data th:first-child{position:sticky;left:0;padding-left:0;background:var(--bg,#fff);z-index:1}
+#main .guide .g-data tbody th{font-weight:500}
+#main .guide .g-more>p{margin:0;padding:0 0 20px;font-size:.9375rem}
 /* directory lists */
 #main .guide .g-dir{list-style:none;margin:8px 0 20px;padding:0;columns:3;column-gap:32px}
 #main .guide .g-dir li{margin:0;padding:0;break-inside:avoid;border-bottom:1px solid var(--line);color:var(--mute);font-size:.9375rem;font-variant-numeric:tabular-nums;display:flex;justify-content:space-between;align-items:center}
@@ -74,6 +84,9 @@ html[data-site] body:has(.guide){background:#fff}
  #main .guide .g-calc{padding:2px 16px 16px}
  #main .guide .g-cta{display:block;margin-top:44px;padding:20px}
  #main .guide .g-cta .btn{display:flex;width:100%;margin-top:16px}
+ #main .guide .g-data{font-size:.875rem}
+ #main .guide .g-data th,#main .guide .g-data td{padding-left:10px}
+ #main .guide .g-data thead th{font-size:.75rem}
  #main .guide .g-dir{columns:2;column-gap:20px}
  /* 3+ column tables become labelled rows, so nothing scrolls sideways */
  #main .guide .g-stack,#main .guide .g-stack tbody,#main .guide .g-stack tr,#main .guide .g-stack td,#main .guide .g-stack tbody th{display:block}

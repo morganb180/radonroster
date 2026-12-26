@@ -1,0 +1,16 @@
+{
+ "headline": "Radon mitigation cost in Pennsylvania",
+ "date": "2026-12-25",
+ "llms": "PA DEP's typical $800 to $1,200, HomeAdvisor's national range, an estimator, what changes the price, running costs and who pays in a sale",
+ "desc": "",
+ "faq": [
+  [
+   "Can I just seal the cracks?",
+   "No. EPA says sealing alone hasn't been shown to lower radon significantly or consistently."
+  ],
+  [
+   "Is it cheaper in a new home?",
+   "Usually. Building in the pipes costs about $350 to $500, according to PA DEP's home buyer's guide. A fan can be added later if a test shows you need it."
+  ]
+ ]
+}

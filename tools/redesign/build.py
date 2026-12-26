@@ -1005,24 +1005,37 @@ def _guide(slug, ext):
     return read(P("tools", "redesign", "guides", f"{slug}.{ext}"))
 
 
-TVM = json.loads(_guide("testing-vs-mitigation", "json"))
+def _guide_slugs():
+    root = P("tools", "redesign", "guides")
+    return sorted(os.path.relpath(os.path.join(d, f), root)[:-5].replace(os.sep, "/") for d, _, fs in os.walk(root) for f in fs if f.endswith(".json"))
 
 
-def upgrade_testing_vs_mitigation():
-    """/testing-vs-mitigation/: editorial guide body and .md twin from tools/redesign/guides/, styled by /assets/guide.css."""
-    path = P("testing-vs-mitigation", "index.html")
-    s = read(path)
-    a, z = s.index("<main"), s.index("</main>") + len("</main>")
-    s = s[:a] + '<main id="main" class="legacy">' + _guide("testing-vs-mitigation", "html") + "</main>" + s[z:]
-    h, body = s[: s.find("<body")], s[s.find("<body"):]
-    h = _drop_ld(h, lambda d: d.get("@type") == "FAQPage")
-    if TVM["faq"]:
-        h = h.replace("</head>", faq_jsonld(TVM["faq"]) + "</head>")
-    h = re.sub(r'("dateModified":\s*")[0-9-]+(")', r"\g<1>" + TVM["date"] + r"\g<2>", h)
-    h = re.sub(r'("@type": "Article", "headline": ")[^"]*', lambda m: m.group(1) + TVM["headline"], h)
-    h = h.replace('<link rel="stylesheet" href="/assets/guide.css">', "").replace("</head>", '<link rel="stylesheet" href="/assets/guide.css"></head>')
-    write(path, h + body)
-    write(P("testing-vs-mitigation.md"), _guide("testing-vs-mitigation", "md"))
+EDITORIAL = {s: json.loads(_guide(s, "json")) for s in _guide_slugs()}
+
+
+def _us(s):
+    """British -> US spelling, leaving URLs and filenames alone."""
+    return re.sub(r"(?<![-/\w])([Ll])icence(?!-data)", r"\1icense", s)
+
+
+def upgrade_editorial_guides():
+    """Editorial guide bodies and .md twins from tools/redesign/guides/, styled by /assets/guide.css."""
+    for slug, g in EDITORIAL.items():
+        path = P(*slug.split("/"), "index.html")
+        s = read(path)
+        a, z = s.index("<main"), s.index("</main>") + len("</main>")
+        s = s[:a] + '<main id="main" class="legacy">' + _guide(slug, "html") + "</main>" + s[z:]
+        h, body = s[: s.find("<body")], _us(s[s.find("<body"):])
+        h = _us(_drop_ld(h, lambda d: d.get("@type") == "FAQPage"))
+        if g["faq"]:
+            h = h.replace("</head>", faq_jsonld(g["faq"]) + "</head>")
+        h = re.sub(r'("dateModified":\s*")[0-9-]+(")', r"\g<1>" + g["date"] + r"\g<2>", h)
+        h = re.sub(r'("@type":\s*"Article",\s*"headline":\s*")[^"]*', lambda m: m.group(1) + g["headline"], h)
+        if g.get("desc"):
+            h = re.sub(r'(<meta (?:name|property)="(?:og:|twitter:)?description" content=")[^"]*', lambda m: m.group(1) + html.escape(g["desc"], quote=True), h)
+        h = h.replace('<link rel="stylesheet" href="/assets/guide.css">', "").replace("</head>", '<link rel="stylesheet" href="/assets/guide.css"></head>')
+        write(path, h + body)
+        write(P(*(slug + ".md").split("/")), _guide(slug, "md"))
 
 
 def update_sitemap_lastmod():
@@ -1031,24 +1044,25 @@ def update_sitemap_lastmod():
     urls = [SITE + "/guides/"] + [f"{SITE}/pa/firms/{f['slug']}/" for f in FIRMS.values()]
     for u in urls:
         s = re.sub(r"(<loc>" + re.escape(u) + r"</loc><lastmod>)[0-9-]+(</lastmod>)", r"\g<1>" + UPGRADE_DATE + r"\g<2>", s)
-    s = re.sub(r"(<loc>" + re.escape(SITE + "/testing-vs-mitigation/") + r"</loc><lastmod>)[0-9-]+(</lastmod>)", r"\g<1>" + TVM["date"] + r"\g<2>", s)
+    for slug, g in EDITORIAL.items():
+        s, n = re.subn(r"(<loc>" + re.escape(f"{SITE}/{slug}/") + r"</loc><lastmod>)[0-9-]+(</lastmod>)", r"\g<1>" + g["date"] + r"\g<2>", s)
+        assert n == 1, slug
     write(path, s)
 
 
 def update_llms():
-    note_tvm = ": " + TVM["llms"]
     note_guides = ": index of Radon Roster's radon guides for Pennsylvania homeowners, including testing, mitigation, costs, free test kits, real estate disclosure and local city hiring guides"
     for name in ("llms.txt", "llms-full.txt"):
         path = P(name)
         s = read(path)
-        for u, note in ((SITE + "/testing-vs-mitigation/", note_tvm), (SITE + "/guides/", note_guides)):
+        for u, note in [(f"{SITE}/{k}/", ": " + g["llms"]) for k, g in EDITORIAL.items() if g["llms"]] + [(SITE + "/guides/", note_guides)]:
             s = re.sub(r"(\n- \[[^\]]+\]\(" + re.escape(u) + r"\))(?::[^\n]*)?\n", lambda m: m.group(1) + note + "\n", s, count=1)
         write(path, s)
 
 
 def upgrade_guides():
     n = upgrade_guides_index()
-    upgrade_testing_vs_mitigation()
+    upgrade_editorial_guides()
     update_sitemap_lastmod()
     update_llms()
     return n

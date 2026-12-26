@@ -7,20 +7,20 @@ Radon Roster is for Pennsylvania homeowners, buyers, sellers, landlords and real
 ## Directory
 - [All 67 Pennsylvania counties](https://radonroster.com/pa/counties/): certified firms by county
 - [Pennsylvania cities](https://radonroster.com/pa/cities/): local radon test data and nearby firms
-- [Radon levels by county](https://radonroster.com/pa/radon-levels-by-county/): PA DEP test statistics table
+- [Radon levels by county](https://radonroster.com/pa/radon-levels-by-county/): share of basement and first-floor tests at or above 4 pCi/L, middle result and certified firms for all 67 Pennsylvania counties
 - [Pennsylvania radon map by county](https://radonroster.com/pa/radon-map/): interactive county map of the share of tests at or above 4 pCi/L, free to embed
-- [2026 PA radon data report](https://radonroster.com/pa/radon-data-report-2026/): which counties test highest, quotable stats, methodology and CSV
+- [2026 PA radon data report](https://radonroster.com/pa/radon-data-report-2026/): Fulton, Juniata and Perry test highest; 37% of 2,644,033 basement tests at or above 4 pCi/L; methodology and CSV
 - [Out-of-state firms certified in PA](https://radonroster.com/pa/out-of-state/)
 
 ## Guides
 - [All radon guides](https://radonroster.com/guides/): index of Radon Roster's radon guides for Pennsylvania homeowners, including testing, mitigation, costs, free test kits, real estate disclosure and local city hiring guides
-- [What is radon?](https://radonroster.com/what-is-radon/)
+- [What is radon?](https://radonroster.com/what-is-radon/): where radon comes from, how it gets into a house, the lung cancer risk by level, what level to fix and how common it is in Pennsylvania
 - [Radon testing vs mitigation](https://radonroster.com/testing-vs-mitigation/): testing measures the radon in your home and mitigation lowers it; which test to start with, what to do at each level, how a mitigation system works, and who can do the work in Pennsylvania
-- [Radon testing in Pennsylvania](https://radonroster.com/radon-testing-pennsylvania/): DIY kits vs DEP-certified testers, results, home-sale rules, cost, with sources
-- [Radon mitigation cost](https://radonroster.com/radon-mitigation-cost/): PA DEP typical range, labeled national ranges (HomeAdvisor 2026, EPA 2010), cost by method, running costs, who pays in a home sale, estimate tool
-- [Radon mitigation in Pennsylvania](https://radonroster.com/radon-mitigation-pennsylvania/): how systems work, certification, follow-up test
-- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/): how to order the free American Lung Association and PA DEP kit, other free DEP and county kits, $20-$30 options if supplies run out, and what to do if you test high, with sources
-- [PA real estate radon disclosure](https://radonroster.com/pa/real-estate-radon-disclosure/)
+- [Radon testing in Pennsylvania](https://radonroster.com/radon-testing-pennsylvania/): how to place and run a test, what each result means, home sale rules, kit and professional prices, and results for Pittsburgh, York, Lancaster and Harrisburg
+- [Radon mitigation cost](https://radonroster.com/radon-mitigation-cost/): PA DEP's typical $800 to $1,200, HomeAdvisor's national range, an estimator, what changes the price, running costs and who pays in a sale
+- [Radon mitigation in Pennsylvania](https://radonroster.com/radon-mitigation-pennsylvania/): when to fix a home, how a radon system works, what happens on installation day and how to hire a DEP-certified mitigator
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/): who qualifies for the free American Lung Association and PA DEP kit, how to order, other free kits in Pennsylvania and the $20 fallback
+- [PA real estate radon disclosure](https://radonroster.com/pa/real-estate-radon-disclosure/): what Pennsylvania sellers must tell buyers about radon, what the state form asks and the rules for tests during a sale
 - [Get free quotes](https://radonroster.com/quotes/): one request sent to up to 3 nearby DEP-certified firms
 
 ## For contractors

@@ -1,0 +1,12 @@
+{
+ "headline": "What is radon?",
+ "date": "2026-12-25",
+ "llms": "where radon comes from, how it gets into a house, the lung cancer risk by level, what level to fix and how common it is in Pennsylvania",
+ "desc": "",
+ "faq": [
+  [
+   "Does opening windows help?",
+   "Only for a while. Radon usually returns to its old level within about 12 hours of closing them."
+  ]
+ ]
+}

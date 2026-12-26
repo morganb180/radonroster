@@ -6,78 +6,92 @@ canonical: https://radonroster.com/pa/radon-levels-by-county/
 
 # Pennsylvania radon levels by county
 
-Computed 2026-10-11 from PA DEP's [Radon Test Results, September 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (PA Open Data Portal, public domain). Statewide, 37% of 2,644,033 basement tests were at or above 4 pCi/L. These are tests reported to DEP, not a random survey: repeat and post-mitigation tests are included. Basement readings usually run higher than living-floor readings.
+Statewide, **37%** of basement radon tests came back at or above 4 pCi/L, the level where EPA says to fix a home. Find your county below, ranked from highest to lowest.
 
-**See it on a map:** [Pennsylvania radon map by county](https://radonroster.com/pa/radon-map/) (free to embed) · **Read the analysis:** [2026 data report](https://radonroster.com/pa/radon-data-report-2026/)
+Updated Dec 25, 2026
 
-For EPA's county zone classifications, see the [EPA Map of Radon Zones](https://www.epa.gov/radon/epa-map-radon-zones). EPA recommends fixing a home at 4 pCi/L or more and considering it between 2 and 4 pCi/L ([EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean)).
+| County | At or above 4 | Tests | Middle result | 1st floor at or above 4 |
+| --- | --- | --- | --- | --- |
+| [Fulton](https://radonroster.com/pa/county/fulton/) | 70% | 707 | 7.6 | 52% |
+| [Juniata](https://radonroster.com/pa/county/juniata/) | 62% | 1,802 | 5.6 | 45% |
+| [Perry](https://radonroster.com/pa/county/perry/) | 61% | 5,953 | 6.0 | 39% |
+| [Lebanon](https://radonroster.com/pa/county/lebanon/) | 60% | 26,763 | 6.3 | 37% |
+| [Mifflin](https://radonroster.com/pa/county/mifflin/) | 59% | 3,773 | 5.5 | 53% |
+| [Franklin](https://radonroster.com/pa/county/franklin/) | 59% | 20,850 | 5.2 | 37% |
+| [York](https://radonroster.com/pa/county/york/) | 56% | 81,840 | 4.9 | 33% |
+| [Centre](https://radonroster.com/pa/county/centre/) | 56% | 39,814 | 5.2 | 42% |
+| [Jefferson](https://radonroster.com/pa/county/jefferson/) | 56% | 4,562 | 4.7 | 28% |
+| [Schuylkill](https://radonroster.com/pa/county/schuylkill/) | 56% | 18,758 | 4.9 | 30% |
+| [Bedford](https://radonroster.com/pa/county/bedford/) | 55% | 4,040 | 4.7 | 23% |
+| [Cumberland](https://radonroster.com/pa/county/cumberland/) | 55% | 76,621 | 4.8 | 37% |
+| [Lancaster](https://radonroster.com/pa/county/lancaster/) | 55% | 109,372 | 4.7 | 39% |
+| [Armstrong](https://radonroster.com/pa/county/armstrong/) | 53% | 4,627 | 4.3 | 24% |
+| [Huntingdon](https://radonroster.com/pa/county/huntingdon/) | 53% | 3,984 | 4.3 | 25% |
+| [Clearfield](https://radonroster.com/pa/county/clearfield/) | 53% | 10,793 | 4.3 | 27% |
+| [Carbon](https://radonroster.com/pa/county/carbon/) | 53% | 9,429 | 4.4 | 23% |
+| [Potter](https://radonroster.com/pa/county/potter/) | 51% | 1,636 | 4.1 | 20% |
+| [Dauphin](https://radonroster.com/pa/county/dauphin/) | 51% | 67,255 | 4.1 | 24% |
+| [Columbia](https://radonroster.com/pa/county/columbia/) | 51% | 10,285 | 4.1 | 24% |
+| [Berks](https://radonroster.com/pa/county/berks/) | 51% | 78,443 | 4.0 | 37% |
+| [Snyder](https://radonroster.com/pa/county/snyder/) | 50% | 4,749 | 4.0 | 20% |
+| [Bradford](https://radonroster.com/pa/county/bradford/) | 49% | 4,704 | 3.8 | 27% |
+| [Cameron](https://radonroster.com/pa/county/cameron/) | 49% | 439 | 3.9 | 40% |
+| [Forest](https://radonroster.com/pa/county/forest/) | 49% | 261 | 3.6 | 21% |
+| [Beaver](https://radonroster.com/pa/county/beaver/) | 48% | 30,533 | 3.8 | 33% |
+| [Northampton](https://radonroster.com/pa/county/northampton/) | 48% | 78,045 | 3.7 | 26% |
+| [Elk](https://radonroster.com/pa/county/elk/) | 48% | 3,519 | 3.8 | 26% |
+| [Clarion](https://radonroster.com/pa/county/clarion/) | 48% | 3,576 | 3.8 | 20% |
+| [Warren](https://radonroster.com/pa/county/warren/) | 47% | 3,863 | 3.7 | 26% |
+| [Lehigh](https://radonroster.com/pa/county/lehigh/) | 47% | 85,538 | 3.6 | 29% |
+| [Butler](https://radonroster.com/pa/county/butler/) | 47% | 45,628 | 3.6 | 30% |
+| [Northumberland](https://radonroster.com/pa/county/northumberland/) | 46% | 10,034 | 3.6 | 16% |
+| [Monroe](https://radonroster.com/pa/county/monroe/) | 46% | 39,824 | 3.6 | 17% |
+| [Venango](https://radonroster.com/pa/county/venango/) | 46% | 5,018 | 3.6 | 22% |
+| [Lycoming](https://radonroster.com/pa/county/lycoming/) | 46% | 15,471 | 3.6 | 21% |
+| [Indiana](https://radonroster.com/pa/county/indiana/) | 46% | 9,119 | 3.6 | 24% |
+| [Clinton](https://radonroster.com/pa/county/clinton/) | 46% | 4,724 | 3.5 | 19% |
+| [Union](https://radonroster.com/pa/county/union/) | 45% | 8,075 | 3.5 | 19% |
+| [Adams](https://radonroster.com/pa/county/adams/) | 44% | 16,668 | 3.4 | 17% |
+| [Somerset](https://radonroster.com/pa/county/somerset/) | 44% | 5,585 | 3.4 | 22% |
+| [Cambria](https://radonroster.com/pa/county/cambria/) | 43% | 16,349 | 3.4 | 22% |
+| [Wyoming](https://radonroster.com/pa/county/wyoming/) | 43% | 4,072 | 3.4 | 14% |
+| [Blair](https://radonroster.com/pa/county/blair/) | 43% | 17,390 | 3.2 | 22% |
+| [Tioga](https://radonroster.com/pa/county/tioga/) | 42% | 3,242 | 3.2 | 15% |
+| [Montour](https://radonroster.com/pa/county/montour/) | 42% | 4,297 | 3.2 | 20% |
+| [Susquehanna](https://radonroster.com/pa/county/susquehanna/) | 41% | 3,719 | 3.2 | 13% |
+| [Westmoreland](https://radonroster.com/pa/county/westmoreland/) | 40% | 66,800 | 3.2 | 25% |
+| [Sullivan](https://radonroster.com/pa/county/sullivan/) | 39% | 622 | 3.1 | 16% |
+| [Pike](https://radonroster.com/pa/county/pike/) | 38% | 21,604 | 2.9 | 13% |
+| [Lawrence](https://radonroster.com/pa/county/lawrence/) | 38% | 9,105 | 3.1 | 23% |
+| [Mercer](https://radonroster.com/pa/county/mercer/) | 35% | 9,723 | 2.9 | 13% |
+| [Crawford](https://radonroster.com/pa/county/crawford/) | 35% | 5,647 | 2.8 | 11% |
+| [Washington](https://radonroster.com/pa/county/washington/) | 34% | 38,759 | 2.9 | 21% |
+| [Allegheny](https://radonroster.com/pa/county/allegheny/) | 34% | 311,850 | 2.7 | 21% |
+| [Greene](https://radonroster.com/pa/county/greene/) | 34% | 1,562 | 2.8 | 16% |
+| [Fayette](https://radonroster.com/pa/county/fayette/) | 34% | 7,625 | 2.9 | 16% |
+| [Chester](https://radonroster.com/pa/county/chester/) | 31% | 212,529 | 2.4 | 20% |
+| [Bucks](https://radonroster.com/pa/county/bucks/) | 31% | 199,252 | 2.5 | 14% |
+| [Luzerne](https://radonroster.com/pa/county/luzerne/) | 31% | 55,278 | 2.4 | 11% |
+| [Wayne](https://radonroster.com/pa/county/wayne/) | 29% | 14,704 | 2.4 | 11% |
+| [Erie](https://radonroster.com/pa/county/erie/) | 28% | 41,146 | 2.2 | 14% |
+| [Montgomery](https://radonroster.com/pa/county/montgomery/) | 28% | 296,621 | 2.4 | 12% |
+| [Lackawanna](https://radonroster.com/pa/county/lackawanna/) | 28% | 36,863 | 2.3 | 9% |
+| [McKean](https://radonroster.com/pa/county/mckean/) | 27% | 1,583 | 2.1 | 8% |
+| [Delaware](https://radonroster.com/pa/county/delaware/) | 20% | 151,566 | 2.0 | 8% |
+| [Philadelphia](https://radonroster.com/pa/county/philadelphia/) | 12% | 155,445 | 1.7 | 5% |
 
-| Rank | County | Basement tests | Median (pCi/L) | % basement ≥ 4 | % first floor ≥ 4 | Certified firms |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Fulton](https://radonroster.com/pa/county/fulton/) | 707 | 7.6 | 70% | 52% | 0 |
-| 2 | [Juniata](https://radonroster.com/pa/county/juniata/) | 1,802 | 5.6 | 62% | 45% | 0 |
-| 3 | [Perry](https://radonroster.com/pa/county/perry/) | 5,953 | 6.0 | 61% | 39% | 1 |
-| 4 | [Lebanon](https://radonroster.com/pa/county/lebanon/) | 26,763 | 6.3 | 60% | 37% | 4 |
-| 5 | [Mifflin](https://radonroster.com/pa/county/mifflin/) | 3,773 | 5.5 | 59% | 53% | 1 |
-| 6 | [Franklin](https://radonroster.com/pa/county/franklin/) | 20,850 | 5.2 | 59% | 37% | 5 |
-| 7 | [York](https://radonroster.com/pa/county/york/) | 81,840 | 4.9 | 56% | 33% | 8 |
-| 8 | [Centre](https://radonroster.com/pa/county/centre/) | 39,814 | 5.2 | 56% | 42% | 4 |
-| 9 | [Jefferson](https://radonroster.com/pa/county/jefferson/) | 4,562 | 4.7 | 56% | 28% | 0 |
-| 10 | [Schuylkill](https://radonroster.com/pa/county/schuylkill/) | 18,758 | 4.9 | 56% | 30% | 5 |
-| 11 | [Bedford](https://radonroster.com/pa/county/bedford/) | 4,040 | 4.7 | 55% | 23% | 1 |
-| 12 | [Cumberland](https://radonroster.com/pa/county/cumberland/) | 76,621 | 4.8 | 55% | 37% | 6 |
-| 13 | [Lancaster](https://radonroster.com/pa/county/lancaster/) | 109,372 | 4.7 | 55% | 39% | 9 |
-| 14 | [Armstrong](https://radonroster.com/pa/county/armstrong/) | 4,627 | 4.3 | 53% | 24% | 2 |
-| 15 | [Huntingdon](https://radonroster.com/pa/county/huntingdon/) | 3,984 | 4.3 | 53% | 25% | 3 |
-| 16 | [Clearfield](https://radonroster.com/pa/county/clearfield/) | 10,793 | 4.3 | 53% | 27% | 1 |
-| 17 | [Carbon](https://radonroster.com/pa/county/carbon/) | 9,429 | 4.4 | 53% | 23% | 2 |
-| 18 | [Potter](https://radonroster.com/pa/county/potter/) | 1,636 | 4.1 | 51% | 20% | 0 |
-| 19 | [Dauphin](https://radonroster.com/pa/county/dauphin/) | 67,255 | 4.1 | 51% | 24% | 8 |
-| 20 | [Columbia](https://radonroster.com/pa/county/columbia/) | 10,285 | 4.1 | 51% | 24% | 2 |
-| 21 | [Berks](https://radonroster.com/pa/county/berks/) | 78,443 | 4.0 | 51% | 37% | 9 |
-| 22 | [Snyder](https://radonroster.com/pa/county/snyder/) | 4,749 | 4.0 | 50% | 20% | 2 |
-| 23 | [Bradford](https://radonroster.com/pa/county/bradford/) | 4,704 | 3.8 | 49% | 27% | 1 |
-| 24 | [Cameron](https://radonroster.com/pa/county/cameron/) | 439 | 3.9 | 49% | 40% | 0 |
-| 25 | [Forest](https://radonroster.com/pa/county/forest/) | 261 | 3.6 | 49% | 21% | 0 |
-| 26 | [Beaver](https://radonroster.com/pa/county/beaver/) | 30,533 | 3.8 | 48% | 33% | 6 |
-| 27 | [Northampton](https://radonroster.com/pa/county/northampton/) | 78,045 | 3.7 | 48% | 26% | 7 |
-| 28 | [Elk](https://radonroster.com/pa/county/elk/) | 3,519 | 3.8 | 48% | 26% | 1 |
-| 29 | [Clarion](https://radonroster.com/pa/county/clarion/) | 3,576 | 3.8 | 48% | 20% | 0 |
-| 30 | [Warren](https://radonroster.com/pa/county/warren/) | 3,863 | 3.7 | 47% | 26% | 1 |
-| 31 | [Lehigh](https://radonroster.com/pa/county/lehigh/) | 85,538 | 3.6 | 47% | 29% | 11 |
-| 32 | [Butler](https://radonroster.com/pa/county/butler/) | 45,628 | 3.6 | 47% | 30% | 12 |
-| 33 | [Northumberland](https://radonroster.com/pa/county/northumberland/) | 10,034 | 3.6 | 46% | 16% | 1 |
-| 34 | [Monroe](https://radonroster.com/pa/county/monroe/) | 39,824 | 3.6 | 46% | 17% | 11 |
-| 35 | [Venango](https://radonroster.com/pa/county/venango/) | 5,018 | 3.6 | 46% | 22% | 2 |
-| 36 | [Lycoming](https://radonroster.com/pa/county/lycoming/) | 15,471 | 3.6 | 46% | 21% | 2 |
-| 37 | [Indiana](https://radonroster.com/pa/county/indiana/) | 9,119 | 3.6 | 46% | 24% | 2 |
-| 38 | [Clinton](https://radonroster.com/pa/county/clinton/) | 4,724 | 3.5 | 46% | 19% | 2 |
-| 39 | [Union](https://radonroster.com/pa/county/union/) | 8,075 | 3.5 | 45% | 19% | 1 |
-| 40 | [Adams](https://radonroster.com/pa/county/adams/) | 16,668 | 3.4 | 44% | 17% | 6 |
-| 41 | [Somerset](https://radonroster.com/pa/county/somerset/) | 5,585 | 3.4 | 44% | 22% | 1 |
-| 42 | [Cambria](https://radonroster.com/pa/county/cambria/) | 16,349 | 3.4 | 43% | 22% | 4 |
-| 43 | [Wyoming](https://radonroster.com/pa/county/wyoming/) | 4,072 | 3.4 | 43% | 14% | 0 |
-| 44 | [Blair](https://radonroster.com/pa/county/blair/) | 17,390 | 3.2 | 43% | 22% | 3 |
-| 45 | [Tioga](https://radonroster.com/pa/county/tioga/) | 3,242 | 3.2 | 42% | 15% | 1 |
-| 46 | [Montour](https://radonroster.com/pa/county/montour/) | 4,297 | 3.2 | 42% | 20% | 0 |
-| 47 | [Susquehanna](https://radonroster.com/pa/county/susquehanna/) | 3,719 | 3.2 | 41% | 13% | 1 |
-| 48 | [Westmoreland](https://radonroster.com/pa/county/westmoreland/) | 66,800 | 3.2 | 40% | 25% | 17 |
-| 49 | [Sullivan](https://radonroster.com/pa/county/sullivan/) | 622 | 3.1 | 39% | 16% | 0 |
-| 50 | [Pike](https://radonroster.com/pa/county/pike/) | 21,604 | 2.9 | 38% | 13% | 7 |
-| 51 | [Lawrence](https://radonroster.com/pa/county/lawrence/) | 9,105 | 3.1 | 38% | 23% | 2 |
-| 52 | [Mercer](https://radonroster.com/pa/county/mercer/) | 9,723 | 2.9 | 35% | 13% | 0 |
-| 53 | [Crawford](https://radonroster.com/pa/county/crawford/) | 5,647 | 2.8 | 35% | 11% | 3 |
-| 54 | [Washington](https://radonroster.com/pa/county/washington/) | 38,759 | 2.9 | 34% | 21% | 7 |
-| 55 | [Allegheny](https://radonroster.com/pa/county/allegheny/) | 311,850 | 2.7 | 34% | 21% | 44 |
-| 56 | [Greene](https://radonroster.com/pa/county/greene/) | 1,562 | 2.8 | 34% | 16% | 0 |
-| 57 | [Fayette](https://radonroster.com/pa/county/fayette/) | 7,625 | 2.9 | 34% | 16% | 3 |
-| 58 | [Chester](https://radonroster.com/pa/county/chester/) | 212,529 | 2.4 | 31% | 20% | 18 |
-| 59 | [Bucks](https://radonroster.com/pa/county/bucks/) | 199,252 | 2.5 | 31% | 14% | 19 |
-| 60 | [Luzerne](https://radonroster.com/pa/county/luzerne/) | 55,278 | 2.4 | 31% | 11% | 13 |
-| 61 | [Wayne](https://radonroster.com/pa/county/wayne/) | 14,704 | 2.4 | 29% | 11% | 4 |
-| 62 | [Erie](https://radonroster.com/pa/county/erie/) | 41,146 | 2.2 | 28% | 14% | 6 |
-| 63 | [Montgomery](https://radonroster.com/pa/county/montgomery/) | 296,621 | 2.4 | 28% | 12% | 29 |
-| 64 | [Lackawanna](https://radonroster.com/pa/county/lackawanna/) | 36,863 | 2.3 | 28% | 9% | 9 |
-| 65 | [McKean](https://radonroster.com/pa/county/mckean/) | 1,583 | 2.1 | 27% | 8% | 0 |
-| 66 | [Delaware](https://radonroster.com/pa/county/delaware/) | 151,566 | 2.0 | 20% | 8% | 12 |
-| 67 | [Philadelphia](https://radonroster.com/pa/county/philadelphia/) | 155,445 | 1.7 | 12% | 5% | 10 |
+Basement tests unless marked, in pCi/L. Our analysis of [PA DEP test results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), retrieved October 11, 2026. These are tests people reported, not a random sample, and they include repeat tests and tests after a fix.
+
+A low county figure doesn't clear your house. Only a [test](https://radonroster.com/radon-testing-pennsylvania/) can tell you that.
+
+You can also [see this on a map](https://radonroster.com/pa/radon-map/), read [what stands out](https://radonroster.com/pa/radon-data-report-2026/), or check [EPA's radon zones](https://www.epa.gov/radon/epa-map-radon-zones).
+
+**Need a certified radon pro?** We connect you with up to 3 nearby certified firms. They contact you directly. [Get free quotes](https://radonroster.com/quotes/)
+
+## Related guides
+
+- [Radon testing in Pennsylvania](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits](https://radonroster.com/free-radon-test-kit-pennsylvania/)
+- [Radon mitigation cost](https://radonroster.com/radon-mitigation-cost/)
+
+Sources are linked where they are used. General information, not legal advice.

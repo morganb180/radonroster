@@ -4,13 +4,32 @@ description: "What PA sellers must disclose about radon, what the Seller's Prope
 canonical: https://radonroster.com/pa/real-estate-radon-disclosure/
 ---
 
-# PA real estate radon disclosure basics
+# Radon disclosure in a Pennsylvania home sale
 
-General information, not legal advice. Talk to your agent or attorney about your transaction.
+You have to tell the buyer what you know about radon in your home, but you **don't have to test**. The state's disclosure form asks about radon by name.
 
-* **Sellers must disclose known material defects.** Pennsylvania's Real Estate Seller Disclosure Law requires sellers to give buyers a property disclosure statement before signing an agreement of transfer. By statute, the form must cover the "presence of hazardous substances" ([68 Pa.C.S. Chapter 73, §§ 7303-7304](https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/68/00.073..HTM)).
-* **The form asks about radon by name.** The State Real Estate Commission's minimum Seller's Property Disclosure Statement asks whether the seller knows of hazardous substances "including, but not limited to, asbestos, ... radon, lead paint...", and whether the property has been tested ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html), item 14).
-* **No duty to test.** The seller doesn't have to investigate, but must not make false or misleading statements or fail to disclose a known material defect ([68 Pa.C.S. § 7308](https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/68/00.073..HTM)).
-* **Real estate radon tests have rules.** DEP regulations require certified testers to follow anti-tampering procedures for real estate tests, including a signed non-interference agreement ([25 Pa. Code Ch. 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)).
+Updated Dec 25, 2026
 
-Buying? Many buyers order a radon test during the inspection period. [Find a DEP-certified tester](https://radonroster.com/pa/counties/).
+## If you're selling
+
+Give the buyer a property disclosure statement before either of you signs the sales agreement. It asks whether you know of radon in the home, and whether it has been tested.
+
+You don't have to investigate. But you can't make a false or misleading statement, or leave out a serious problem you know about.
+
+Sources: [Real Estate Seller Disclosure Law](https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/68/00.073..HTM) and the state form, [49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html).
+
+## If you're buying
+
+Order a test during your inspection period. The tester must be DEP-certified and follow anti-tampering rules, including an agreement from everyone in the home not to interfere ([25 Pa. Code Ch. 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)).
+
+If it comes back at 4 pCi/L or higher, agree in writing on who pays for the fix and when. See [what a system costs](https://radonroster.com/radon-mitigation-cost/).
+
+**Need a radon test for a sale?** We connect you with up to 3 nearby certified firms. They contact you directly. [Get free quotes](https://radonroster.com/quotes/)
+
+## Related guides
+
+- [Radon testing in Pennsylvania](https://radonroster.com/radon-testing-pennsylvania/)
+- [Radon mitigation cost](https://radonroster.com/radon-mitigation-cost/)
+- [Radon levels by county](https://radonroster.com/pa/radon-levels-by-county/)
+
+Sources are linked where they are used. General information, not legal advice.

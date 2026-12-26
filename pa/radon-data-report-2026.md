@@ -6,52 +6,61 @@ canonical: https://radonroster.com/pa/radon-data-report-2026/
 
 # Which Pennsylvania counties test highest for radon?
 
-Data report, October 2026. Fulton, Juniata and Perry counties had the highest share of basement radon tests at or above EPA's 4 pCi/L action level in PA DEP's public test records. Statewide, 37% of 2,644,033 basement tests crossed that line.
+Fulton, Juniata and Perry. Across the state, **37%** of 2,644,033 basement tests reported to PA DEP were at or above EPA's action level of 4 pCi/L.
 
-## Press summary
+Updated Dec 25, 2026
 
-Quotable findings (Radon Roster analysis of PA DEP radon test data, retrieved 2026-10-11):
+## The 10 highest
 
-1. 37% of Pennsylvania basement radon tests reported to DEP (985,388 of 2,644,033) were at or above EPA's 4 pCi/L action level.
-2. Fulton County had the highest share: 70% of 707 basement tests at or above 4 pCi/L, nearly 6 times the rate in Philadelphia (12%), the lowest.
-3. In 22 of Pennsylvania's 67 counties, at least half of all basement radon tests were at or above 4 pCi/L.
-4. Even in Philadelphia, the lowest-share county, 18,896 basement tests were at or above 4 pCi/L.
-5. 3 of the 10 counties with the highest shares (Fulton, Juniata and Jefferson) have no DEP-certified radon firm with a business address in the county.
-
-Suggested credit: "Radon Roster analysis of PA DEP radon test data" with a link to https://radonroster.com/pa/radon-data-report-2026/. Media contact: hello@radonroster.com. Embeddable map: https://radonroster.com/pa/radon-map/. CSV: https://radonroster.com/pa/radon-data-report-2026/pa-radon-by-county-2026.csv
-
-## Which 10 Pennsylvania counties have the highest radon test results?
-
-| Rank | County | % basement ≥ 4 | Basement tests | Median (pCi/L) | % first floor ≥ 4 | Certified firms based in county |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Fulton](https://radonroster.com/pa/county/fulton/) | 70% | 707 | 7.6 | 52% | 0 |
-| 2 | [Juniata](https://radonroster.com/pa/county/juniata/) | 62% | 1,802 | 5.6 | 45% | 0 |
-| 3 | [Perry](https://radonroster.com/pa/county/perry/) | 61% | 5,953 | 6.0 | 39% | 1 |
-| 4 | [Lebanon](https://radonroster.com/pa/county/lebanon/) | 60% | 26,763 | 6.3 | 37% | 4 |
-| 5 | [Mifflin](https://radonroster.com/pa/county/mifflin/) | 59% | 3,773 | 5.5 | 53% | 1 |
-| 6 | [Franklin](https://radonroster.com/pa/county/franklin/) | 59% | 20,850 | 5.2 | 37% | 5 |
-| 7 | [York](https://radonroster.com/pa/county/york/) | 56% | 81,840 | 4.9 | 33% | 8 |
-| 8 | [Centre](https://radonroster.com/pa/county/centre/) | 56% | 39,814 | 5.2 | 42% | 4 |
-| 9 | [Jefferson](https://radonroster.com/pa/county/jefferson/) | 56% | 4,562 | 4.7 | 28% | 0 |
-| 10 | [Schuylkill](https://radonroster.com/pa/county/schuylkill/) | 56% | 18,758 | 4.9 | 30% | 5 |
-
-## Which Pennsylvania counties had the lowest radon test results?
-
-| Rank | County | % basement ≥ 4 | Basement tests | Median (pCi/L) |
+| County | At or above 4 | Tests | Middle result | 1st floor at or above 4 |
 | --- | --- | --- | --- | --- |
-| 67 | [Philadelphia](https://radonroster.com/pa/county/philadelphia/) | 12% | 155,445 | 1.7 |
-| 66 | [Delaware](https://radonroster.com/pa/county/delaware/) | 20% | 151,566 | 2.0 |
-| 65 | [McKean](https://radonroster.com/pa/county/mckean/) | 27% | 1,583 | 2.1 |
-| 64 | [Lackawanna](https://radonroster.com/pa/county/lackawanna/) | 28% | 36,863 | 2.3 |
-| 63 | [Montgomery](https://radonroster.com/pa/county/montgomery/) | 28% | 296,621 | 2.4 |
+| [Fulton](https://radonroster.com/pa/county/fulton/) | 70% | 707 | 7.6 | 52% |
+| [Juniata](https://radonroster.com/pa/county/juniata/) | 62% | 1,802 | 5.6 | 45% |
+| [Perry](https://radonroster.com/pa/county/perry/) | 61% | 5,953 | 6.0 | 39% |
+| [Lebanon](https://radonroster.com/pa/county/lebanon/) | 60% | 26,763 | 6.3 | 37% |
+| [Mifflin](https://radonroster.com/pa/county/mifflin/) | 59% | 3,773 | 5.5 | 53% |
+| [Franklin](https://radonroster.com/pa/county/franklin/) | 59% | 20,850 | 5.2 | 37% |
+| [York](https://radonroster.com/pa/county/york/) | 56% | 81,840 | 4.9 | 33% |
+| [Centre](https://radonroster.com/pa/county/centre/) | 56% | 39,814 | 5.2 | 42% |
+| [Jefferson](https://radonroster.com/pa/county/jefferson/) | 56% | 4,562 | 4.7 | 28% |
+| [Schuylkill](https://radonroster.com/pa/county/schuylkill/) | 56% | 18,758 | 4.9 | 30% |
 
-Allegheny County, the most-tested county with 311,850 basement tests, had 34% at or above 4 pCi/L.
+## The 5 lowest
 
-## Methodology
+| County | At or above 4 | Tests | Middle result |
+| --- | --- | --- | --- |
+| [Philadelphia](https://radonroster.com/pa/county/philadelphia/) | 12% | 155,445 | 1.7 |
+| [Delaware](https://radonroster.com/pa/county/delaware/) | 20% | 151,566 | 2.0 |
+| [McKean](https://radonroster.com/pa/county/mckean/) | 27% | 1,583 | 2.1 |
+| [Lackawanna](https://radonroster.com/pa/county/lackawanna/) | 28% | 36,863 | 2.3 |
+| [Montgomery](https://radonroster.com/pa/county/montgomery/) | 28% | 296,621 | 2.4 |
 
-- Data: PA DEP, [Radon Test Results, September 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), county aggregates retrieved 2026-10-11.
-- Measure: basement results at or above 4.0 pCi/L divided by all basement results, per county. First floor computed the same way.
-- Statewide: 985,388 of 2,644,033 basement results (37%), test-weighted. First floor: 78,826 of 396,546 (20%).
-- Ranking by unrounded share; shown rounded. Medians are DEP basement results as aggregated at retrieval.
-- Certified firms: firms with a business address in the county on PA DEP certification lists dated 10/01/2026.
-- Limits: tests reported to DEP, not a random sample of homes; repeat, real estate and post-mitigation tests included; small counties swing more.
+Our analysis of [PA DEP test results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), September 1986 to October 11, 2026. Basement tests unless marked, in pCi/L (picocuries per liter).
+
+[See all 67 counties](https://radonroster.com/pa/radon-levels-by-county/), [view the map](https://radonroster.com/pa/radon-map/) or [download the CSV](https://radonroster.com/pa/radon-data-report-2026/pa-radon-by-county-2026.csv).
+
+## What stands out
+
+- In 22 of 67 counties, at least half of basement tests were at or above 4 pCi/L.
+- Low doesn't mean safe. Philadelphia ranks last, and 18,896 basement tests there still reached 4 pCi/L.
+- Fulton, Juniata and Jefferson are in the top 10, but have no DEP-certified firm based in the county.
+- First floors run lower. 20% of 396,546 first-floor tests reached 4 pCi/L.
+
+## How we counted
+
+- The share is basement results of 4.0 pCi/L or higher, divided by all basement results in the county.
+- These are tests people reported, not a random sample of homes. Repeat tests and tests after a fix are included.
+- Results in small counties swing more.
+- Certified firms are those with an address in the county on DEP's October 1, 2026 lists.
+
+You can quote these figures. Credit "Radon Roster analysis of PA DEP radon test data" with a link to this page. Press questions: hello@radonroster.com.
+
+**Need a certified radon pro?** We connect you with up to 3 nearby certified firms. They contact you directly. [Get free quotes](https://radonroster.com/quotes/)
+
+## Related guides
+
+- [Radon levels by county](https://radonroster.com/pa/radon-levels-by-county/)
+- [What is radon?](https://radonroster.com/what-is-radon/)
+- [Radon testing in Pennsylvania](https://radonroster.com/radon-testing-pennsylvania/)
+
+Sources are linked where they are used. General information, not legal advice.
