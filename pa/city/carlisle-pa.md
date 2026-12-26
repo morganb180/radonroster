@@ -101,8 +101,8 @@ Harrisburg 1 certified person
 ### [Radon, Joseph](https://radonroster.com/pa/firms/joseph-radon-f1234/)
 Harrisburg 1 certified person
 
-### [Levine, Seymour](https://radonroster.com/pa/firms/seymour-levine-f2735/)
-New Cumberland 1 certified person
+### [The Mitigator](https://radonroster.com/pa/firms/seymour-levine-f2735/)
+Central Pennsylvania 1 certified person
 
 ### [Meyer, Jr., Robert](https://radonroster.com/pa/firms/meyer-jr-robert-f1800/)
 Wellsville 1 certified person

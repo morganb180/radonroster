@@ -36,15 +36,15 @@ Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Curre
 
 Firms certified to install radon reduction systems. Firms that also test are shown here once.
 
-### Levine, Seymour
+### The Mitigator
 
 ✓ PA DEP certifiedMitigationTesting
 
-New Cumberland1 certified person
+Central Pennsylvania · 1 certified person
 
-#### Address
+#### Service area
 
-* 198 Rose Hill Dr, New Cumberland, PA
+* Central Pennsylvania
 
 #### Certified individuals
 

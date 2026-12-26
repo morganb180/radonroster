@@ -330,6 +330,7 @@ textarea.in{height:auto;padding:14px 16px;resize:vertical}
 .person small{font-weight:400;color:var(--mute);font-size:.84rem}
 .kv{display:grid;grid-template-columns:140px 1fr;gap:12px 20px;font-size:.95rem}
 .kv dt{color:var(--mute)}.kv dd{margin:0}
+.kv a{display:inline-flex;align-items:center;min-height:44px}
 @media (max-width:560px){.kv{grid-template-columns:1fr;gap:2px}.kv dd{margin-bottom:12px}}
 .own{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:20px;border-radius:var(--r-card);background:var(--soft)}
 .own p{font-size:.92rem;color:var(--ink2)}

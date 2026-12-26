@@ -11,7 +11,9 @@ python3 tools/redesign/build.py       # rewrites home, /quotes, 67 counties, 40 
 ```
 `extract.py` parses the old page markup (reviews, addresses, people, stats), so it must run before `build.py` has touched those pages. To re-extract, check out the pre-redesign pages first (`git checkout main -- index.html quotes pa`). `data.json` is committed, so `build.py` alone reproduces this PR.
 
-Each page keeps its own `<head>`, so canonicals, OG tags and JSON-LD are unchanged. URLs are unchanged. The quote form keeps every field name, the endpoint, Turnstile and consent, so `lead.js` still does the submit and `analytics.js` still fires.
+Approved listing claims live in `claims.json`, keyed by firm ID. `build.py` overlays the claimed business name, website, phone, email and service area, and can hide a street address in public HTML, Markdown, JSON-LD and directory indexes. The PA DEP source fields in `data.json` and `api/*.json` stay as extracted.
+
+Each page keeps its own `<head>`, so canonicals, OG tags and JSON-LD are unchanged unless a claim updates that listing. URLs are unchanged. The quote form keeps every field name, the endpoint, Turnstile and consent, so `lead.js` still does the submit and `analytics.js` still fires.
 
 **The real generator lives with grokbot.** If the generator regenerates the site, these changes are overwritten. Port the templates in `build.py`, plus `assets/rr.css`, `assets/rr.js` and `assets/img/`, into it.
 

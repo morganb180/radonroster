@@ -1,10 +1,10 @@
 ---
-title: "Seymour Levine: Radon Tester/Mitigator in New Cumberland, PA"
-description: "Seymour Levine (New Cumberland, PA) is on PA DEP's certified radon list for mitigation and testing. See DEP cert IDs and contacts, or request a free quote."
+title: "The Mitigator: Radon Tester/Mitigator serving Central Pennsylvania"
+description: "The Mitigator (Central Pennsylvania) is on PA DEP's certified radon list for mitigation and testing. See DEP cert IDs, website and contacts, or request a free quote."
 canonical: https://radonroster.com/pa/firms/seymour-levine-f2735/
 ---
 
-# Seymour Levine
+# The Mitigator
 
 Listed by PA DEP as Levine, Seymour
 
@@ -12,9 +12,9 @@ Listed on Google as The Mitigator
 
 ✓ PA DEP certified · Mitigation, Testing
 
-New Cumberland, PA · York County · 1 certified person
+Central Pennsylvania · York County · 1 certified person
 
-[Get a quote](https://radonroster.com/quotes/?firm=F2735): your request goes to Seymour Levine and up to 2 other nearby certified pros.
+[Get a quote](https://radonroster.com/quotes/?firm=F2735): your request goes to The Mitigator and up to 2 other nearby certified pros.
 
 ## Google rating
 
@@ -30,10 +30,12 @@ New Cumberland, PA · York County · 1 certified person
 
 Ratings and reviews from Google. Radon Roster doesn't verify them, and they don't affect listing order. Google rating as of Dec 25, 2026.
 
-
 ## Contact
 
-* Address: 198 Rose Hill Dr, New Cumberland, PA
+* Website: https://themitigatorpa.com/
+* Phone: (717) 576-9589
+* Email: themitigator@comcast.net
+* Service area: Central Pennsylvania
 
 ## PA DEP certification
 

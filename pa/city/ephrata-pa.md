@@ -125,8 +125,8 @@ Lebanon 3 certified people
 ### [Verna, Sr., Edward](https://radonroster.com/pa/firms/verna-sr-edward-f2231/)
 Lebanon 1 certified person
 
-### [Levine, Seymour](https://radonroster.com/pa/firms/seymour-levine-f2735/)
-New Cumberland 1 certified person
+### [The Mitigator](https://radonroster.com/pa/firms/seymour-levine-f2735/)
+Central Pennsylvania 1 certified person
 
 ### [Conrad, Spencer](https://radonroster.com/pa/firms/spencer-conrad-f3020/)
 Phoenixville 1 certified person

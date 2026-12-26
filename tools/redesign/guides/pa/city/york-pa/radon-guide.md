@@ -32,7 +32,7 @@ York has 5 DEP-certified firms, 1 of which installs mitigation systems. Another 
 | Name | Certified for | Based in |
 | --- | --- | --- |
 | [Absolute Radon Mitigation, LLC](https://radonroster.com/pa/firms/absolute-radon-mitigation-llc-f1965/) | Both | York |
-| [Seymour Levine](https://radonroster.com/pa/firms/seymour-levine-f2735/) | Both | New Cumberland |
+| [The Mitigator](https://radonroster.com/pa/firms/seymour-levine-f2735/) | Both | Central Pennsylvania |
 | [Robert Meyer Jr.](https://radonroster.com/pa/firms/meyer-jr-robert-f1800/) | Both | Wellsville |
 
 From DEP's October 1, 2026 certification lists. [See every firm near York](https://radonroster.com/pa/city/york-pa/).
