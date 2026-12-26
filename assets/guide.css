@@ -1,0 +1,87 @@
+/* Editorial guide layer. Loaded last, only on guide pages. Source: directory-growth/guides-src/guide.css (shared by all sites). */
+html[data-site] body:has(.guide){background:#fff}
+#main.legacy:has(.guide){padding-inline:20px}
+#main:has(.guide){padding-top:28px;padding-bottom:72px}
+#main .guide{display:block;padding:0;border:0;border-radius:0;background:none;box-shadow:none;max-width:68ch;margin:0 auto;font-size:1.0625rem;line-height:1.65;color:var(--ink2)}
+#main .guide>*{max-width:none}
+#main .guide .g-crumb{margin:0 0 20px;font-size:.875rem;line-height:1.4;color:var(--mute)}
+#main .guide .g-crumb a:not(.btn){display:inline-block;padding:10px 0;color:var(--mute);text-decoration:none}
+#main .guide .g-crumb a:not(.btn):hover{color:var(--ink);text-decoration:underline}
+#main .guide .g-crumb span{margin:0 8px}
+#main .guide h1{margin:0 0 16px;font-size:clamp(2rem,4.6vw,2.75rem);line-height:1.1;font-weight:700;letter-spacing:-.03em;color:var(--ink);text-wrap:balance}
+#main .guide .g-lede{margin:0 0 14px;max-width:none;font-size:1.25rem;line-height:1.5;color:var(--ink);text-wrap:pretty}
+#main .guide .g-date{margin:0 0 40px;font-size:.875rem;color:var(--mute)}
+#main .guide h2{margin:52px 0 14px;padding:0;border:0;font-size:1.5rem;line-height:1.25;font-weight:650;letter-spacing:-.02em;color:var(--ink);text-wrap:balance}
+#main .guide .nb{white-space:nowrap}
+#main .guide h3{padding:0;border:0;margin:28px 0 6px;font-size:1.0625rem;line-height:1.4;font-weight:650;letter-spacing:-.005em;color:var(--ink)}
+#main .guide p{margin:0 0 16px;max-width:none;color:inherit;line-height:inherit}
+#main .guide ul,#main .guide ol{margin:0 0 20px;padding-left:1.25rem;max-width:none}
+#main .guide li{margin:0 0 10px;padding-left:4px;color:inherit;line-height:1.6}
+#main .guide li::marker{color:var(--mute)}
+#main .guide strong{font-weight:650;color:var(--ink)}
+#main .guide a:not(.btn){color:var(--ink);text-decoration:underline;text-decoration-color:var(--mute);text-decoration-thickness:1px;text-underline-offset:3px}
+#main .guide a:not(.btn):hover{color:var(--acc-ink);text-decoration-color:currentColor}
+/* tables: hairlines only */
+#main .guide table{display:table;width:100%;margin:8px 0 12px;border:0;border-radius:0;border-collapse:collapse;background:none;font-size:1rem;line-height:1.5;white-space:normal;overflow:visible}
+#main .guide th,#main .guide td{padding:13px 20px 13px 0;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;vertical-align:top;color:var(--ink2);font-weight:400}
+#main .guide th:last-child,#main .guide td:last-child{padding-right:0}
+#main .guide thead th{padding-top:0;padding-bottom:9px;border-bottom-color:var(--line2);font-size:.8125rem;font-weight:600;letter-spacing:0;text-transform:none;color:var(--mute)}
+#main .guide tbody th{font-weight:600;color:var(--ink)}
+#main .guide .g-price td:last-child,#main .guide .g-price th:last-child{text-align:right;font-variant-numeric:tabular-nums}
+#main .guide .g-price td:last-child{color:var(--ink);font-weight:600;white-space:nowrap}
+#main .guide .g-price td small{display:block;white-space:normal;font-size:.875rem;font-weight:400;color:var(--mute)}
+#main .guide .g-price tbody th{font-weight:400}
+#main .guide .g-cap{margin:0 0 20px;font-size:.875rem;line-height:1.55;color:var(--mute)}
+#main .guide .g-cap a:not(.btn){color:inherit}
+/* estimator */
+#main .guide .g-calc{margin:8px 0 12px;padding:6px 24px 20px;border:1px solid var(--line2);border-radius:12px;background:var(--card);max-width:none}
+#main .guide .g-calc label{display:flex;align-items:center;gap:14px;min-height:56px;margin:0;border-bottom:1px solid var(--line);font-size:1rem;font-weight:400;line-height:1.35;color:var(--ink);cursor:pointer}
+#main .guide .g-calc input{flex:none;width:20px;height:20px;min-height:0;margin:0;accent-color:var(--acc)}
+#main .guide .g-calc label span:last-child:not(:nth-child(2)){margin-left:auto;font-variant-numeric:tabular-nums;color:var(--mute);white-space:nowrap}
+#main .guide .g-tot{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding-top:18px;color:var(--mute);font-size:.9375rem}
+#main .guide .g-tot output{display:block;margin:0;font-size:1.625rem;line-height:1.2;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--ink);white-space:nowrap}
+/* the one quote CTA */
+#main .guide .g-cta{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:52px 0 14px;padding:24px;border-radius:12px;background:var(--acc-tint)}
+#main .guide .g-cta b{display:block;margin:0 0 4px;font-size:1.125rem;line-height:1.35;font-weight:650;color:var(--ink)}
+#main .guide .g-cta p{margin:0;font-size:.9375rem;line-height:1.5;color:var(--ink2)}
+#main .guide .g-cta .btn{flex:none;min-height:48px;padding:0 20px;margin:0;color:#fff;white-space:nowrap;text-decoration:none}
+/* directory lists */
+#main .guide .g-dir{list-style:none;margin:8px 0 20px;padding:0;columns:3;column-gap:32px}
+#main .guide .g-dir li{margin:0;padding:0;break-inside:avoid;border-bottom:1px solid var(--line);color:var(--mute);font-size:.9375rem;font-variant-numeric:tabular-nums;display:flex;justify-content:space-between;align-items:center}
+#main .guide .g-dir a:not(.btn){display:flex;align-items:center;flex:1;min-height:44px;text-decoration:none}
+#main .guide .g-dir a:not(.btn):hover{text-decoration:underline}
+#main .guide .g-more{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:24px 0;padding:0}
+#main .guide .g-more>summary{display:flex;align-items:center;min-height:56px;font-weight:600;color:var(--ink);cursor:pointer}
+#main .guide .g-more>summary::after{content:"+";margin-left:auto;font-size:1.375rem;font-weight:400;color:var(--mute)}
+#main .guide .g-more[open]>summary::after{content:"\2013"}
+#main .guide .g-more .grid{padding-bottom:24px;font-size:.9375rem}
+#main .guide .g-more .card h3{margin:8px 0 4px}
+#main .guide .g-more .card ul{padding-left:1.1rem}
+/* related + close */
+#main .guide .g-rel{list-style:none;margin:0 0 32px;padding:0;border-top:1px solid var(--line)}
+#main .guide .g-rel li{margin:0;padding:0;border-bottom:1px solid var(--line)}
+#main .guide .g-rel a:not(.btn){display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;padding:8px 0;font-weight:500;line-height:1.4;text-decoration:none}
+#main .guide .g-rel a:not(.btn)::after{content:"\2192";color:var(--mute)}
+#main .guide .g-rel a:not(.btn):hover{text-decoration:underline}
+#main .guide .g-end{margin:0;font-size:.8125rem;line-height:1.55;color:var(--mute)}
+@media (max-width:640px){
+ #main:has(.guide){padding-top:12px;padding-bottom:48px}
+ #main .guide{font-size:1.0625rem}
+ #main .guide .g-crumb{margin-bottom:8px}
+ #main .guide .g-lede{font-size:1.1875rem}
+ #main .guide .g-date{margin-bottom:32px}
+ #main .guide h2{margin-top:44px;font-size:1.375rem}
+ #main .guide .g-calc{padding:2px 16px 16px}
+ #main .guide .g-cta{display:block;margin-top:44px;padding:20px}
+ #main .guide .g-cta .btn{display:flex;width:100%;margin-top:16px}
+ #main .guide .g-dir{columns:2;column-gap:20px}
+ /* 3+ column tables become labelled rows, so nothing scrolls sideways */
+ #main .guide .g-stack,#main .guide .g-stack tbody,#main .guide .g-stack tr,#main .guide .g-stack td,#main .guide .g-stack tbody th{display:block}
+ #main .guide .g-stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ #main .guide .g-stack tr{padding:16px 0;border-bottom:1px solid var(--line)}
+ #main .guide .g-stack tr:first-child{border-top:1px solid var(--line)}
+ #main .guide .g-stack tbody th,#main .guide .g-stack td{padding:0;border:0}
+ #main .guide .g-stack tbody th{margin-bottom:6px}
+ #main .guide .g-stack td+td{margin-top:8px}
+ #main .guide .g-stack td::before{content:attr(data-l);display:block;font-size:.8125rem;line-height:1.5;color:var(--mute)}
+}

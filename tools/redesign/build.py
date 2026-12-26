@@ -954,22 +954,6 @@ def firm_guide_links():
             f'<ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0 24px">{lis}</ul></section>')
 
 
-TVM_FAQ = [
-    ("What is the difference between radon testing and radon mitigation?",
-     "A radon test measures your home's radon level in pCi/L. Mitigation lowers the radon level after a test confirms it is 4 pCi/L or higher, usually by installing an active soil depressurization system: a pipe and fan pull soil gas from under the foundation and vent it above the roof."),
-    ("When should I move from testing to mitigation?",
-     "EPA recommends fixing your home if radon is 4 pCi/L or higher, and considering a fix between 2 and 4 pCi/L. PA DEP says that if a result is above 4 pCi/L you should consider a second test. If the result is 4-8 pCi/L, you can do a long-term (365-day) test or another short-term test, and if it is still 4 pCi/L or higher, take corrective action."),
-    ("Should I start with a short-term or a long-term radon test?",
-     "Start with a short-term test, as PA DEP recommends. A short-term test runs for at least 48 hours, and PA DEP says most kits take 2 to 4 days. A long-term test runs for more than 90 days and shows your year-round average, so it is useful to confirm a result near the 4 pCi/L action level."),
-    ("Can I test my own home, or should I hire a certified tester?",
-     "You can test your own home with a kit analyzed by a DEP-certified lab. PA DEP advises hiring a DEP-certified tester when you are buying or selling a home, or if you are not comfortable placing and retrieving the device yourself. In Pennsylvania, testers, mitigators and labs serving the public must hold PA DEP certification and show a current DEP photo ID on request."),
-    ("What happens after a radon mitigation system is installed?",
-     "PA DEP says installing a radon reduction system should take less than a day. After the system has run for at least 24 hours, the installer should do a follow-up test to confirm radon levels dropped. The fan should run all the time, and PA DEP says to retest every two years, preferably in the basement during the heating season."),
-    ("How do I find a certified radon pro in Pennsylvania?",
-     "Every listing on Radon Roster comes from PA DEP's certified lists and shows the firm's DEP certification number, which you can check with PA DEP. Tell us what you need and we connect you with up to 3 certified firms. They contact you directly."),
-]
-
-
 def _ld(obj):
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False) + "</script>"
 
@@ -1017,46 +1001,42 @@ def upgrade_guides_index():
     return len(items)
 
 
+def _guide(slug, ext):
+    return read(P("tools", "redesign", "guides", f"{slug}.{ext}"))
+
+
+TVM = json.loads(_guide("testing-vs-mitigation", "json"))
+
+
 def upgrade_testing_vs_mitigation():
-    """/testing-vs-mitigation/: homeowner FAQ (visible) + matching FAQPage JSON-LD, and the same FAQ in the .md twin."""
+    """/testing-vs-mitigation/: editorial guide body and .md twin from tools/redesign/guides/, styled by /assets/guide.css."""
     path = P("testing-vs-mitigation", "index.html")
     s = read(path)
-    faq_html = ('<h2 id="frequently-asked-questions">Frequently asked questions</h2>'
-                + "".join(f"<details class='faq'><summary><strong>{e(q)}</strong></summary><p>{e(a)}</p></details>" for q, a in TVM_FAQ))
-    # remove a previously injected FAQ, then insert before the closing county-search button paragraph
-    s = re.sub(r'<h2 id="frequently-asked-questions">Frequently asked questions</h2>(?:<details class=\'faq\'>.*?</details>)+', "", s, flags=re.S)
-    anchor = '<p><a class="btn" href="/pa/counties/">Find certified pros by county</a></p>'
-    assert anchor in s
-    s = s.replace(anchor, faq_html + anchor, 1)
-    s = s.replace('<li><a href="#frequently-asked-questions">Frequently asked questions</a></li>', "")
-    s = s.replace('</ol></nav>', '<li><a href="#frequently-asked-questions">Frequently asked questions</a></li></ol></nav>', 1)
+    a, z = s.index("<main"), s.index("</main>") + len("</main>")
+    s = s[:a] + '<main id="main" class="legacy">' + _guide("testing-vs-mitigation", "html") + "</main>" + s[z:]
     h, body = s[: s.find("<body")], s[s.find("<body"):]
     h = _drop_ld(h, lambda d: d.get("@type") == "FAQPage")
-    h = h.replace("</head>", faq_jsonld(TVM_FAQ) + "</head>")
-    h = re.sub(r'("dateModified":\s*")[0-9-]+(")', r"\g<1>" + UPGRADE_DATE + r"\g<2>", h)
+    if TVM["faq"]:
+        h = h.replace("</head>", faq_jsonld(TVM["faq"]) + "</head>")
+    h = re.sub(r'("dateModified":\s*")[0-9-]+(")', r"\g<1>" + TVM["date"] + r"\g<2>", h)
+    h = re.sub(r'("@type": "Article", "headline": ")[^"]*', lambda m: m.group(1) + TVM["headline"], h)
+    h = h.replace('<link rel="stylesheet" href="/assets/guide.css">', "").replace("</head>", '<link rel="stylesheet" href="/assets/guide.css"></head>')
     write(path, h + body)
-
-    md_path = P("testing-vs-mitigation.md")
-    md = read(md_path)
-    md = re.sub(r"\n## Frequently asked questions\n.*?(?=\n\[Find certified pros by county\])", "\n", md, flags=re.S)
-    block = "\n## Frequently asked questions\n\n" + "".join(f"### {q}\n\n{a}\n\n" for q, a in TVM_FAQ)
-    a2 = "\n[Find certified pros by county]"
-    assert a2 in md
-    md = md.replace(a2, block.rstrip("\n") + "\n" + a2, 1)
-    write(md_path, md)
+    write(P("testing-vs-mitigation.md"), _guide("testing-vs-mitigation", "md"))
 
 
 def update_sitemap_lastmod():
     path = P("sitemap.xml")
     s = read(path)
-    urls = [SITE + "/guides/", SITE + "/testing-vs-mitigation/"] + [f"{SITE}/pa/firms/{f['slug']}/" for f in FIRMS.values()]
+    urls = [SITE + "/guides/"] + [f"{SITE}/pa/firms/{f['slug']}/" for f in FIRMS.values()]
     for u in urls:
         s = re.sub(r"(<loc>" + re.escape(u) + r"</loc><lastmod>)[0-9-]+(</lastmod>)", r"\g<1>" + UPGRADE_DATE + r"\g<2>", s)
+    s = re.sub(r"(<loc>" + re.escape(SITE + "/testing-vs-mitigation/") + r"</loc><lastmod>)[0-9-]+(</lastmod>)", r"\g<1>" + TVM["date"] + r"\g<2>", s)
     write(path, s)
 
 
 def update_llms():
-    note_tvm = ": testing measures radon and mitigation lowers it; when to fix; plus a homeowner FAQ on test types, confirming a high result, certified pros and what happens after mitigation"
+    note_tvm = ": " + TVM["llms"]
     note_guides = ": index of Radon Roster's radon guides for Pennsylvania homeowners, including testing, mitigation, costs, free test kits, real estate disclosure and local city hiring guides"
     for name in ("llms.txt", "llms-full.txt"):
         path = P(name)

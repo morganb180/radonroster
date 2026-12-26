@@ -4,52 +4,50 @@ description: "Testing measures radon; mitigation reduces it. When you need each,
 canonical: https://radonroster.com/testing-vs-mitigation/
 ---
 
-# Radon testing vs mitigation
+# Radon testing vs. mitigation
 
-## What does radon testing do?
+Testing measures the radon in your home. Mitigation lowers it. Test first, and fix the home if the level is confirmed at **4 pCi/L** or higher.
 
-A radon test measures your home's radon level in pCi/L. EPA's action level is 4 pCi/L.
+Updated Dec 25, 2026
 
-Short-term tests run about 2 to 7 days; long-term tests run more than 90 days and better reflect the year-round average. Real estate deals usually use short-term tests. PA DEP's [Radon in the Home](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-in-the-home) page says that if a result is above 4 pCi/L you should consider a second test. If the result is 4-8 pCi/L, you can do a long-term (365-day) test or another short-term test, and if it is still 4 pCi/L or higher, take corrective action.
+## How they compare
 
-Step by step, with kit placement, home-sale rules and costs: [radon testing in Pennsylvania](https://radonroster.com/radon-testing-pennsylvania/).
+|  | Testing | Mitigation |
+|---|---|---|
+| What happens | A device measures the radon in your air | A pipe and fan pull gas from under the foundation and vent it above the roof |
+| How long it takes | At least 48 hours; most kits take 2 to 4 days | Less than a day to install |
+| Who can do it | You or a certified tester | A certified mitigator |
 
-## What does radon mitigation do?
+Sources: [PA DEP](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-in-the-home) and the [EPA](https://www.epa.gov/radon/consumers-guide-radon-reduction-how-fix-your-home).
 
-Mitigation lowers the radon level after a test confirms it is 4 pCi/L or higher.
+## Which test to use
 
-Mitigation means installing a radon reduction system, usually active soil depressurization: a pipe and fan pull soil gas from under the foundation and vent it above the roof. A follow-up test should confirm the system works. See EPA's [Consumer's Guide to Radon Reduction](https://www.epa.gov/radon/consumers-guide-radon-reduction-how-fix-your-home).
+Start with a short-term test. A long-term test runs more than 90 days and shows your year-round average, so it's useful when a result is close to 4. Home sales usually rely on short-term tests.
 
-## Who can test for or fix radon in Pennsylvania?
+You can test your own home with a kit analyzed by a DEP-certified lab. [Pennsylvania offers free kits](https://radonroster.com/free-radon-test-kit-pennsylvania/). If you're buying or selling, DEP advises hiring a certified tester.
 
-Testers, mitigators and labs serving the public must hold PA DEP certification ([25 Pa. Code Ch. 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)). They must show a current DEP photo ID on request. Every listing on this site comes from DEP's certified lists. You can also test your own home with a kit analyzed by a DEP-certified lab; if you have never tested, see [free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/).
+## What to do with the result
 
+- **2 to 4 pCi/L:** Consider a fix.
+- **4 to 8 pCi/L:** Test again, with either another short-term test or a 365-day test. If it's still 4 or higher, fix the home.
+- **Above 8 pCi/L:** Consider a second test to confirm, then fix the home.
 
+## After a system goes in
 
-## Frequently asked questions
+Once the fan has run for at least 24 hours, the installer should test again to confirm the level dropped. Keep the fan running all the time. Retest every two years, ideally in the basement during heating season.
 
-### What is the difference between radon testing and radon mitigation?
+## Hiring a pro
 
-A radon test measures your home's radon level in pCi/L. Mitigation lowers the radon level after a test confirms it is 4 pCi/L or higher, usually by installing an active soil depressurization system: a pipe and fan pull soil gas from under the foundation and vent it above the roof.
+In Pennsylvania, testers, mitigators and labs that serve the public must be [certified by DEP](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf). Ask to see a current DEP photo ID.
 
-### When should I move from testing to mitigation?
+**Need a certified radon pro?** We connect you with up to 3 nearby certified firms. They contact you directly. [Get free quotes](https://radonroster.com/quotes/)
 
-EPA recommends fixing your home if radon is 4 pCi/L or higher, and considering a fix between 2 and 4 pCi/L. PA DEP says that if a result is above 4 pCi/L you should consider a second test. If the result is 4-8 pCi/L, you can do a long-term (365-day) test or another short-term test, and if it is still 4 pCi/L or higher, take corrective action.
+Prefer to browse? [Find certified pros by county](https://radonroster.com/pa/counties/).
 
-### Should I start with a short-term or a long-term radon test?
+## Related guides
 
-Start with a short-term test, as PA DEP recommends. A short-term test runs for at least 48 hours, and PA DEP says most kits take 2 to 4 days. A long-term test runs for more than 90 days and shows your year-round average, so it is useful to confirm a result near the 4 pCi/L action level.
+- [Radon testing in Pennsylvania](https://radonroster.com/radon-testing-pennsylvania/)
+- [Radon mitigation cost](https://radonroster.com/radon-mitigation-cost/)
+- [Free radon test kits](https://radonroster.com/free-radon-test-kit-pennsylvania/)
 
-### Can I test my own home, or should I hire a certified tester?
-
-You can test your own home with a kit analyzed by a DEP-certified lab. PA DEP advises hiring a DEP-certified tester when you are buying or selling a home, or if you are not comfortable placing and retrieving the device yourself. In Pennsylvania, testers, mitigators and labs serving the public must hold PA DEP certification and show a current DEP photo ID on request.
-
-### What happens after a radon mitigation system is installed?
-
-PA DEP says installing a radon reduction system should take less than a day. After the system has run for at least 24 hours, the installer should do a follow-up test to confirm radon levels dropped. The fan should run all the time, and PA DEP says to retest every two years, preferably in the basement during the heating season.
-
-### How do I find a certified radon pro in Pennsylvania?
-
-Every listing on Radon Roster comes from PA DEP's certified lists and shows the firm's DEP certification number, which you can check with PA DEP. Tell us what you need and we connect you with up to 3 certified firms. They contact you directly.
-
-[Find certified pros by county](https://radonroster.com/pa/counties/)
+Sources are linked where they are used. General information, not legal advice.
