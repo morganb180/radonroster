@@ -519,7 +519,7 @@ canonical: https://radonroster.com/pa/firms/
 * [Homechek, Inc.](https://radonroster.com/pa/firms/homechek-inc-f1630/) York · Testing
 * [Isaiah Unger](https://radonroster.com/pa/firms/isaiah-unger-f3674/) York · Testing
 * [Meyer, Jr., Robert](https://radonroster.com/pa/firms/meyer-jr-robert-f1800/) Wellsville · Mitigation, Testing
-* [Seymour Levine](https://radonroster.com/pa/firms/seymour-levine-f2735/) New Cumberland · Mitigation, Testing
+* [The Mitigator](https://radonroster.com/pa/firms/seymour-levine-f2735/) Central Pennsylvania · Mitigation, Testing
 * [Shawn Haney](https://radonroster.com/pa/firms/shawn-haney-f3093/) Wrightsville · Testing
 
 ## Out of state

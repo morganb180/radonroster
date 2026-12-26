@@ -31,7 +31,7 @@ No DEP-certified firm is based in Hanover. Another 8 are elsewhere in York Count
 
 | Name | Certified for | Based in |
 | --- | --- | --- |
-| [Seymour Levine](https://radonroster.com/pa/firms/seymour-levine-f2735/) | Both | New Cumberland |
+| [The Mitigator](https://radonroster.com/pa/firms/seymour-levine-f2735/) | Both | Central Pennsylvania |
 | [Robert Meyer Jr.](https://radonroster.com/pa/firms/meyer-jr-robert-f1800/) | Both | Wellsville |
 | [Absolute Radon Mitigation, LLC](https://radonroster.com/pa/firms/absolute-radon-mitigation-llc-f1965/) | Both | York |
 

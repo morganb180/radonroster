@@ -477,15 +477,15 @@ mitigation #1965 · mitigation #1966 · mitigation #7244 · testing #1965
 Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1965)
 
 
-### Levine, Seymour
+### The Mitigator
 
 ✓ PA DEP certifiedMitigationTestingYork County
 
-New Cumberland1 certified person
+Central Pennsylvania · 1 certified person
 
-#### Address
+#### Service area
 
-* 198 Rose Hill Dr, New Cumberland, PA
+* Central Pennsylvania
 
 #### Certified individuals
 

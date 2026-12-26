@@ -15,6 +15,29 @@ FIRMS, COUNTIES, CITIES = D["firms"], D["counties"], D["cities"]
 for _f in FIRMS.values():  # roman-numeral suffixes in upper case ("Schmidt Iii" -> "Schmidt III")
     _f["name"] = re.sub(r"\b(Ii|Iii|Iv)\b", lambda m: m.group(1).upper(), _f["name"])
 
+CLAIMS_PATH = P("tools", "redesign", "claims.json")
+CLAIMS = json.load(open(CLAIMS_PATH)) if os.path.exists(CLAIMS_PATH) else {}
+
+
+def apply_claims():
+    """Overlay approved listing claims. DEP source fields in data.json stay unchanged."""
+    for fid, claim in CLAIMS.items():
+        f = FIRMS.get(fid)
+        if not f:
+            continue
+        f["claim"] = claim
+        f["dep_display_name"] = f["name"]
+        if claim.get("dba"):
+            f["name"] = claim["dba"]
+        f["hide_street"] = bool(claim.get("hide_street_address"))
+        f["service_area"] = claim.get("service_area") or ""
+        f["website"] = claim.get("website") or ""
+        f["phone"] = claim.get("phone") or ""
+        f["email"] = claim.get("email") or ""
+
+
+apply_claims()
+
 DEFAULT_SORT = "rating"   # "rating" (Google rating, weighted by review count) or "town" (the old location-and-name order)
 LIST_DATE = "Oct 1, 2026"  # date on the PA DEP lists
 RATING_DATE = "Dec 25, 2026"
@@ -136,7 +159,7 @@ def latest_review(f):
 
 def kind(f):
     """What sort of business this is, from its name only. Blank when the name doesn't say."""
-    n = f.get("legal_name") or f["name"]
+    n = f["name"] if f.get("claim") else (f.get("legal_name") or f["name"])
     if re.search(r"radon|mitigat", n, re.I):
         return "Radon company"
     if re.search(r"inspect", n, re.I):
@@ -155,11 +178,21 @@ def what_they_do(f):
     return "test", "Testing only, no system to sell you"
 
 
+def public_place(f):
+    """City for ordinary listings; claimed service area when the street address is hidden."""
+    if f.get("hide_street") and f.get("service_area"):
+        return f["service_area"]
+    return f["city"] + (", " + f["state"] if f.get("state") else "")
+
+
 def firm_card(f, here_county=None, vertical=False):
-    loc = f["city"] + (f", {f['state']}" if f.get("state") and f["state"] != "PA" else "")
-    if f.get("county") and f["county_slug"] != here_county:
-        nb = COUNTIES.get(here_county or "", {}).get("neighbors", [])
-        loc += f" · {f['county']} County" + (" (next door)" if f["county_slug"] in nb else "")
+    if f.get("hide_street") and f.get("service_area"):
+        loc = f["service_area"]
+    else:
+        loc = f["city"] + (f", {f['state']}" if f.get("state") and f["state"] != "PA" else "")
+        if f.get("county") and f["county_slug"] != here_county:
+            nb = COUNTIES.get(here_county or "", {}).get("neighbors", [])
+            loc += f" · {f['county']} County" + (" (next door)" if f["county_slug"] in nb else "")
     k = kind(f)
     if k:
         loc = f"{k} · {loc}"
@@ -1068,6 +1101,318 @@ def upgrade_guides():
     return n
 
 
+def phone_tel(phone):
+    digits = re.sub(r"\D", "", phone or "")
+    if len(digits) == 10:
+        return "+1" + digits
+    if len(digits) == 11 and digits.startswith("1"):
+        return "+" + digits
+    return digits
+
+
+def claimed_contact_html(f):
+    rows = []
+    if f.get("website"):
+        host = re.sub(r"^https?://", "", f["website"]).rstrip("/")
+        rows.append(f'<dt>Website</dt><dd><a class="link" href="{e(f["website"])}" rel="noopener">{e(host)}</a></dd>')
+    if f.get("phone"):
+        rows.append(f'<dt>Phone</dt><dd><a class="link" href="tel:{e(phone_tel(f["phone"]))}">{e(f["phone"])}</a></dd>')
+    if f.get("email"):
+        rows.append(f'<dt>Email</dt><dd><a class="link" href="mailto:{e(f["email"])}">{e(f["email"])}</a></dd>')
+    if f.get("service_area") and not f.get("hide_street"):
+        rows.append(f'<dt>Service area</dt><dd>{e(f["service_area"])}</dd>')
+    if not rows:
+        return ""
+    return f'<section class="fsec"><h2>Contact</h2><dl class="kv">{"".join(rows)}</dl></section>'
+
+
+def claimed_firm_title(f):
+    kind_bits = []
+    has = set(f["services"])
+    if "testing" in has and "mitigation" in has:
+        kind_bits.append("Radon Tester/Mitigator")
+    elif "mitigation" in has:
+        kind_bits.append("Radon Mitigator")
+    elif "testing" in has:
+        kind_bits.append("Radon Tester")
+    role = kind_bits[0] if kind_bits else "Radon Pro"
+    place = public_place(f)
+    if f.get("hide_street") and f.get("service_area"):
+        return f'{f["name"]}: {role} serving {place}'
+    return f'{f["name"]}: {role} in {place}'
+
+
+def claimed_firm_description(f):
+    services = []
+    if "mitigation" in f["services"]:
+        services.append("mitigation")
+    if "testing" in f["services"]:
+        services.append("testing")
+    svc = " and ".join(services) if services else "radon services"
+    return (f'{f["name"]} ({public_place(f)}) is on PA DEP\'s certified radon list for {svc}. '
+            f'See DEP cert IDs, website and contacts, or request a free quote.')
+
+
+def set_head_text(head_html, title, description):
+    title_e, desc_e = html.escape(title, quote=True), html.escape(description, quote=True)
+    head_html = re.sub(r"<title>.*?</title>", f"<title>{title_e}</title>", head_html, count=1, flags=re.S)
+    head_html = re.sub(r'(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*"',
+                       lambda m: m.group(1) + desc_e + '"', head_html)
+    head_html = re.sub(r'(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*"',
+                       lambda m: m.group(1) + title_e + '"', head_html)
+    return head_html
+
+
+def refresh_claimed_firm_head(path, f):
+    if not f.get("claim") or not os.path.exists(path):
+        return
+    s = read(path)
+    cut = s.find("<body")
+    if cut < 0:
+        return
+    head_html, rest = s[:cut], s[cut:]
+    head_html = set_head_text(head_html, claimed_firm_title(f), claimed_firm_description(f))
+    write(path, head_html + rest)
+
+
+def firm_page_url(f):
+    return "https://radonroster.com/pa/firms/" + f["slug"] + "/"
+
+
+def patch_claimed_ld(obj, lookup):
+    if isinstance(obj, list):
+        return [patch_claimed_ld(x, lookup) for x in obj]
+    if not isinstance(obj, dict):
+        return obj
+    obj = {k: patch_claimed_ld(v, lookup) for k, v in obj.items()}
+    url = (obj.get("url") or obj.get("item") or "")
+    if isinstance(url, str):
+        f = lookup.get(url.rstrip("/") + "/")
+    else:
+        f = None
+    if f and obj.get("@type") == "LocalBusiness":
+        obj["name"] = f["name"]
+        if f.get("dep_display_name") and f["dep_display_name"] != f["name"]:
+            obj["alternateName"] = [f["dep_display_name"], f.get("legal_name") or f["dep_display_name"]]
+        if f.get("hide_street"):
+            addr = dict(obj.get("address") or {"@type": "PostalAddress"})
+            addr.pop("streetAddress", None)
+            addr["@type"] = "PostalAddress"
+            addr["addressRegion"] = addr.get("addressRegion") or f.get("state") or "PA"
+            addr["addressCountry"] = addr.get("addressCountry") or "US"
+            if f.get("service_area"):
+                addr.pop("addressLocality", None)
+            obj["address"] = addr
+            if f.get("service_area"):
+                obj["areaServed"] = {"@type": "AdministrativeArea", "name": f["service_area"]}
+        if f.get("website"):
+            obj["sameAs"] = f["website"]
+        if f.get("phone"):
+            obj["telephone"] = f["phone"]
+        if f.get("email"):
+            obj["email"] = f["email"]
+        if obj.get("description") and f.get("hide_street"):
+            obj["description"] = claimed_firm_description(f)
+    if f and obj.get("@type") == "ListItem" and obj.get("name") and "/pa/firms/" in str(obj.get("item") or ""):
+        obj["name"] = f["name"]
+    if obj.get("@type") == "BreadcrumbList":
+        items = obj.get("itemListElement") or []
+        if items:
+            last = items[-1]
+            item_url = last.get("item") if isinstance(last, dict) else ""
+            bf = lookup.get(str(item_url).rstrip("/") + "/")
+            if bf:
+                last["name"] = bf["name"]
+    return obj
+
+
+def apply_claimed_jsonld():
+    lookup = {firm_page_url(f): f for f in FIRMS.values() if f.get("claim")}
+    if not lookup:
+        return 0
+    n = 0
+    for path in glob.glob(P("**", "index.html"), recursive=True):
+        if "/tools/" in path or "/node_modules/" in path:
+            continue
+        s = read(path)
+        if "application/ld+json" not in s:
+            continue
+        if not any(f["slug"] in s or firm_page_url(f) in s for f in lookup.values()):
+            continue
+        changed = False
+
+        def repl(m):
+            nonlocal changed
+            try:
+                data = json.loads(m.group(1))
+            except Exception:
+                return m.group(0)
+            patched = patch_claimed_ld(data, lookup)
+            if patched != data:
+                changed = True
+                return '<script type="application/ld+json">' + json.dumps(patched, ensure_ascii=False) + "</script>"
+            return m.group(0)
+
+        out = re.sub(r'<script type="application/ld\+json">(.*?)</script>', repl, s, flags=re.S)
+        if changed:
+            write(path, out)
+            n += 1
+    return n
+
+
+def write_claimed_firm_md(f):
+    path = P("pa", "firms", f["slug"] + ".md")
+    if not os.path.exists(path):
+        return
+    title = claimed_firm_title(f)
+    desc = claimed_firm_description(f)
+    svc = ", ".join(x.capitalize() if x != "lab" else "Lab" for x in f["services"])
+    lines = [
+        "---",
+        f'title: "{title}"',
+        f'description: "{desc}"',
+        f"canonical: {firm_page_url(f)}",
+        "---",
+        "",
+        f"# {f['name']}",
+        "",
+        f"Listed by PA DEP as {f['legal_name']}",
+        "",
+    ]
+    old = read(path)
+    google = re.search(r"^Listed on Google as .+$", old, re.M)
+    if google:
+        lines += [google.group(0), ""]
+    elif f.get("name"):
+        lines += [f"Listed on Google as {f['name']}", ""]
+    n_people = len(f.get("people") or [])
+    people_bit = f"{n_people} certified person" if n_people == 1 else f"{n_people} certified people"
+    county_bit = f" · {f['county']} County" if f.get("county") else ""
+    lines += [
+        f"✓ PA DEP certified · {svc}",
+        "",
+        f"{public_place(f)}{county_bit} · {people_bit}",
+        "",
+        f"[Get a quote](https://radonroster.com/quotes/?firm={f['id']}): your request goes to {f['name']} and up to 2 other nearby certified pros.",
+        "",
+    ]
+    # Keep the existing Google rating and review block unchanged.
+    m = re.search(r"## Google rating\n.*?(?=\n## )", old, re.S)
+    if m:
+        lines += [m.group(0).rstrip(), ""]
+    lines += ["## Contact", ""]
+    if f.get("website"):
+        lines.append(f"* Website: {f['website']}")
+    if f.get("phone"):
+        lines.append(f"* Phone: {f['phone']}")
+    if f.get("email"):
+        lines.append(f"* Email: {f['email']}")
+    if f.get("service_area"):
+        lines.append(f"* Service area: {f['service_area']}")
+    lines.append("")
+    cert = re.search(r"## PA DEP certification\n.*", old, re.S)
+    if cert:
+        cert_txt = cert.group(0)
+        if f.get("hide_street") and f.get("address"):
+            cert_txt = cert_txt.replace(f"* Address: {f['address']}", f"* Service area: {f['service_area']}")
+        lines.append(cert_txt.rstrip())
+        lines.append("")
+    write(path, "\n".join(lines).rstrip() + "\n")
+
+
+def patch_claim_mentions(text, f):
+    slug_url = f"/pa/firms/{f['slug']}/"
+    abs_url = firm_page_url(f)
+    old_names = [n for n in dict.fromkeys([
+        f.get("dep_display_name"), f.get("legal_name"), f.get("raw_name"), "Seymour Levine", "Levine, Seymour"
+    ]) if n]
+    if f.get("hide_street") and f.get("address"):
+        text = text.replace(f"* Address: {f['address']}", f"* Service area: {f['service_area']}")
+        text = text.replace(f"* {f['address']}", f"* {f['service_area']}")
+        text = re.sub(r"#### Address\n\n\* " + re.escape(f["service_area"]),
+                      "#### Service area\n\n* " + f["service_area"], text)
+        text = text.replace(f["address"], f["service_area"])
+    for old in old_names:
+        text = text.replace(f"[{old}]({abs_url})", f"[{f['name']}]({abs_url})")
+        text = text.replace(f"[{old}]({slug_url})", f"[{f['name']}]({slug_url})")
+        text = text.replace(f">{old}</a>", f">{f['name']}</a>")
+        text = text.replace(f"### {old}\n", f"### {f['name']}\n")
+    if f.get("hide_street") and f.get("city"):
+        text = re.sub(
+            r"(### \[" + re.escape(f["name"]) + r"\]\(" + re.escape(abs_url) + r"\)\n)" + re.escape(f["city"]),
+            r"\1" + f["service_area"],
+            text,
+        )
+        text = re.sub(
+            r"(### " + re.escape(f["name"]) + r"\n(?:.*\n){0,6}?)" + re.escape(f["city"]) + r"(1 certified person)",
+            r"\1" + f["service_area"] + r" · \2",
+            text,
+        )
+        text = text.replace(f["service_area"] + "1 certified person", f["service_area"] + " · 1 certified person")
+        text = text.replace(
+            f'<a href="{slug_url}">{f["name"]}</a> <span class="muted">{f["city"]} ·',
+            f'<a href="{slug_url}">{f["name"]}</a> <span class="muted">{f["service_area"]} ·',
+        )
+        text = text.replace(
+            f"]({abs_url}) | Both | {f['city']} |",
+            f"]({abs_url}) | Both | {f['service_area']} |",
+        )
+        text = text.replace(
+            f'href="{slug_url}">{f["name"]}</a></th><td data-l="Certified for">Both</td><td data-l="Based in">{f["city"]}</td>',
+            f'href="{slug_url}">{f["name"]}</a></th><td data-l="Certified for">Both</td><td data-l="Based in">{f["service_area"]}</td>',
+        )
+        text = text.replace(
+            f"]({abs_url}): Radon mitigation, Radon testing; {f['city']}, PA",
+            f"]({abs_url}): Radon mitigation, Radon testing; {f['service_area']}",
+        )
+        text = text.replace(
+            f"* [{f.get('dep_display_name') or f['name']}]({abs_url}) {f['city']} ·",
+            f"* [{f['name']}]({abs_url}) {f['service_area']} ·",
+        )
+        text = text.replace(
+            f"* [{f['name']}]({abs_url}) {f['city']} ·",
+            f"* [{f['name']}]({abs_url}) {f['service_area']} ·",
+        )
+    return text
+
+
+def publish_claims():
+    claimed = [f for f in FIRMS.values() if f.get("claim")]
+    if not claimed:
+        return
+    for f in claimed:
+        write_claimed_firm_md(f)
+    paths = (
+        glob.glob(P("pa", "**", "*.md"), recursive=True)
+        + glob.glob(P("pa", "**", "index.html"), recursive=True)
+        + glob.glob(P("tools", "redesign", "guides", "**", "*.*"), recursive=True)
+        + [P("llms-full.txt"), P("llms.txt"), P("pa", "firms.md"), P("pa", "firms", "index.html")]
+    )
+    seen = set()
+    for path in paths:
+        if path in seen or not os.path.isfile(path):
+            continue
+        seen.add(path)
+        s = read(path)
+        out = s
+        for f in claimed:
+            out = patch_claim_mentions(out, f)
+        if out != s:
+            write(path, out)
+    apply_claimed_jsonld()
+    # Keep the claimed firm URL, but refresh lastmod.
+    sm = P("sitemap.xml")
+    if os.path.exists(sm):
+        s = read(sm)
+        for f in claimed:
+            s = re.sub(
+                r"(<loc>" + re.escape(firm_page_url(f)) + r"</loc><lastmod>)[0-9-]+(</lastmod>)",
+                r"\g<1>2026-12-26\g<2>",
+                s,
+            )
+        write(sm, s)
+
+
 # ---------------------------------------------------------------- firm pages
 def person_name(n):
     if "," in n:
@@ -1084,7 +1429,7 @@ def build_firms():
         if not os.path.exists(path):
             continue
         has = set(f["services"])
-        place = f["city"] + (", " + f["state"] if f.get("state") else "")
+        place = public_place(f)
         meta = [rating(f, long=True) if f.get("rating") else '<span class="mute">No Google reviews yet</span>', e(place)]
         if f.get("county"):
             meta.append(f'<a href="/pa/county/{f["county_slug"]}/">{e(f["county"])} County</a>')
@@ -1108,11 +1453,20 @@ def build_firms():
             ppl = "".join(f'<div class="person"><i>{e(initials(person_name(n)))}</i><span>{e(person_name(n))}<small class="mono">{e(c)}</small></span></div>' for n, c in f["people"])
             sections.append(f'<section class="fsec"><h2>Certified people</h2><div class="people">{ppl}</div></section>')
         sections.append(f'<section class="fsec" id="certificate"><h2>Certification</h2>{lic}</section>')
-        kv = f'<dt>Address</dt><dd>{e(f["address"])}</dd>' if f["address"] else ""
+        if f.get("hide_street"):
+            kv = f'<dt>Service area</dt><dd>{e(f["service_area"])}</dd>' if f.get("service_area") else ""
+        else:
+            kv = f'<dt>Address</dt><dd>{e(f["address"])}</dd>' if f["address"] else ""
         if f.get("county"):
             kv += f'<dt>County</dt><dd><a class="link" href="/pa/county/{f["county_slug"]}/">{e(f["county"])} County</a></dd>'
         sections.append(f'<section class="fsec"><h2>Location</h2><dl class="kv">{kv}</dl></section>')
-        sections.append(f'<section class="fsec"><div class="own"><p><b>Is this your business?</b> Add your website, service area and photos for free.</p><a class="btn quiet" href="/claim-listing/?firm={fid}">Claim this listing</a></div></section>')
+        contact = claimed_contact_html(f)
+        if contact:
+            sections.append(contact)
+        if f.get("claim"):
+            sections.append(f'<section class="fsec"><div class="own"><p><b>Need to correct this listing?</b> Claimed details can be updated after we check them against the PA DEP record.</p><a class="btn quiet" href="/claim-listing/?firm={fid}">Correct this listing</a></div></section>')
+        else:
+            sections.append(f'<section class="fsec"><div class="own"><p><b>Is this your business?</b> Add your website, service area and photos for free.</p><a class="btn quiet" href="/claim-listing/?firm={fid}">Claim this listing</a></div></section>')
         sections.append(firm_guide_links())
 
         more = ""
@@ -1129,13 +1483,17 @@ def build_firms():
         more_ids = f' <span class="mute">+{len(f["ids"]) - 1} more</span>' if len(f["ids"]) > 1 else ""
         certstrip = (f'<div class="certstrip">{EL.format(cls="")}<b>PA DEP certified</b>{svc_bits}'
                      f'<span class="mono">{e(f["ids"][0]) if f["ids"] else ""}</span>{more_ids}<a class="link" href="#certificate">Details</a></div>')
+        dba_line = ""
+        if f.get("claim") and f.get("dep_display_name") and f["dep_display_name"] != f["name"]:
+            dba_line = f'<p class="mute" style="margin:8px 0 0">PA DEP listing: {e(f["dep_display_name"])}</p>'
         body = f'''<main id="main"><div class="wrap">
-<section class="fhead"><nav class="crumbs" aria-label="Breadcrumb">{crumbs}</nav><h1>{e(f["name"])}</h1>
+<section class="fhead"><nav class="crumbs" aria-label="Breadcrumb">{crumbs}</nav><h1>{e(f["name"])}</h1>{dba_line}
 <div class="meta">{'<span class="dot">·</span>'.join(meta)}</div>
 {certstrip}</section>
 <div class="fbody"><div>{"".join(sections)}</div>
 <div class="side">{ask_card(f"Get a quote from {f['name']}", f"We connect you with {e(f['name'])} and up to 2 other certified pros nearby. They contact you directly.", q, "Request a quote")}</div></div>
 </div>{more}</main>'''
+        refresh_claimed_firm_head(path, f)
         page(path, body, "", mobile_bar(f["name"], "Free · no obligation", q, "Request a quote"))
 
 
@@ -1245,4 +1603,5 @@ if __name__ == "__main__":
     n = reshell()
     write_city_query_md()
     ng = upgrade_guides()
+    publish_claims()
     print(f"built home, quotes, {len(COUNTIES)} counties, {len(CITIES)} cities, {len(FIRMS)} firms; new shell on {n} other pages; guides index JSON-LD lists {ng} guides")

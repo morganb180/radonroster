@@ -165,15 +165,15 @@ Radon Roster lists 3 more PA DEP-certified firms elsewhere in York County. Certi
 
 Firms certified to install radon reduction systems. Firms that also test are shown here once.
 
-### Levine, Seymour
+### The Mitigator
 
 ✓ PA DEP certifiedMitigationTesting
 
-New Cumberland1 certified person
+Central Pennsylvania · 1 certified person
 
-#### Address
+#### Service area
 
-* 198 Rose Hill Dr, New Cumberland, PA
+* Central Pennsylvania
 
 #### Certified individuals
 
