@@ -1,188 +1,58 @@
 ---
 title: "Radon Expert in Wilkes-Barre, PA: Hiring & Cost Guide"
-description: "Wilkes-Barre, PA radon guide: 18% of 6,150 basement tests at or above 4 pCi/L (median 1.7). How to verify DEP certification, costs and real estate tips."
+description: "18% of 6,150 basement radon tests in Wilkes-Barre, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/wilkes-barre-pa/radon-guide/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Cities](https://radonroster.com/pa/cities/)›[Wilkes-Barre, PA](https://radonroster.com/pa/city/wilkes-barre-pa/)›Radon guide
+# Radon in Wilkes-Barre, PA
 
-# How to find a radon expert in Wilkes-Barre, PA
+**18%** of basement radon tests in Wilkes-Barre came back at or above 4 pCi/L, the level where EPA says to fix a home. Only a test can tell you about yours.
 
-**Quick answer:** This guide is for Wilkes-Barre homeowners, buyers and sellers who need a radon test or a mitigation system. Wilkes-Barre ranks #32 of 33 Radon Roster guide cities for high tests: 18% of 6,150 basement tests were at or above 4 pCi/L (Luzerne County: 31%). Test, confirm any result of 4 pCi/L or higher, then compare written quotes from PA DEP-certified mitigators; you can [request quotes through Radon Roster](https://radonroster.com/quotes/?city=wilkes-barre).
+Updated Dec 25, 2026
 
-Wilkes-Barre tests lower than much of Pennsylvania, with **18%** of 6,150 basement tests at or above 4 pCi/L. That still leaves 1,079 tests over the action level, so a low average doesn't clear any single house. That's below Luzerne County as a whole (31%) and below the statewide share (37%). The median Wilkes-Barre result (1.7 pCi/L) is below the 4 pCi/L line. The Luzerne County median is 2.4 pCi/L.
+| Area | At or above 4 | Middle result |
+| --- | --- | --- |
+| Wilkes-Barre | 18% | 1.7 pCi/L |
+| [Luzerne County](https://radonroster.com/pa/county/luzerne/) | 31% | 2.4 pCi/L |
+| Pennsylvania | 37% | – |
 
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain), using tests with a Wilkes-Barre municipality/mailing name. Counts tests, not homes, and includes repeat and post-mitigation tests.
+6,150 basement tests at Wilkes-Barre addresses in [PA DEP records](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), retrieved October 11, 2026. These are tests people reported, not a random sample, and they include repeat tests and tests after a fix.
 
-## Wilkes-Barre at a glance
+## What to do
 
-Wilkes-Barre**18%**
+1. **Test.** A kit costs about $20 to $30, and you may qualify for a [free one](https://radonroster.com/free-radon-test-kit-pennsylvania/). If you're buying or selling, hire a DEP-certified tester.
+2. **Confirm** a result of 4 pCi/L or higher with a second test. From 2 to 4, EPA says to consider a fix.
+3. **Fix it.** A vent pipe and fan [typically cost $800 to $1,200](https://radonroster.com/radon-mitigation-cost/) in Pennsylvania ([PA DEP](https://www.pa.gov/agencies/dep/newsroom/2026-01-12-dep-encourages-pennsylvanians-to-test-their-homes-for-radon-during-radon-action-month)).
+4. **Test again** once the system is running.
 
-Luzerne Co.**31%**
+## Certified firms near Wilkes-Barre
 
-Statewide**37%**
+Wilkes-Barre has 1 DEP-certified firm. Another 12 are elsewhere in Luzerne County. Neighboring counties have 9 mitigation firms.
 
-Share of basement tests ≥ 4 pCi/L
+| Name | Certified for | Based in |
+| --- | --- | --- |
+| [Crestwood Radon And Environmental](https://radonroster.com/pa/firms/crestwood-radon-and-environmental-f3720/) | Mitigation | Mountain Top |
 
-**1.7**median pCi/L
+From DEP's October 1, 2026 certification lists. [See every firm near Wilkes-Barre](https://radonroster.com/pa/city/wilkes-barre-pa/).
 
-**6,150**tests on record
+## Before you sign
 
-**#32**of 33 guide cities
+Ask each mitigation firm:
 
-[Get free quotes](https://radonroster.com/quotes/?city=wilkes-barre) [Browse all Wilkes-Barre radon firms](https://radonroster.com/pa/city/wilkes-barre-pa/) · [Luzerne County](https://radonroster.com/pa/county/luzerne/)
+- What is your DEP certification number, and can I see your photo ID?
+- What level do you guarantee, and what happens if the retest is high?
+- Who does the follow-up test?
+- Where will the pipe and fan go?
+- Does the warranty transfer if I sell?
 
-## How does radon in Wilkes-Barre compare with other PA cities?
+You can confirm any name in [DEP's directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) or at 800-237-2366.
 
-Among the 33 Pennsylvania cities with guides on Radon Roster, Wilkes-Barre ranks **#32** by share of basement tests at or above 4 pCi/L. About 1,079 Wilkes-Barre basement tests in DEP's records were at or above 4 pCi/L. A DIY or certified test is cheap insurance even where the average is low.
+**Need a radon pro near Wilkes-Barre?** We connect you with up to 3 nearby certified firms. They contact you directly. [Get free quotes](https://radonroster.com/quotes/?city=wilkes-barre)
 
-Nearby city guides: [King of Prussia](https://radonroster.com/pa/city/king-of-prussia-pa/radon-guide/) · [Scranton](https://radonroster.com/pa/city/scranton-pa/radon-guide/) · [Philadelphia](https://radonroster.com/pa/city/philadelphia-pa/radon-guide/)
+## Related guides
 
-## How do I verify a Wilkes-Barre radon contractor's PA DEP certification?
+- [How to test for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Radon mitigation cost](https://radonroster.com/radon-mitigation-cost/)
+- [All Luzerne County firms](https://radonroster.com/pa/county/luzerne/)
 
-1. Check the name against DEP's current certified mitigation and testing lists in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory). The lists are updated periodically, and ours were retrieved 2026-10-11.
-2. Ask for the DEP certification number and photo ID. Pennsylvania requires anyone doing radon testing, mitigation or lab work for the public to be DEP-certified ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)).
-3. Still unsure? Call the PA DEP Radon Hotline at 800-237-2366.
-
-Every firm listed for Wilkes-Barre on Radon Roster shows its DEP IDs and a link to the source list.
-
-## What should I ask a radon mitigator in Wilkes-Barre before I sign?
-
-* Will you seal the sump, cracks or floor-wall joints, and is that in the quote?
-* Is a system monitor (manometer or alarm) included so I can see the fan is working?
-* Do you carry liability insurance, and will you put the full scope in writing?
-* What is your PA DEP certification number, and will you show your DEP photo ID? (Certified people must show it on request under [25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf).)
-* Will you do diagnostic (sub-slab suction) testing before choosing fan size and suction points?
-
-## Who are the nearest certified radon firms to Wilkes-Barre?
-
-Nearest DEP-certified firms: **1** based in Wilkes-Barre (0 mitigation), **12** elsewhere in Luzerne County (1 mitigation), and **9** mitigation firms in neighboring counties.
-
-### Crestwood Radon And Environmental
-
-✓ PA DEP certifiedMitigation
-
-Mountain Top5 certified people
-
-#### Address
-
-* 116 S Main Rd, Mountain Top, PA
-
-#### Certified individuals
-
-* Bieski, Eric (mitigation #7724)
-* Button, Robert (mitigation #3720)
-* Dolan, Michael (mitigation #7726)
-* Kopeck, Edward (mitigation #7720)
-* Madden, Christopher (mitigation #7728)
-
-#### DEP cert IDs
-
-mitigation #3720 · mitigation #3721 · mitigation #7720 · mitigation #7724 · mitigation #7726 · mitigation #7728
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3720)
-
-
-[See all firms near Wilkes-Barre →](https://radonroster.com/pa/city/wilkes-barre-pa/)
-
-## What does a typical Pennsylvania radon system install involve?
-
-Most systems use **active soil depressurization** ([EPA Consumer's Guide to Radon Reduction](https://www.epa.gov/radon/consumers-guide-radon-reduction-how-fix-your-home)). The installer drills a suction point through the basement slab (or seals a crawlspace with a membrane), runs PVC pipe to an inline fan, and vents the exhaust above the roofline. Then they seal major openings and add a pressure gauge. A follow-up test should confirm the level dropped. PA DEP describes the confirm-then-mitigate steps on [PA DEP: Radon in the Home](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-in-the-home).
-
-## How much does radon mitigation cost in Wilkes-Barre, PA?
-
-PA DEP says a typical radon mitigation system costs $800 to $1,200. Radon Roster has no Wilkes-Barre-specific price data, so get written quotes from DEP-certified mitigators.
-
-| Item | Typical range (national) |
-| --- | --- |
-| Mitigation system installed | $800-$1,200 (PA DEP) (reported range $395-$2,453) |
-| Professional radon test | $150-$800 |
-
-Source: [HomeAdvisor cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-radon-gas/). These are national figures, not local quotes. Prices depend on foundation type, the number of suction points and pipe routing. Try the [estimate tool](https://radonroster.com/radon-mitigation-cost/).
-
-## When should I test for radon when buying or selling a home in Wilkes-Barre?
-
-Many buyers order a radon test during the inspection period, and PA DEP says to hire a DEP-certified tester when buying or selling a home.
-
-* Pennsylvania sellers must give buyers a property disclosure statement before an agreement of sale is signed. The Real Estate Commission's minimum form asks whether the seller knows of hazardous substances "including... radon" and whether the property has been tested ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html); [68 Pa.C.S. Chapter 73](https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/68/00.073..HTM)).
-* Sellers aren't required to test, but must not hide known defects (68 Pa.C.S. § 7308).
-* Real estate radon tests by certified testers follow DEP anti-tampering rules, including a signed non-interference agreement ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)). Book the test early in the inspection contingency window, because short-term tests run at least 2 days plus lab time.
-* If a result is high near closing, ask certified mitigators for written quotes. Buyers and sellers often negotiate who pays for a system.
-
-General information, not legal advice.
-
-## Frequently asked questions
-
-**Do I need a radon test when buying a home in Pennsylvania?**
-
-It isn't required by state law. The seller's disclosure form asks about known radon and past testing, and many buyers order a test during the inspection period. Real estate tests by certified testers follow DEP anti-tampering rules.
-
-**How long does a radon test take?**
-
-Short-term tests run 2 to 7 days. Long-term tests run more than 90 days. PA DEP suggests confirming a high short-term result before deciding on mitigation.
-
-**How do I find a certified radon expert in Wilkes-Barre, PA?**
-
-Use a firm on PA DEP's certified lists. Radon Roster lists 1 DEP-certified firms based in Wilkes-Barre and 12 more in Luzerne County. Confirm any name in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) or call 800-237-2366.
-
-**Should I test if Wilkes-Barre has lower radon than other PA towns?**
-
-Yes. Even here, 1,079 basement tests in DEP's records were at or above 4 pCi/L. EPA recommends every home be tested.
-
-**Is radon common in Wilkes-Barre?**
-
-In PA DEP's test records, 18% of 6,150 basement tests with a Wilkes-Barre address were at or above 4 pCi/L (median 1.7 pCi/L). Results vary house to house, so only a test tells you your level.
-
-**How much does radon mitigation cost in Wilkes-Barre?**
-
-We don't have Wilkes-Barre-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from certified local mitigators.
-
-**Want firms to contact you?**One request to Wilkes-Barre mitigators[Request quotes](https://radonroster.com/quotes/?city=wilkes-barre)
-
-Our advice
-
-## What should I check before hiring a radon pro in Wilkes-Barre?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**Do I need a radon test when buying a home in Pennsylvania?**
-
-It isn't required by state law. The seller's disclosure form asks about known radon and past testing, and many buyers order a test during the inspection period. Real estate tests by certified testers follow DEP anti-tampering rules.
-
-**How long does a radon test take?**
-
-Short-term tests run 2 to 7 days. Long-term tests run more than 90 days. PA DEP suggests confirming a high short-term result before deciding on mitigation.
-
-**How do I find a certified radon expert in Wilkes-Barre, PA?**
-
-Use a firm on PA DEP's certified lists. Radon Roster lists 1 DEP-certified firms based in Wilkes-Barre and 12 more in Luzerne County. Confirm any name in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) or call 800-237-2366.
-
-**Should I test if Wilkes-Barre has lower radon than other PA towns?**
-
-Yes. Even here, 1,079 basement tests in DEP's records were at or above 4 pCi/L. EPA recommends every home be tested.
-
-**Is radon common in Wilkes-Barre?**
-
-In PA DEP's test records, 18% of 6,150 basement tests with a Wilkes-Barre address were at or above 4 pCi/L (median 1.7 pCi/L). Results vary house to house, so only a test tells you your level.
-
-**How much does radon mitigation cost in Wilkes-Barre?**
-
-We don't have Wilkes-Barre-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from certified local mitigators.
-
-More guides: [Radon mitigation cost](https://radonroster.com/radon-mitigation-cost/) · [Free and low-cost test kits](https://radonroster.com/free-radon-test-kit-pennsylvania/) · [Radon mitigation in Pennsylvania](https://radonroster.com/radon-mitigation-pennsylvania/) · [What is radon?](https://radonroster.com/what-is-radon/)
-
-Nearby city guides: [King of Prussia](https://radonroster.com/pa/city/king-of-prussia-pa/radon-guide/) · [Scranton](https://radonroster.com/pa/city/scranton-pa/radon-guide/) · [Philadelphia](https://radonroster.com/pa/city/philadelphia-pa/radon-guide/) · [Stroudsburg](https://radonroster.com/pa/city/stroudsburg-pa/radon-guide/)
+Sources are linked where they are used. General information, not legal advice.
