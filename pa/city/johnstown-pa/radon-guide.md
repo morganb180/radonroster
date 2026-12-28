@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Johnstown, PA: Hiring, Cost & Testing Guide"
+title: "Radon Testing in Johnstown, PA: Hiring, Cost & Testing Guide"
 description: "43% of 10,172 basement radon tests in Johnstown, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/johnstown-pa/radon-guide/
 ---

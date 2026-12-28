@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Chambersburg, PA: Hiring & Cost Guide"
+title: "Radon Testing in Chambersburg, PA: Hiring & Cost Guide"
 description: "59% of 9,035 basement radon tests in Chambersburg, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/chambersburg-pa/radon-guide/
 ---

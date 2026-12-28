@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Columbia, PA: Hiring, Cost & Testing Guide"
+title: "Radon Testing in Columbia, PA: Hiring, Cost & Testing Guide"
 description: "55% of 2,129 basement radon tests in Columbia, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/columbia-pa/radon-guide/
 ---

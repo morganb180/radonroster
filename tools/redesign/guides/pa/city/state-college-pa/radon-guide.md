@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in State College, PA: Hiring & Cost Guide"
+title: "Radon Testing in State College, PA: Hiring & Cost Guide"
 description: "55% of 23,460 basement radon tests in State College, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/state-college-pa/radon-guide/
 ---

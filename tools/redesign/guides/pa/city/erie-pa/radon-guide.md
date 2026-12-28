@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Erie, PA: Hiring, Cost & Testing Guide"
+title: "Radon Testing in Erie, PA: Hiring, Cost & Testing Guide"
 description: "24% of 28,022 basement radon tests in Erie, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/erie-pa/radon-guide/
 ---

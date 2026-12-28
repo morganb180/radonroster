@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in King of Prussia, PA: Hiring & Cost Guide"
+title: "Radon Testing in King of Prussia, PA: Hiring & Cost Guide"
 description: "21% of 6,855 basement radon tests in King of Prussia, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/king-of-prussia-pa/radon-guide/
 ---

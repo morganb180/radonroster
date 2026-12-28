@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Williamsport, PA: Hiring & Cost Guide"
+title: "Radon Testing in Williamsport, PA: Hiring & Cost Guide"
 description: "39% of 6,668 basement radon tests in Williamsport, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/williamsport-pa/radon-guide/
 ---

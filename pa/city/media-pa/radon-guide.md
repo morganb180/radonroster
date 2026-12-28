@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Media, PA: Hiring, Cost & Testing Guide"
+title: "Radon Testing in Media, PA: Hiring, Cost & Testing Guide"
 description: "28% of 14,007 basement radon tests in Media, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/media-pa/radon-guide/
 ---

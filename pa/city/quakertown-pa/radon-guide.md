@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Quakertown, PA: Hiring, Cost & Testing Guide"
+title: "Radon Testing in Quakertown, PA: Hiring, Cost & Testing Guide"
 description: "35% of 7,479 basement radon tests in Quakertown, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/quakertown-pa/radon-guide/
 ---

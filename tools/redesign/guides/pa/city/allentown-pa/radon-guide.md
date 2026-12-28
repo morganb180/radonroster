@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Allentown, PA: Hiring, Cost & Testing Guide"
+title: "Radon Testing in Allentown, PA: Hiring, Cost & Testing Guide"
 description: "47% of 29,724 basement radon tests in Allentown, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/allentown-pa/radon-guide/
 ---

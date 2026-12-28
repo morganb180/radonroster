@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Cranberry Township, PA: Hiring & Cost Guide"
+title: "Radon Testing in Cranberry Township, PA: Hiring & Cost Guide"
 description: "38% of 10,735 basement radon tests in Cranberry Township, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/cranberry-township-pa/radon-guide/
 ---

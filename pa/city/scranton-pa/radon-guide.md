@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Scranton, PA: Hiring, Cost & Testing Guide"
+title: "Radon Testing in Scranton, PA: Hiring, Cost & Testing Guide"
 description: "20% of 9,215 basement radon tests in Scranton, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/scranton-pa/radon-guide/
 ---

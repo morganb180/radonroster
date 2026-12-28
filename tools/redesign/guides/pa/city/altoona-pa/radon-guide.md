@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Altoona, PA: Hiring, Cost & Testing Guide"
+title: "Radon Testing in Altoona, PA: Hiring, Cost & Testing Guide"
 description: "39% of 7,523 basement radon tests in Altoona, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/altoona-pa/radon-guide/
 ---

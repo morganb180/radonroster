@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Easton, PA: Hiring, Cost & Testing Guide"
+title: "Radon Testing in Easton, PA: Hiring, Cost & Testing Guide"
 description: "47% of 22,144 basement radon tests in Easton, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/easton-pa/radon-guide/
 ---

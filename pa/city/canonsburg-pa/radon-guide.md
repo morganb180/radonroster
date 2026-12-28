@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Canonsburg, PA: Hiring, Cost & Testing Guide"
+title: "Radon Testing in Canonsburg, PA: Hiring, Cost & Testing Guide"
 description: "29% of 9,725 basement radon tests in Canonsburg, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/canonsburg-pa/radon-guide/
 ---

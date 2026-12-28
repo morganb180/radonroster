@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Bethlehem, PA: Hiring, Cost & Testing Guide"
+title: "Radon Testing in Bethlehem, PA: Hiring, Cost & Testing Guide"
 description: "47% of 26,107 basement radon tests in Bethlehem, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/bethlehem-pa/radon-guide/
 ---

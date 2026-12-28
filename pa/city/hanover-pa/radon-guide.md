@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Hanover, PA: Hiring, Cost & Testing Guide"
+title: "Radon Testing in Hanover, PA: Hiring, Cost & Testing Guide"
 description: "50% of 10,025 basement radon tests in Hanover, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/hanover-pa/radon-guide/
 ---

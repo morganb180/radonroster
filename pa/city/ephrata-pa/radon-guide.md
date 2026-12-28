@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Ephrata, PA: Hiring, Cost & Testing Guide"
+title: "Radon Testing in Ephrata, PA: Hiring, Cost & Testing Guide"
 description: "56% of 5,904 basement radon tests in Ephrata, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/ephrata-pa/radon-guide/
 ---

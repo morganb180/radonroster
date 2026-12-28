@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Stroudsburg, PA: Hiring & Cost Guide"
+title: "Radon Testing in Stroudsburg, PA: Hiring & Cost Guide"
 description: "49% of 7,508 basement radon tests in Stroudsburg, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/stroudsburg-pa/radon-guide/
 ---

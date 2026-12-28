@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Elizabethtown, PA: Hiring & Cost Guide"
+title: "Radon Testing in Elizabethtown, PA: Hiring & Cost Guide"
 description: "50% of 6,382 basement radon tests in Elizabethtown, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/elizabethtown-pa/radon-guide/
 ---

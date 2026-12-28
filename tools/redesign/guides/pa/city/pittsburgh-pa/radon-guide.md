@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Pittsburgh, PA: Hiring, Cost & Testing Guide"
+title: "Radon Testing in Pittsburgh, PA: Hiring, Cost & Testing Guide"
 description: "31% of 157,738 basement radon tests in Pittsburgh, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/pittsburgh-pa/radon-guide/
 ---

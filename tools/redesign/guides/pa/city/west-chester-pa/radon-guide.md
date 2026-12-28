@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in West Chester, PA: Hiring & Cost Guide"
+title: "Radon Testing in West Chester, PA: Hiring & Cost Guide"
 description: "24% of 45,366 basement radon tests in West Chester, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/west-chester-pa/radon-guide/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Camp Hill, PA: Hiring, Cost & Testing Guide"
+title: "Radon Testing in Camp Hill, PA: Hiring, Cost & Testing Guide"
 description: "58% of 12,590 basement radon tests in Camp Hill, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/camp-hill-pa/radon-guide/
 ---

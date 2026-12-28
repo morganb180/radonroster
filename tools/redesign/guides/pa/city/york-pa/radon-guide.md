@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in York, PA: Hiring, Cost & Testing Guide"
+title: "Radon Testing in York, PA: Hiring, Cost & Testing Guide"
 description: "58% of 28,440 basement radon tests in York, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/york-pa/radon-guide/
 ---

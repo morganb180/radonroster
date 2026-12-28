@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Lansdale, PA: Hiring, Cost & Testing Guide"
+title: "Radon Testing in Lansdale, PA: Hiring, Cost & Testing Guide"
 description: "25% of 19,617 basement radon tests in Lansdale, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/lansdale-pa/radon-guide/
 ---

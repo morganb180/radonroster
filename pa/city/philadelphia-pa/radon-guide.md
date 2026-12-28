@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Philadelphia, PA: Hiring & Cost Guide"
+title: "Radon Testing in Philadelphia, PA: Hiring & Cost Guide"
 description: "12% of 144,527 basement radon tests in Philadelphia, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/philadelphia-pa/radon-guide/
 ---

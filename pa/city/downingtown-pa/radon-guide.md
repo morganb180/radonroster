@@ -1,5 +1,5 @@
 ---
-title: "Radon Expert in Downingtown, PA: Hiring & Cost Guide"
+title: "Radon Testing in Downingtown, PA: Hiring & Cost Guide"
 description: "35% of 27,571 basement radon tests in Downingtown, PA were at or above 4 pCi/L. See how that compares, what to do and which certified firms are nearby."
 canonical: https://radonroster.com/pa/city/downingtown-pa/radon-guide/
 ---
