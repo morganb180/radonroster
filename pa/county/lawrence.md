@@ -1,145 +1,66 @@
 ---
-title: "Radon Testing & Mitigation in Lawrence County, PA"
-description: "2 DEP-certified radon firms in Lawrence County, PA. 38% of 9,105 basement tests were at or above 4 pCi/L. See DEP cert IDs and contacts."
+title: "Radon Testing in Lawrence County, PA: Results & Certified Firms"
+description: "38% of 9,105 basement radon tests in Lawrence County, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/county/lawrence/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Counties](https://radonroster.com/pa/counties/)›Lawrence
+[Pennsylvania](https://radonroster.com/) / [Counties](https://radonroster.com/pa/counties/) / Lawrence
 
-# Radon testing & mitigation in Lawrence County, PA
+# Radon testing in Lawrence County, PA
 
-38% of basement tests here came back at or above 4 pCi/L, about level with the statewide 37%. That means about one in 3 homes tested needs a fix.
+2 PA DEP-certified radon firms list a business address in Lawrence County; none offers mitigation.
 
-## Lawrence County radon test data
+Updated Jan 1, 2027
 
-Lawrence**38%**
+## Radon test results in Lawrence County
 
-Statewide**37%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 9,105 | 38% | 3.1 |
+| First floor | 694 | 23% | 1.5 |
 
-Share of basement tests ≥ 4 pCi/L
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes.
 
-**3.1**median basement pCi/L
+By the share of basement tests at or above EPA's action level, Lawrence County ranks #51 of 67 Pennsylvania counties. Statewide, 37% of basement tests were high.
 
-**9,105**basement tests on record
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**#51**of 67 PA counties by share ≥ 4
+## Certified radon firms for Lawrence County
 
-First floor: **23%** of 694 tests ≥ 4 pCi/L, median 1.5
+- [Lawrence County Community Action](https://radonroster.com/pa/firms/lawrence-county-community-action-f3549/): Testing · New Castle · 4.2/5 from 16 Google reviews · DEP #3549
+- [Ronald Phillips](https://radonroster.com/pa/firms/ronald-phillips-f3764/): Testing · New Castle · DEP #3764
 
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
+### Mitigation firms in nearby counties
 
-**2 DEP-certified firms** have a business address in Lawrence County (0 offer mitigation), with 4 certified individuals between them. [Get free quotes](https://radonroster.com/quotes/?county=lawrence)
+- [Alpha Radon](https://radonroster.com/pa/firms/alpha-radon-llc-f3321/): Mitigation · Testing · Aliquippa · Beaver County · 5.0/5 from 209 Google reviews · Top rated · DEP #3322
+- [Kennihan Plumbing and Heating](https://radonroster.com/pa/firms/kennihan-plumbing-and-heating-inc-f3535/): Mitigation · Valencia · Butler County · 4.7/5 from 925 Google reviews · Top rated · DEP #3535
+- [Radon Detection and Control](https://radonroster.com/pa/firms/radon-detection-and-control-f0492/): Mitigation · Testing · South Heights · Beaver County · 3.5/5 from 30 Google reviews · DEP #0492
+- [Paul Muller](https://radonroster.com/pa/firms/paul-muller-f3326/): Mitigation · Freedom · Beaver County · DEP #3326
 
-Mitigation 0[Testing2](#testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-## Where can I get radon testing in Lawrence County, PA? (2 firms)
+## Before you hire
 
-Want to test your own home first? If you have never tested, you may qualify for a [free radon test kit in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/).
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-### Lawrence County Community Action
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-✓ PA DEP certifiedTesting
+If you are selling, Pennsylvania's [seller disclosure form](https://radonroster.com/pa/real-estate-radon-disclosure/) asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
 
-New Castle3 certified people
+**Get quotes for Lawrence County**
 
-#### Address
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-* 241 W Grant St, New Castle, PA
+[Get free quotes](https://radonroster.com/quotes/?county=lawrence)
 
-#### Certified individuals
+## Nearby areas
 
-* Italiano, John (testing #3549)
-* Stroia, Brett (testing #8994)
-* Vanhorn, Beverly (testing #8996)
+- [Beaver County](https://radonroster.com/pa/county/beaver/)
+- [Butler County](https://radonroster.com/pa/county/butler/)
+- [Mercer County](https://radonroster.com/pa/county/mercer/)
 
-#### DEP cert IDs
+## Related guides
 
-testing #3549 · testing #3550 · testing #8994 · testing #8996
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3549)
-
-
-### Phillips, Ronald
-
-✓ PA DEP certifiedTesting
-
-New Castle1 certified person
-
-#### Address
-
-* 3003 N Mercer Street Ext, New Castle, PA
-
-#### Certified individuals
-
-* Phillips, Ronald (testing #3764)
-
-#### DEP cert IDs
-
-testing #3764
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3764)
-
-
-## Which counties border Lawrence County, PA?
-
-[Beaver](https://radonroster.com/pa/county/beaver/) (6 firms) · [Butler](https://radonroster.com/pa/county/butler/) (12 firms) · [Mercer](https://radonroster.com/pa/county/mercer/) (0 firms). Firms often serve across county lines.
-
-Adjacency from U.S. Census Bureau county adjacency file.
-
-## How do I hire a radon pro in Lawrence County, PA?
-
-With 38% of 9,105 basement tests at or above 4 pCi/L (near the 37% statewide share), Lawrence County has no locally based mitigation firm, so look at the neighboring counties listed below.
-
-* **Verify:** check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory), ask for the DEP ID ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call 800-237-2366.
-* **Typical cost:** $800-$1,200 for a mitigation system, national range from the [HomeAdvisor cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-radon-gas/).
-* **Selling or buying:** PA's seller disclosure form asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
-
-## Frequently asked questions
-
-**How many certified radon mitigation firms are in Lawrence County?**
-
-0 DEP-certified firms offering mitigation and 2 certified radon firms in total list a business address in Lawrence County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Lawrence County radon tests are high?**
-
-38% of 9,105 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 3.1 pCi/L.
-
-**How much does radon mitigation cost in Lawrence County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-**Want firms to contact you?**One request to Lawrence mitigators[Request quotes](https://radonroster.com/quotes/?county=lawrence)
-
-Data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026. Guides: [What is radon?](https://radonroster.com/what-is-radon/) · [Testing vs mitigation](https://radonroster.com/testing-vs-mitigation/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/)
-
-Our advice
-
-## What should I check before hiring a radon pro in Lawrence?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How many certified radon mitigation firms are in Lawrence County?**
-
-0 DEP-certified firms offering mitigation and 2 certified radon firms in total list a business address in Lawrence County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Lawrence County radon tests are high?**
-
-38% of 9,105 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 3.1 pCi/L.
-
-**How much does radon mitigation cost in Lawrence County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
+- [Testing versus mitigation](https://radonroster.com/testing-vs-mitigation/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

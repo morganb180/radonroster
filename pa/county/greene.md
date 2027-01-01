@@ -1,117 +1,70 @@
 ---
-title: "Radon Levels in Greene County, PA: Test Data & Nearby Firms"
-description: "34% of 1,562 basement radon tests in Greene County, PA were at or above 4 pCi/L (PA DEP data). See nearby DEP-certified radon firms."
+title: "Radon Testing in Greene County, PA: Results & Certified Firms"
+description: "34% of 1,562 basement radon tests in Greene County, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/county/greene/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Counties](https://radonroster.com/pa/counties/)›Greene
+[Pennsylvania](https://radonroster.com/) / [Counties](https://radonroster.com/pa/counties/) / Greene
 
-# Radon testing & mitigation in Greene County, PA
+# Radon testing in Greene County, PA
 
-34% of basement tests here came back at or above 4 pCi/L, a little under the statewide 37%. That means about one in 3 homes tested needs a fix.
+No PA DEP-certified radon firm in this directory lists a business address in Greene County, PA. The firms below are based in neighboring counties.
 
-## Greene County radon test data
+Updated Jan 1, 2027
 
-Greene
+## Radon test results in Greene County
 
-34%
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 1,562 | 34% | 2.8 |
+| First floor | 132 | 16% | 1.3 |
 
-Statewide
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes.
 
-37%
+By the share of basement tests at or above EPA's action level, Greene County ranks #56 of 67 Pennsylvania counties. Statewide, 37% of basement tests were high.
 
-Share of basement tests ≥ 4 pCi/L
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-2.8
+## Certified radon firms for Greene County
 
-median basement pCi/L
+### Certified firms in nearby counties
 
-1,562
+- [Mark Jaworski](https://radonroster.com/pa/firms/mark-jaworski-f2935/): Testing · Canonsburg · Washington County · 4.9/5 from 18 Google reviews · DEP #2935
+- [Home Radon Pros](https://radonroster.com/pa/firms/home-radon-pros-f3238/): Mitigation · Testing · Venetia · Washington County · 4.8/5 from 22 Google reviews · Top rated · DEP #3238
+- [Alpha Detect & Control](https://radonroster.com/pa/firms/alpha-detect-and-control-f1703/): Testing · Connellsville · Fayette County · 5.0/5 from 6 Google reviews · DEP #1703
+- [David Dowling](https://radonroster.com/pa/firms/david-dowling-f3296/): Testing · Uniontown · Fayette County · 5.0/5 from 4 Google reviews · DEP #3296
+- [Heritage Home Insp](https://radonroster.com/pa/firms/heritage-home-insp-f9003/): Testing · Canonsburg · Washington County · 4.6/5 from 19 Google reviews · DEP #9003
+- [Heritage Home Inspectors](https://radonroster.com/pa/firms/heritage-home-inspectors-f3335/): Testing · Canonsburg · Washington County · 4.6/5 from 19 Google reviews · DEP #3335
 
-basement tests on record
+### More firms in neighboring counties
 
-#56
+- [Joseph Lydic](https://radonroster.com/pa/firms/joseph-lydic-f3397/): Testing · Canonsburg · Washington County · DEP #3397
+- [Tayzak](https://radonroster.com/pa/firms/tayzak-inc-f8854/): Testing · Mc Donald · Washington County · DEP #8854
+- [Shadyside Home Inspections](https://radonroster.com/pa/firms/shadyside-home-inspections-llc-f3679/): Testing · Uniontown · Fayette County · DEP #3679
 
-of 67 PA counties by share ≥ 4
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-First floor: **16%** of 132 tests ≥ 4 pCi/L, median 1.3
+## Before you hire
 
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-**No DEP-certified radon firm lists a business address in Greene County.** 10 certified firms in the 2 neighboring counties below are listed on PA DEP's certified lists and may serve Greene County homes. Ask each one whether it covers your address. [Get free quotes](https://radonroster.com/quotes/?county=greene)
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-## Which certified radon firms are near Greene County?
+If you are selling, Pennsylvania's [seller disclosure form](https://radonroster.com/pa/real-estate-radon-disclosure/) asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
 
-No PA DEP-certified radon firm on Radon Roster has a business address in Greene County, so these firms are based in adjacent counties. Ask each one whether it serves your address.
+**Get quotes for Greene County**
 
-Firms with a business address in an adjacent county. Mitigation firms are listed first.
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-### [Washington County](https://radonroster.com/pa/county/washington/) (7 firms)
+[Get free quotes](https://radonroster.com/quotes/?county=greene)
 
-* [Home Radon Pros](https://radonroster.com/pa/firms/home-radon-pros-f3238/) · Venetia · testing & mitigation
-* [Heritage Home Insp](https://radonroster.com/pa/firms/heritage-home-insp-f9003/) · Canonsburg · testing
-* [Heritage Home Inspectors](https://radonroster.com/pa/firms/heritage-home-inspectors-f3335/) · Canonsburg · testing
-* [Joseph Lydic](https://radonroster.com/pa/firms/joseph-lydic-f3397/) · Canonsburg · testing
-* [Mark Jaworski](https://radonroster.com/pa/firms/mark-jaworski-f2935/) · Canonsburg · testing
-* [Tayzak Inc](https://radonroster.com/pa/firms/tayzak-inc-f8854/) · Mc Donald · testing
+## Nearby areas
 
-[All 7 firms in Washington County →](https://radonroster.com/pa/county/washington/)
+- [Fayette County](https://radonroster.com/pa/county/fayette/)
+- [Washington County](https://radonroster.com/pa/county/washington/)
 
-### [Fayette County](https://radonroster.com/pa/county/fayette/) (3 firms)
+## Related guides
 
-* [Alpha Detect & Control](https://radonroster.com/pa/firms/alpha-detect-and-control-f1703/) · Connellsville · testing
-* [David Dowling](https://radonroster.com/pa/firms/david-dowling-f3296/) · Uniontown · testing
-* [Shadyside Home Inspections, LLC](https://radonroster.com/pa/firms/shadyside-home-inspections-llc-f3679/) · Uniontown · testing
-
-## Which counties border Greene County, PA?
-
-[Fayette](https://radonroster.com/pa/county/fayette/) (3 firms) · [Washington](https://radonroster.com/pa/county/washington/) (7 firms). Firms often serve across county lines.
-
-Adjacency from U.S. Census Bureau county adjacency file.
-
-## How do I hire a radon pro in Greene County, PA?
-
-34% of 1,562 basement tests in Greene County were at or above 4 pCi/L (below the 37% statewide share), so testing is the first step. No certified firm is based in the county, so look at the nearby counties listed above.
-
-* **Verify:** check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory), ask for the DEP ID ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call 800-237-2366.
-* **Typical cost:** PA DEP says permanent mitigation systems typically cost $800-$1,200. See [radon mitigation cost](https://radonroster.com/radon-mitigation-cost/) for sources and what changes the price.
-* **Test first:** a kit costs about $20-$30 at a hardware store, or see [free and low-cost test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/).
-
-## Frequently asked questions
-
-**Are there certified radon firms in Greene County?**
-
-No PA DEP-certified firm lists a business address in Greene County in the lists dated 10/01/2026. 10 certified firms in neighboring counties are listed on this page, and firms often serve across county lines.
-
-**What share of Greene County radon tests are high?**
-
-34% of 1,562 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 2.8 pCi/L.
-
-**How much does radon mitigation cost in Greene County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-**Want firms to contact you?**One request to Greene mitigators
-
-[Request quotes](https://radonroster.com/quotes/?county=greene)
-
-Data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026. Guides: [What is radon?](https://radonroster.com/what-is-radon/) · [Testing vs mitigation](https://radonroster.com/testing-vs-mitigation/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/) · [Free test kits](https://radonroster.com/free-radon-test-kit-pennsylvania/) · [Mitigation in PA](https://radonroster.com/radon-mitigation-pennsylvania/)
-
-Our advice
-
-## What should I check before hiring a radon pro in Greene?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline
-800-237-2366
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
+- [Testing versus mitigation](https://radonroster.com/testing-vs-mitigation/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

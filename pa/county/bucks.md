@@ -1,547 +1,83 @@
 ---
-title: "Radon Testing & Mitigation in Bucks County, PA"
-description: "19 DEP-certified radon firms in Bucks County, PA. 31% of 199,252 basement tests were at or above 4 pCi/L. See DEP cert IDs and contacts."
+title: "Radon Testing in Bucks County, PA: Results & Certified Firms"
+description: "31% of 199,252 basement radon tests in Bucks County, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/county/bucks/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Counties](https://radonroster.com/pa/counties/)›Bucks
+[Pennsylvania](https://radonroster.com/) / [Counties](https://radonroster.com/pa/counties/) / Bucks
 
-# Radon testing & mitigation in Bucks County, PA
+# Radon testing in Bucks County, PA
 
-31% of basement tests here came back at or above 4 pCi/L, well below the statewide 37%. That means about one in 3 homes tested needs a fix.
+18 PA DEP-certified radon firms list a business address in Bucks County; 3 offer mitigation.
 
-## Bucks County radon test data
+Updated Jan 1, 2027
 
-Bucks**31%**
+## Radon test results in Bucks County
 
-Statewide**37%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 199,252 | 31% | 2.5 |
+| First floor | 50,503 | 14% | 1.4 |
 
-Share of basement tests ≥ 4 pCi/L
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes.
 
-**2.5**median basement pCi/L
+By the share of basement tests at or above EPA's action level, Bucks County ranks #59 of 67 Pennsylvania counties. Statewide, 37% of basement tests were high.
 
-**199,252**basement tests on record
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**#59**of 67 PA counties by share ≥ 4
+## Certified radon firms for Bucks County
 
-First floor: **14%** of 50,503 tests ≥ 4 pCi/L, median 1.4
+- [Bradley Longosky](https://radonroster.com/pa/firms/bradley-longosky-f3383/): Testing · Newtown · 5.0/5 from 97 Google reviews · Top rated · DEP #3383
+- [Pillar To Post](https://radonroster.com/pa/firms/pillar-to-post-f8688/): Testing · Morrisville · 4.9/5 from 710 Google reviews · Top rated · DEP #8688
+- [Indoor Air Surgeons](https://radonroster.com/pa/firms/indoor-air-surgeons-llc-f3063/): Mitigation · Bensalem · 4.6/5 from 9 Google reviews · DEP #3063
+- [Eagle Inspections](https://radonroster.com/pa/firms/eagle-inspections-llc-f3285/): Testing · Croydon · 4.3/5 from 6 Google reviews · DEP #3285
+- [Albert Gordon](https://radonroster.com/pa/firms/albert-gordon-f2252/): Testing · Warrington · 4.0/5 from 11 Google reviews · DEP #2252
+- [Radon Testing Systems](https://radonroster.com/pa/firms/radon-testing-systems-f8926/): Testing · Newtown · 3.7/5 from 3 Google reviews · DEP #8926
+- [A- Stat Inspec](https://radonroster.com/pa/firms/a-stat-inspec-f2815/): Testing · Doylestown · DEP #2815
+- [Barbara Fischer](https://radonroster.com/pa/firms/barbara-fischer-f3242/): Testing · Yardley · DEP #3242
+- [David Konow](https://radonroster.com/pa/firms/david-konow-f2898/): Testing · Southampton · DEP #2898
+- [Insight Property Services](https://radonroster.com/pa/firms/insight-property-services-f1990/): Mitigation · Testing · Doylestown · DEP #1990
+- [James Makara](https://radonroster.com/pa/firms/james-makara-f2416/): Testing · Holland · DEP #2416
+- [John Goldsworthy Jr.](https://radonroster.com/pa/firms/john-goldsworthy-jr-f2290/): Testing · Furlong · DEP #2290
+- [Matthew Tracy](https://radonroster.com/pa/firms/matthew-tracy-f2626/): Testing · Doylestown · DEP #2626
+- [Michael Imperial](https://radonroster.com/pa/firms/michael-imperial-f2872/): Testing · Jamison · DEP #2872
+- [Newman'S Home](https://radonroster.com/pa/firms/newman-s-home-llc-f1996/): Testing · Morrisville · DEP #1996
+- [Pest Blaster](https://radonroster.com/pa/firms/pest-blaster-llc-f2875/): Testing · Morrisville · DEP #2875
+- [Rick Aspinwall](https://radonroster.com/pa/firms/rick-aspinwall-f2619/): Testing · Doylestown · DEP #2619
+- [The Radon Bros](https://radonroster.com/pa/firms/the-radon-bros-f3556/): Mitigation · Testing · Quakertown · DEP #3556
 
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-**19 DEP-certified firms** have a business address in Bucks County (4 offer mitigation), with 52 certified individuals between them. [Get free quotes](https://radonroster.com/quotes/?county=bucks)
+## Before you hire
 
-[Mitigation4](#mitigation)[Testing15](#testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-## Who installs radon mitigation systems in Bucks County, PA? (4 firms)
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
+If you are selling, Pennsylvania's [seller disclosure form](https://radonroster.com/pa/real-estate-radon-disclosure/) asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
 
-### Indoor Air Surgeons, LLC
+**Get quotes for Bucks County**
 
-✓ PA DEP certifiedMitigation
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-Bensalem1 certified person
+[Get free quotes](https://radonroster.com/quotes/?county=bucks)
 
-#### Address
+## Nearby areas
 
-* 3070 Bristol Pike, Bensalem, PA
+- [Doylestown](https://radonroster.com/pa/city/doylestown-pa/)
+- [Quakertown](https://radonroster.com/pa/city/quakertown-pa/)
+- [Lehigh County](https://radonroster.com/pa/county/lehigh/)
+- [Montgomery County](https://radonroster.com/pa/county/montgomery/)
+- [Northampton County](https://radonroster.com/pa/county/northampton/)
+- [Philadelphia County](https://radonroster.com/pa/county/philadelphia/)
 
-#### Certified individuals
+### Local hiring guides
 
-* Jackson, Corwin (mitigation #3063)
+- [Hiring a radon firm in Doylestown](https://radonroster.com/pa/city/doylestown-pa/radon-guide/)
+- [Hiring a radon firm in Quakertown](https://radonroster.com/pa/city/quakertown-pa/radon-guide/)
 
-#### DEP cert IDs
+## Related guides
 
-mitigation #3063 · mitigation #3347
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3063)
-
-
-### Insight Property Services
-
-✓ PA DEP certifiedMitigationTesting
-
-Doylestown1 certified person
-
-#### Address
-
-* 368 Pine Run Rd, Doylestown, PA
-
-#### Certified individuals
-
-* Schluth, Edward M. (testing #1990, mitigation #1990)
-
-#### DEP cert IDs
-
-mitigation #1990 · testing #1990
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1990)
-
-
-### The Radon Bros
-
-✓ PA DEP certifiedMitigationTesting
-
-Quakertown3 certified people
-
-#### Address
-
-* 2288 Township Rd, Quakertown, PA
-
-#### Certified individuals
-
-* Griffith, Bryan (testing #9106, mitigation #7668)
-* Mcgann, Edward (testing #9104, mitigation #7712)
-* Smith, Jacob (testing #9105)
-
-#### DEP cert IDs
-
-mitigation #3556 · mitigation #7668 · mitigation #7712 · testing #3714 · testing #9104 · testing #9105 · testing #9106
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3556)
-
-
-### The Radon Bros
-
-✓ PA DEP certifiedMitigation
-
-Quakertown1 certified person
-
-#### Address
-
-* 2288 Township Road, Quakertown, PA
-
-#### Certified individuals
-
-* Smith, Jacob (mitigation #7699)
-
-#### DEP cert IDs
-
-mitigation #7699
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F7699)
-
-
-## Where can I get radon testing in Bucks County, PA? (15 firms)
-
-Want to test your own home first? If you have never tested, you may qualify for a [free radon test kit in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/).
-
-### Eagle Inspections LLC
-
-✓ PA DEP certifiedTesting
-
-Croydon5 certified people
-
-#### Address
-
-* 1738 Maple Ave, Croydon, PA
-
-#### Certified individuals
-
-* Augustine, Branden (testing #9138)
-* Bornstein, Bradley (testing #9149)
-* Giambrone, Thomas (testing #3285)
-* Ledford,Wlliam (testing #9142)
-* Schardinger, Ryan (testing #9025)
-
-#### DEP cert IDs
-
-testing #3285 · testing #3534 · testing #9025 · testing #9138 · testing #9142 · testing #9149
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3285)
-
-
-### A- Stat Inspec
-
-⚠ Name may be cut off in DEP records
-
-✓ PA DEP certifiedTesting
-
-Doylestown1 certified person
-
-#### Address
-
-* 4 Versailles Cir, Doylestown, PA
-
-#### Certified individuals
-
-* Squitieri, William (testing #2815)
-
-#### DEP cert IDs
-
-testing #2815
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2815)
-
-
-### Aspinwall, Rick
-
-✓ PA DEP certifiedTesting
-
-Doylestown2 certified people
-
-#### Address
-
-* 3633 Buttonwood Dr, Doylestown, PA
-
-#### Certified individuals
-
-* Aspinwall, Rick (testing #3235)
-* Maurer, Stephen (testing #2619)
-
-#### DEP cert IDs
-
-testing #2619 · testing #3235
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2619)
-
-
-### Tracy, Matthew
-
-✓ PA DEP certifiedTesting
-
-Doylestown1 certified person
-
-#### Address
-
-* 17 Sunnybrook Dr, Doylestown, PA
-
-#### Certified individuals
-
-* Tracy, Matthew (testing #2626)
-
-#### DEP cert IDs
-
-testing #2626
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2626)
-
-
-### Goldsworthy Jr., John
-
-✓ PA DEP certifiedTesting
-
-Furlong1 certified person
-
-#### Address
-
-* 2187 Sugar Bottom Rd, Furlong, PA
-
-#### Certified individuals
-
-* Goldsworthy Jr., John (testing #2290)
-
-#### DEP cert IDs
-
-testing #2290
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2290)
-
-
-### Makara, James
-
-✓ PA DEP certifiedTesting
-
-Holland1 certified person
-
-#### Address
-
-* 146 S Marmic Dr, Holland, PA
-
-#### Certified individuals
-
-* Makara, James (testing #2416)
-
-#### DEP cert IDs
-
-testing #2416
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2416)
-
-
-### Imperial, Michael
-
-✓ PA DEP certifiedTesting
-
-Jamison1 certified person
-
-#### Address
-
-* 2646 Fallow Hill Ln, Jamison, PA
-
-#### Certified individuals
-
-* Imperial, Michael (testing #2872)
-
-#### DEP cert IDs
-
-testing #2872
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2872)
-
-
-### Newman'S Home LLC
-
-✓ PA DEP certifiedTesting
-
-Morrisville26 certified people
-
-#### Address
-
-* 81 Big Oak Rd, Ste 116, Morrisville, PA
-
-#### Certified individuals
-
-* Cessna, Don (testing #1996)
-* Cunningham, Aaron (testing #3047)
-* Dupey, Greg (testing #2905)
-* Fring, Neil (testing #8791)
-* Fritchey, Andrew (testing #3454)
-* Gertsen, Erik (testing #3308)
-* Hohman, Fred (testing #2629)
-* Khalifa, Sherif (testing #8743)
-* Leone, Michael (testing #3765)
-* Maita, Pamela (testing #8923)
-* Mckay, Shawn (testing #8786)
-* Miller, Stephen (testing #8815)
-* Newman, Greg (testing #2923)
-* Patterson, Matthew (testing #9099)
-* Petruska, Greg (testing #2845)
-* Pillar To Post - Butler Co (testing #3144)
-* Remaily, Keith (testing #8929)
-* Rodriguez, Mathew (testing #3607)
-* Ruggieri, Matthew (testing #3597)
-* Seals, Brian (testing #8747)
-* Shields, Kara (testing #3729)
-* Skantz, Tommy (testing #3701)
-* Stangroom, Thomas (testing #3140)
-* Tamura, Takayuki (testing #3577)
-* Watson, Michael (testing #3094)
-* Zamiska, Taylor (testing #8806)
-
-#### DEP cert IDs
-
-testing #1996 · testing #2118 · testing #2629 · testing #2845 · testing #2905 · testing #2923 · testing #3034 · testing #3047 · testing #3094 · testing #3140 · testing #3144 · testing #3308 · testing #3454 · testing #3577 · testing #3597 · testing #3607 · testing #3701 · testing #3729 · testing #3765 · testing #8743 · testing #8747 · testing #8786 · testing #8791 · testing #8806 · testing #8815 · testing #8923 · testing #8929 · testing #9099
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/WebTestAlpha.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1996)
-
-
-### Pest Blaster LLC
-
-✓ PA DEP certifiedTesting
-
-Morrisville1 certified person
-
-#### Address
-
-* 101 Juliet Rd, Morrisville, PA
-
-#### Certified individuals
-
-* Cantor, Michael (testing #2875)
-
-#### DEP cert IDs
-
-testing #2875
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2875)
-
-
-### Pillar To Post
-
-✓ PA DEP certifiedTesting
-
-Morrisville2 certified people
-
-#### Address
-
-* 81 Big Oak Rd Ste 116, Morrisville, PA
-
-#### Certified individuals
-
-* Elwood, Brian (testing #8703)
-* Pagan, Esdras (testing #8688)
-
-#### DEP cert IDs
-
-testing #8688 · testing #8703
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/WebTestAlpha.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F8688)
-
-
-### Longosky, Bradley
-
-✓ PA DEP certifiedTesting
-
-Newtown1 certified person
-
-#### Address
-
-* 20 Terry Dr Box 46, Newtown, PA
-
-#### Certified individuals
-
-* Longosky, Bradley (testing #3383)
-
-#### DEP cert IDs
-
-testing #3383
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3383)
-
-
-### Radon Testing Systems
-
-⚠ Name may be cut off in DEP records
-
-✓ PA DEP certifiedTesting
-
-Newtown1 certified person
-
-#### Address
-
-* Po Box 243, Newtown, PA
-
-#### Certified individuals
-
-* Labar, John (testing #8926)
-
-#### DEP cert IDs
-
-testing #8926
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/WebTestAlpha.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F8926)
-
-
-### Konow, David
-
-✓ PA DEP certifiedTesting
-
-Southampton1 certified person
-
-#### Address
-
-* 1315 Joan Dr, Southampton, PA
-
-#### Certified individuals
-
-* Konow, David (testing #2898)
-
-#### DEP cert IDs
-
-testing #2898
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2898)
-
-
-### Gordon, Albert
-
-✓ PA DEP certifiedTesting
-
-Warrington1 certified person
-
-#### Address
-
-* 106 Lyric Way, Warrington, PA
-
-#### Certified individuals
-
-* Gordon, Albert (testing #2252)
-
-#### DEP cert IDs
-
-testing #2252
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2252)
-
-
-### Fischer, Barbara
-
-✓ PA DEP certifiedTesting
-
-Yardley1 certified person
-
-#### Address
-
-* 1385 N River Rd, Yardley, PA
-
-#### Certified individuals
-
-* Fischer, Barbara (testing #3242)
-
-#### DEP cert IDs
-
-testing #3242
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3242)
-
-
-## Which counties border Bucks County, PA?
-
-[Lehigh](https://radonroster.com/pa/county/lehigh/) (11 firms) · [Montgomery](https://radonroster.com/pa/county/montgomery/) (29 firms) · [Northampton](https://radonroster.com/pa/county/northampton/) (7 firms) · [Philadelphia](https://radonroster.com/pa/county/philadelphia/) (10 firms). Firms often serve across county lines.
-
-Adjacency from U.S. Census Bureau county adjacency file.
-
-## Which Bucks County cities have Radon Roster hiring guides?
-
-[Doylestown](https://radonroster.com/pa/city/doylestown-pa/) ([guide](https://radonroster.com/pa/city/doylestown-pa/radon-guide/)) · [Quakertown](https://radonroster.com/pa/city/quakertown-pa/) ([guide](https://radonroster.com/pa/city/quakertown-pa/radon-guide/))
-
-## How do I hire a radon pro in Bucks County, PA?
-
-With 31% of 199,252 basement tests at or above 4 pCi/L (below the 37% statewide share), Bucks County has 4 DEP-certified mitigation firms based locally.
-
-* **Verify:** check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory), ask for the DEP ID ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call 800-237-2366.
-* **Typical cost:** $800-$1,200 for a mitigation system, national range from the [HomeAdvisor cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-radon-gas/).
-* **Selling or buying:** PA's seller disclosure form asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
-
-Detailed local guides: [How to find a radon expert in Doylestown](https://radonroster.com/pa/city/doylestown-pa/radon-guide/) · [How to find a radon expert in Quakertown](https://radonroster.com/pa/city/quakertown-pa/radon-guide/)
-
-## Frequently asked questions
-
-**How many certified radon mitigation firms are in Bucks County?**
-
-4 DEP-certified firms offering mitigation and 19 certified radon firms in total list a business address in Bucks County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Bucks County radon tests are high?**
-
-31% of 199,252 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 2.5 pCi/L.
-
-**How much does radon mitigation cost in Bucks County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-**Want firms to contact you?**One request to Bucks mitigators[Request quotes](https://radonroster.com/quotes/?county=bucks)
-
-Data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026. Guides: [What is radon?](https://radonroster.com/what-is-radon/) · [Testing vs mitigation](https://radonroster.com/testing-vs-mitigation/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/)
-
-Our advice
-
-## What should I check before hiring a radon pro in Bucks?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How many certified radon mitigation firms are in Bucks County?**
-
-4 DEP-certified firms offering mitigation and 19 certified radon firms in total list a business address in Bucks County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Bucks County radon tests are high?**
-
-31% of 199,252 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 2.5 pCi/L.
-
-**How much does radon mitigation cost in Bucks County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
+- [Testing versus mitigation](https://radonroster.com/testing-vs-mitigation/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

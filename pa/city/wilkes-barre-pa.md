@@ -1,597 +1,77 @@
 ---
-title: "Radon Testing & Mitigation in Wilkes-Barre, PA"
-description: "18% of 6,150 basement radon tests in Wilkes-Barre, PA were at or above 4 pCi/L (PA DEP data). Find DEP-certified radon testers and mitigators nearby."
+title: "Radon Testing in Wilkes-Barre, PA: Results & Certified Firms"
+description: "18% of 6,150 basement radon tests in Wilkes-Barre, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/city/wilkes-barre-pa/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Cities](https://radonroster.com/pa/cities/)›Wilkes-Barre
+[Pennsylvania](https://radonroster.com/) / [Luzerne County](https://radonroster.com/pa/county/luzerne/) / Wilkes-Barre
 
-# Radon testing & mitigation in Wilkes-Barre, PA
+# Radon testing in Wilkes-Barre, PA
 
-**Quick answer:** For homeowners, buyers and sellers in Wilkes-Barre, PA: 18% of 6,150 basement radon tests with a Wilkes-Barre address in PA DEP's records were at or above EPA's 4 pCi/L action level, lower than Luzerne County (31%) and below the statewide 37%. Lower odds aren't a pass: neighboring houses can test very differently. Test first; if you're at 4 pCi/L or higher, hire a PA DEP-certified mitigator. Radon Roster lists 1 certified firm based in Wilkes-Barre, and you can [request free quotes through Radon Roster](https://radonroster.com/quotes/?city=wilkes-barre).
+Wilkes-Barre is in Luzerne County. This directory has no firm based in Wilkes-Barre. The PA DEP-certified firms listed below are based elsewhere in the county or nearby.
 
-Wilkes-Barre sits in Luzerne County. In the PA DEP test dataset, 6,150 basement radon tests carry a Wilkes-Barre address. Their median was **1.7 pCi/L**, and **18%** came in at or above EPA's 4 pCi/L action level. Across all of Luzerne County it was 31%, and statewide 37%. Even where the average is lower, neighboring houses can test very differently, so every home should be tested.
+Updated Jan 1, 2027
 
-## Wilkes-Barre radon test data
+## Radon test results in Wilkes-Barre
 
-Wilkes-Barre**18%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 6,150 | 18% | 1.7 |
+| First floor | 7,468 | 11% | 1.0 |
 
-Luzerne Co.**31%**
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes. City figures use the municipality or mailing-address name.
 
-Statewide**37%**
+Across Luzerne County, 31% of basement tests were at or above EPA's action level; statewide, the share was 37%.
 
-Share of basement tests ≥ 4 pCi/L
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**1.7**median pCi/L
+## Certified radon firms for Wilkes-Barre
 
-**6,150**tests on record
+- [Cody Fisher](https://radonroster.com/pa/firms/cody-fisher-f3603/): Testing · Mountain Top · 5.0/5 from 160 Google reviews · Top rated · DEP #3603
+- [James Rossi](https://radonroster.com/pa/firms/james-rossi-f2893/): Mitigation · Pine Grove · Schuylkill County · 5.0/5 from 30 Google reviews · Top rated · DEP #2893
+- [Justin Weber](https://radonroster.com/pa/firms/justin-weber-f3333/): Testing · Mountain Top · 4.9/5 from 401 Google reviews · Top rated · DEP #3333
+- [Disaster Blaster](https://radonroster.com/pa/firms/disaster-blaster-inc-f2848/): Mitigation · Scranton · Lackawanna County · 4.7/5 from 63 Google reviews · Top rated · DEP #2848
+- [Jon Melvin](https://radonroster.com/pa/firms/jon-melvin-f2379/): Testing · West Pittston · 4.7/5 from 27 Google reviews · Top rated · DEP #2379
+- [Jim Kotz](https://radonroster.com/pa/firms/jim-kotz-f3441/): Mitigation · Clarks Summit · Lackawanna County · 5.0/5 from 4 Google reviews · DEP #3441
+- [A R M Environmental](https://radonroster.com/pa/firms/a-r-m-environmental-llc-f2303/): Mitigation · Testing · Tannersville · Monroe County · 4.4/5 from 24 Google reviews · DEP #2303
+- [Jeffrey Ralston](https://radonroster.com/pa/firms/jeffrey-ralston-f3163/): Mitigation · Testing · Bloomsburg · Columbia County · 4.4/5 from 7 Google reviews · DEP #3163
+- [Paul Bukeavich](https://radonroster.com/pa/firms/paul-bukeavich-f2473/): Testing · Ashley · 4.3/5 from 16 Google reviews · DEP #2473
+- [Affordable Radon Mitigation](https://radonroster.com/pa/firms/affordable-radon-mitigation-f1716/): Mitigation · Scott Township · Lackawanna County · DEP #1716
+- [Benjamin Levine](https://radonroster.com/pa/firms/benjamin-levine-f3656/): Mitigation · East Stroudsburg · Monroe County · DEP #3656
+- [Crestwood Radon and Environmental](https://radonroster.com/pa/firms/crestwood-radon-and-environmental-f3720/): Mitigation · Mountain Top · DEP #3720
+- [David Roberts](https://radonroster.com/pa/firms/david-roberts-f3313/): Testing · Courtdale · DEP #3313
+- [Eric Kraklio](https://radonroster.com/pa/firms/eric-kraklio-f3048/): Testing · Pittston · DEP #3048
+- [Eric Zigga](https://radonroster.com/pa/firms/eric-zigga-f2233/): Mitigation · Throop · Lackawanna County · DEP #2233
+- [John Jenkins Jr.](https://radonroster.com/pa/firms/jenkins-jr-john-f1778/): Testing · Shickshinny · DEP #1778
+- [Joseph Pavlico](https://radonroster.com/pa/firms/joseph-pavlico-f3587/): Testing · White Haven · DEP #3587
+- [Matt Abell](https://radonroster.com/pa/firms/matt-abell-f3632/): Mitigation · Testing · Stroudsburg · Monroe County · DEP #3632
+- [Paul Swiontek](https://radonroster.com/pa/firms/paul-swiontek-f3590/): Testing · Uniontown · DEP #3590
+- [Richard Nesgoda](https://radonroster.com/pa/firms/richard-nesgoda-f3436/): Testing · Edwardsville · DEP #3436
+- [Vincent Depalma](https://radonroster.com/pa/firms/vincent-depalma-f3676/): Testing · West Pittston · DEP #3676
+- [William Sterling](https://radonroster.com/pa/firms/william-sterling-f3357/): Testing · Wilkes Barre · DEP #3357
 
-**1**firms based here
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-City figures come from the municipality / mailing-address name in [PA DEP's Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (computed 2026-10-11). They count tests, not homes.
+## Before you hire
 
-Below are the PA DEP-certified firms with a business address in Wilkes-Barre, then other firms in Luzerne County, then mitigation firms in the counties next door. Certified pros often travel, so ask each one whether they cover your street.
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-[**Read the Wilkes-Barre radon hiring guide →**](https://radonroster.com/pa/city/wilkes-barre-pa/radon-guide/) (how to verify certification, questions to ask, costs, FAQ)
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-## Which certified radon firms are based in Wilkes-Barre, PA? (1)
+**Get quotes for Wilkes-Barre**
 
-Radon Roster lists 1 PA DEP-certified radon firm with a business address in Wilkes-Barre; none of them is certified for mitigation, so see the county and neighboring-county lists for installers.
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-Mitigation 0[Testing1](#local-testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+[Get free quotes](https://radonroster.com/quotes/?county=luzerne)
 
-## Where can I get radon testing in Wilkes-Barre, PA? (1 firm)
+## Nearby areas
 
-### Sterling, William
+- [Luzerne County](https://radonroster.com/pa/county/luzerne/)
+- [Scranton](https://radonroster.com/pa/city/scranton-pa/)
+- [Stroudsburg](https://radonroster.com/pa/city/stroudsburg-pa/)
 
-✓ PA DEP certifiedTesting
+## Related guides
 
-Wilkes Barre1 certified person
-
-#### Address
-
-* 37 N Washington St, Wilkes Barre, PA
-
-#### Certified individuals
-
-* Sterling, William (testing #3357)
-
-#### DEP cert IDs
-
-testing #3357
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3357)
-
-
-## Which other certified radon firms are in Luzerne County? (12)
-
-Radon Roster lists 12 more PA DEP-certified firms elsewhere in Luzerne County. Certified pros often travel, so ask whether they cover your street in Wilkes-Barre.
-
-[Mitigation1](#county-mitigation)[Testing11](#county-testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
-
-## Who else installs radon mitigation systems in Luzerne County? (1 firm)
-
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
-
-### Crestwood Radon And Environmental
-
-✓ PA DEP certifiedMitigation
-
-Mountain Top5 certified people
-
-#### Address
-
-* 116 S Main Rd, Mountain Top, PA
-
-#### Certified individuals
-
-* Bieski, Eric (mitigation #7724)
-* Button, Robert (mitigation #3720)
-* Dolan, Michael (mitigation #7726)
-* Kopeck, Edward (mitigation #7720)
-* Madden, Christopher (mitigation #7728)
-
-#### DEP cert IDs
-
-mitigation #3720 · mitigation #3721 · mitigation #7720 · mitigation #7724 · mitigation #7726 · mitigation #7728
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3720)
-
-
-## Where else can I get radon testing in Luzerne County? (11 firms)
-
-### Bukeavich, Paul
-
-✓ PA DEP certifiedTesting
-
-Ashley1 certified person
-
-#### Address
-
-* 318 Ridge St, Ashley, PA
-
-#### Certified individuals
-
-* Bukeavich, Paul (testing #2473)
-
-#### DEP cert IDs
-
-testing #2473
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2473)
-
-
-### Roberts, David
-
-✓ PA DEP certifiedTesting
-
-Courtdale1 certified person
-
-#### Address
-
-* 92 White Rock Terrace, Courtdale, PA
-
-#### Certified individuals
-
-* Roberts, David (testing #3313)
-
-#### DEP cert IDs
-
-testing #3313
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3313)
-
-
-### Nesgoda, Richard
-
-✓ PA DEP certifiedTesting
-
-Edwardsville1 certified person
-
-#### Address
-
-* 420 Northampton St, Edwardsville, PA
-
-#### Certified individuals
-
-* Nesgoda, Richard (testing #3436)
-
-#### DEP cert IDs
-
-testing #3436
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3436)
-
-
-### Fisher, Cody
-
-✓ PA DEP certifiedTesting
-
-Mountain Top1 certified person
-
-#### Address
-
-* 14 Basswood Dr, Mountain Top, PA
-
-#### Certified individuals
-
-* Fisher, Cody (testing #3603)
-
-#### DEP cert IDs
-
-testing #3603
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3603)
-
-
-### Weber, Justin
-
-✓ PA DEP certifiedTesting
-
-Mountain Top1 certified person
-
-#### Address
-
-* 10 Chelsey Dr, Mountain Top, PA
-
-#### Certified individuals
-
-* Weber, Justin (testing #3333)
-
-#### DEP cert IDs
-
-testing #3333
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3333)
-
-
-### Kraklio, Eric
-
-✓ PA DEP certifiedTesting
-
-Pittston1 certified person
-
-#### Address
-
-* 69 Curtis St, Pittston, PA
-
-#### Certified individuals
-
-* Kraklio, Eric (testing #3048)
-
-#### DEP cert IDs
-
-testing #3048
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3048)
-
-
-### Jenkins, Jr., John
-
-✓ PA DEP certifiedTesting
-
-Shickshinny1 certified person
-
-#### Address
-
-* 40 Sorber Rd, Shickshinny, PA
-
-#### Certified individuals
-
-* Jenkins, Jr., John (testing #1778)
-
-#### DEP cert IDs
-
-testing #1778
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1778)
-
-
-### Swiontek, Paul
-
-✓ PA DEP certifiedTesting
-
-Uniontown1 certified person
-
-#### Address
-
-* 34 Union St, Uniontown, PA
-
-#### Certified individuals
-
-* Swiontek, Paul (testing #3590)
-
-#### DEP cert IDs
-
-testing #3590
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3590)
-
-
-### Depalma, Vincent
-
-✓ PA DEP certifiedTesting
-
-West Pittston1 certified person
-
-#### Address
-
-* 19 River Shores Ct, West Pittston, PA
-
-#### Certified individuals
-
-* Depalma, Vincent (testing #3676)
-
-#### DEP cert IDs
-
-testing #3676
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3676)
-
-
-### Melvin, Jon
-
-✓ PA DEP certifiedTesting
-
-West Pittston1 certified person
-
-#### Address
-
-* 1024 Ledgeview Dr, West Pittston, PA
-
-#### Certified individuals
-
-* Melvin, Jon (testing #2379)
-
-#### DEP cert IDs
-
-testing #2379
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2379)
-
-
-### Pavlico, Joseph
-
-✓ PA DEP certifiedTesting
-
-White Haven1 certified person
-
-#### Address
-
-* 204 Hollenback Rd, White Haven, PA
-
-#### Certified individuals
-
-* Pavlico, Joseph (testing #3587)
-
-#### DEP cert IDs
-
-testing #3587
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3587)
-
-
-## Which radon mitigation firms near Wilkes-Barre are in neighboring counties? (9)
-
-9 PA DEP-certified mitigation firms are based in counties next to Luzerne County. Ask each one whether it serves your address in Wilkes-Barre.
-
-### Ralston, Jeffrey
-
-✓ PA DEP certifiedMitigationTestingColumbia County
-
-Bloomsburg1 certified person
-
-#### Address
-
-* 422 Valley Rd, Bloomsburg, PA
-
-#### Certified individuals
-
-* Ralston, Jeffrey (testing #3163, mitigation #3163)
-
-#### DEP cert IDs
-
-mitigation #3163 · testing #3163
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3163)
-
-
-### Affordable Radon Mitigation
-
-✓ PA DEP certifiedMitigationLackawanna County
-
-Scott Township1 certified person
-
-#### Address
-
-* 24 Amanda Ln, Scott Township, PA
-
-#### Certified individuals
-
-* Vail, Jr, Robert (mitigation #1716)
-
-#### DEP cert IDs
-
-mitigation #1716
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1716)
-
-
-### Disaster Blaster Inc
-
-✓ PA DEP certifiedMitigationLackawanna County
-
-Scranton4 certified people
-
-#### Address
-
-* 536 N Main Ave, Scranton, PA
-
-#### Certified individuals
-
-* Lyons, Allen (mitigation #7235)
-* Lyons, Gary (mitigation #2849)
-* Lyons, Matthew (mitigation #7412)
-* Schneider, William (mitigation #7299)
-
-#### DEP cert IDs
-
-mitigation #2848 · mitigation #2849 · mitigation #7235 · mitigation #7299 · mitigation #7412
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2848)
-
-
-### Kotz, Jim
-
-✓ PA DEP certifiedMitigationLackawanna County
-
-Clarks Summit1 certified person
-
-#### Address
-
-* 405 Carbondale Rd, Clarks Summit, PA
-
-#### Certified individuals
-
-* Kotz, Jim (mitigation #3441)
-
-#### DEP cert IDs
-
-mitigation #3441
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3441)
-
-
-### Zigga, Eric
-
-✓ PA DEP certifiedMitigationLackawanna County
-
-Throop1 certified person
-
-#### Address
-
-* 835 Murray St, Throop, PA
-
-#### Certified individuals
-
-* Zigga, Eric (mitigation #2233)
-
-#### DEP cert IDs
-
-mitigation #2233
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2233)
-
-
-### A R M Environmental LLC
-
-✓ PA DEP certifiedMitigationTestingMonroe County
-
-Tannersville2 certified people
-
-#### Address
-
-* P O Box 733, Tannersville, PA
-
-#### Certified individuals
-
-* Gibson, Garhett (testing #9080, mitigation #7687)
-* Gibson, Gregory (testing #2303, mitigation #2303)
-
-#### DEP cert IDs
-
-mitigation #2303 · mitigation #2439 · mitigation #7687 · testing #2303 · testing #2439 · testing #9080
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2303)
-
-
-### Abell, Matt
-
-✓ PA DEP certifiedMitigationTestingMonroe County
-
-Stroudsburg1 certified person
-
-#### Address
-
-* 304 Wallace St, Stroudsburg, PA
-
-#### Certified individuals
-
-* Abell, Matt (testing #3632, mitigation #3632)
-
-#### DEP cert IDs
-
-mitigation #3632 · testing #3632
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3632)
-
-
-### Levine, Benjamin
-
-✓ PA DEP certifiedMitigationMonroe County
-
-East Stroudsburg1 certified person
-
-#### Address
-
-* 110 Music Center Dr, East Stroudsburg, PA
-
-#### Certified individuals
-
-* Levine, Benjamin (mitigation #3656)
-
-#### DEP cert IDs
-
-mitigation #3656
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3656)
-
-
-### Rossi, James
-
-✓ PA DEP certifiedMitigationSchuylkill County
-
-Pine Grove1 certified person
-
-#### Address
-
-* 18 Nut Grove Rd, Pine Grove, PA
-
-#### Certified individuals
-
-* Rossi, James (mitigation #2893)
-
-#### DEP cert IDs
-
-mitigation #2893
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2893)
-
-
-## Luzerne County radon test data
-
-Luzerne**31%**
-
-Statewide**37%**
-
-Share of basement tests ≥ 4 pCi/L
-
-**2.4**median basement pCi/L
-
-**55,278**basement tests on record
-
-**#60**of 67 PA counties by share ≥ 4
-
-First floor: **11%** of 7,468 tests ≥ 4 pCi/L, median 1.0
-
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
-
-[All Luzerne County listings →](https://radonroster.com/pa/county/luzerne/) · [Wilkes-Barre radon guide](https://radonroster.com/pa/city/wilkes-barre-pa/radon-guide/)
-
-**Want firms to contact you?**One request to Wilkes-Barre mitigators[Request quotes](https://radonroster.com/quotes/?city=wilkes-barre)
-
-## Which cities near Wilkes-Barre have radon pages?
-
-[Scranton](https://radonroster.com/pa/city/scranton-pa/) · [Stroudsburg](https://radonroster.com/pa/city/stroudsburg-pa/)
-
-Firm data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026; test statistics computed 2026-10-11 from PA DEP's Radon Test Results.
-
-Our advice
-
-## What should I check before hiring a radon pro in Wilkes-Barre?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How common is high radon in Wilkes-Barre, PA?**
-
-18% of 6,150 basement radon tests with a Wilkes-Barre address in PA DEP's records were at or above EPA's 4 pCi/L action level (median 1.7 pCi/L). Statewide the share is 37%. Only a test tells you your home's level.
-
-**Which DEP-certified radon firms are in or near Wilkes-Barre?**
-
-Radon Roster lists 1 PA DEP-certified firm based in Wilkes-Barre, 12 more elsewhere in Luzerne County and 9 mitigation firms in neighboring counties. Check any firm's cert ID in the PA DEP Radon Services Directory or call 800-237-2366.
-
-**What radon level should be fixed?**
-
-EPA recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
-
-**How much does radon mitigation cost near Wilkes-Barre?**
-
-We don't have Wilkes-Barre-specific price data. PA DEP says most radon mitigation systems typically cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-More guides: [Wilkes-Barre radon hiring guide](https://radonroster.com/pa/city/wilkes-barre-pa/radon-guide/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/) · [Free test kits](https://radonroster.com/free-radon-test-kit-pennsylvania/) · [Mitigation in PA](https://radonroster.com/radon-mitigation-pennsylvania/) · [What is radon?](https://radonroster.com/what-is-radon/)
-
-Nearby city pages[Scranton](https://radonroster.com/pa/city/scranton-pa/) · [Stroudsburg](https://radonroster.com/pa/city/stroudsburg-pa/)
+- [How to hire a radon firm in Wilkes-Barre](https://radonroster.com/pa/city/wilkes-barre-pa/radon-guide/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

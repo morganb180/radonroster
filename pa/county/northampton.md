@@ -1,265 +1,81 @@
 ---
-title: "Radon Testing & Mitigation in Northampton County, PA"
-description: "7 DEP-certified radon firms in Northampton County, PA. 48% of 78,045 basement tests were at or above 4 pCi/L. See DEP cert IDs and contacts."
+title: "Radon Testing in Northampton County, PA: Results & Certified Firms"
+description: "48% of 78,045 basement radon tests in Northampton County, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/county/northampton/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Counties](https://radonroster.com/pa/counties/)›Northampton
+[Pennsylvania](https://radonroster.com/) / [Counties](https://radonroster.com/pa/counties/) / Northampton
 
-# Radon testing & mitigation in Northampton County, PA
+# Radon testing in Northampton County, PA
 
-48% of basement tests here came back at or above 4 pCi/L, well above the statewide 37%. That means about one in 2 homes tested needs a fix.
+7 PA DEP-certified radon firms list a business address in Northampton County; 1 offers mitigation.
 
-## Northampton County radon test data
+Updated Jan 1, 2027
 
-Northampton**48%**
+## Radon test results in Northampton County
 
-Statewide**37%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 78,045 | 48% | 3.7 |
+| First floor | 12,307 | 26% | 1.7 |
 
-Share of basement tests ≥ 4 pCi/L
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes.
 
-**3.7**median basement pCi/L
+By the share of basement tests at or above EPA's action level, Northampton County ranks #27 of 67 Pennsylvania counties. Statewide, 37% of basement tests were high.
 
-**78,045**basement tests on record
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**#27**of 67 PA counties by share ≥ 4
+## Certified radon firms for Northampton County
 
-First floor: **26%** of 12,307 tests ≥ 4 pCi/L, median 1.7
+- [Bernard Catanzareti](https://radonroster.com/pa/firms/bernard-catanzareti-f2825/): Testing · Easton · 5.0/5 from 8 Google reviews · DEP #2825
+- [Derek Pragle](https://radonroster.com/pa/firms/derek-pragle-f3386/): Testing · Mount Bethel · 5.0/5 from 5 Google reviews · DEP #3386
+- [Albert R. Morris](https://radonroster.com/pa/firms/albert-r-morris-f3523/): Testing · Easton · DEP #3523
+- [BPG Inspection](https://radonroster.com/pa/firms/bpg-inspection-llc-f1914/): Testing · Easton · DEP #1914
+- [Frank Talarico](https://radonroster.com/pa/firms/frank-talarico-f3693/): Testing · Nazareth · DEP #3693
+- [Justin Doll](https://radonroster.com/pa/firms/justin-doll-f3694/): Testing · Bethlehem · DEP #3694
+- [Luis Cruz](https://radonroster.com/pa/firms/luis-cruz-f3712/): Mitigation · Northampton · DEP #3712
 
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
+### Mitigation firms in nearby counties
 
-**7 DEP-certified firms** have a business address in Northampton County (1 offer mitigation), with 14 certified individuals between them. [Get free quotes](https://radonroster.com/quotes/?county=northampton)
+- [Integra Environmental](https://radonroster.com/pa/firms/integra-environmental-llc-f2621/): Mitigation · Testing · Allentown · Lehigh County · 5.0/5 from 545 Google reviews · Top rated · DEP #2621
+- [Indoor Air Surgeons](https://radonroster.com/pa/firms/indoor-air-surgeons-llc-f3063/): Mitigation · Bensalem · Bucks County · 4.6/5 from 9 Google reviews · DEP #3063
+- [A R M Environmental](https://radonroster.com/pa/firms/a-r-m-environmental-llc-f2303/): Mitigation · Testing · Tannersville · Monroe County · 4.4/5 from 24 Google reviews · DEP #2303
+- [Benjamin Levine](https://radonroster.com/pa/firms/benjamin-levine-f3656/): Mitigation · East Stroudsburg · Monroe County · DEP #3656
+- [Dale Metzger](https://radonroster.com/pa/firms/dale-metzger-f2921/): Mitigation · Macungie · Lehigh County · DEP #2921
+- [Insight Property Services](https://radonroster.com/pa/firms/insight-property-services-f1990/): Mitigation · Testing · Doylestown · Bucks County · DEP #1990
 
-[Mitigation1](#mitigation)[Testing6](#testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-## Who installs radon mitigation systems in Northampton County, PA? (1 firm)
+## Before you hire
 
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-### Cruz, Luis
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-✓ PA DEP certifiedMitigation
+If you are selling, Pennsylvania's [seller disclosure form](https://radonroster.com/pa/real-estate-radon-disclosure/) asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
 
-Northampton1 certified person
+**Get quotes for Northampton County**
 
-#### Address
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-* 4086 Sycamore Dr, Northampton, PA
+[Get free quotes](https://radonroster.com/quotes/?county=northampton)
 
-#### Certified individuals
+## Nearby areas
 
-* Cruz, Luis (mitigation #3712)
+- [Bethlehem](https://radonroster.com/pa/city/bethlehem-pa/)
+- [Easton](https://radonroster.com/pa/city/easton-pa/)
+- [Bucks County](https://radonroster.com/pa/county/bucks/)
+- [Carbon County](https://radonroster.com/pa/county/carbon/)
+- [Lehigh County](https://radonroster.com/pa/county/lehigh/)
+- [Monroe County](https://radonroster.com/pa/county/monroe/)
 
-#### DEP cert IDs
+### Local hiring guides
 
-mitigation #3712
+- [Hiring a radon firm in Bethlehem](https://radonroster.com/pa/city/bethlehem-pa/radon-guide/)
+- [Hiring a radon firm in Easton](https://radonroster.com/pa/city/easton-pa/radon-guide/)
 
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3712)
+## Related guides
 
-
-## Where can I get radon testing in Northampton County, PA? (6 firms)
-
-Want to test your own home first? If you have never tested, you may qualify for a [free radon test kit in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/).
-
-### Doll, Justin
-
-✓ PA DEP certifiedTesting
-
-Bethlehem1 certified person
-
-#### Address
-
-* 1512 Dennis St, Bethlehem, PA
-
-#### Certified individuals
-
-* Doll, Justin (testing #3694)
-
-#### DEP cert IDs
-
-testing #3694
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3694)
-
-
-### Bpg Inspection, LLC
-
-✓ PA DEP certifiedTesting
-
-Easton8 certified people
-
-#### Address
-
-* 2305 Lone Cedar Dr, Easton, PA
-
-#### Certified individuals
-
-* Coles, Joshua (testing #9073)
-* Connor, William (testing #9115)
-* Hicks, Jeffrey (testing #8638)
-* Murray, William (testing #8893)
-* Paden, Brendon (testing #8945)
-* Shultz, Jason (testing #9089)
-* Transue, Lawrence (testing #1914)
-* Weikel, Dave (testing #8837)
-
-#### DEP cert IDs
-
-testing #1914 · testing #2511 · testing #8638 · testing #8837 · testing #8893 · testing #8945 · testing #9073 · testing #9089 · testing #9115
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1914)
-
-
-### Catanzareti, Bernard
-
-✓ PA DEP certifiedTesting
-
-Easton1 certified person
-
-#### Address
-
-* 1177 Dewalt Dr, Easton, PA
-
-#### Certified individuals
-
-* Catanzareti, Bernard (testing #2825)
-
-#### DEP cert IDs
-
-testing #2825
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2825)
-
-
-### Morris, Albert R.
-
-✓ PA DEP certifiedTesting
-
-Easton1 certified person
-
-#### Address
-
-* 35 Clarendon Dr, Easton, PA
-
-#### Certified individuals
-
-* Morris, Albert R. (testing #3523)
-
-#### DEP cert IDs
-
-testing #3523
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3523)
-
-
-### Pragle, Derek
-
-✓ PA DEP certifiedTesting
-
-Mount Bethel1 certified person
-
-#### Address
-
-* 1728 S Delaware Dr, Mount Bethel, PA
-
-#### Certified individuals
-
-* Pragle, Derek (testing #3386)
-
-#### DEP cert IDs
-
-testing #3386
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3386)
-
-
-### Talarico, Frank
-
-✓ PA DEP certifiedTesting
-
-Nazareth1 certified person
-
-#### Address
-
-* 2062 Fieldview Dr, Nazareth, PA
-
-#### Certified individuals
-
-* Talarico, Frank (testing #3693)
-
-#### DEP cert IDs
-
-testing #3693
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3693)
-
-
-## Which counties border Northampton County, PA?
-
-[Bucks](https://radonroster.com/pa/county/bucks/) (19 firms) · [Carbon](https://radonroster.com/pa/county/carbon/) (2 firms) · [Lehigh](https://radonroster.com/pa/county/lehigh/) (11 firms) · [Monroe](https://radonroster.com/pa/county/monroe/) (11 firms). Firms often serve across county lines.
-
-Adjacency from U.S. Census Bureau county adjacency file.
-
-## Which Northampton County cities have Radon Roster hiring guides?
-
-[Bethlehem](https://radonroster.com/pa/city/bethlehem-pa/) ([guide](https://radonroster.com/pa/city/bethlehem-pa/radon-guide/)) · [Easton](https://radonroster.com/pa/city/easton-pa/) ([guide](https://radonroster.com/pa/city/easton-pa/radon-guide/))
-
-## How do I hire a radon pro in Northampton County, PA?
-
-With 48% of 78,045 basement tests at or above 4 pCi/L (above the 37% statewide share), Northampton County has 1 DEP-certified mitigation firm based locally.
-
-* **Verify:** check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory), ask for the DEP ID ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call 800-237-2366.
-* **Typical cost:** $800-$1,200 for a mitigation system, national range from the [HomeAdvisor cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-radon-gas/).
-* **Selling or buying:** PA's seller disclosure form asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
-
-Detailed local guides: [How to find a radon expert in Bethlehem](https://radonroster.com/pa/city/bethlehem-pa/radon-guide/) · [How to find a radon expert in Easton](https://radonroster.com/pa/city/easton-pa/radon-guide/)
-
-## Frequently asked questions
-
-**How many certified radon mitigation firms are in Northampton County?**
-
-1 DEP-certified firms offering mitigation and 7 certified radon firms in total list a business address in Northampton County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Northampton County radon tests are high?**
-
-48% of 78,045 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 3.7 pCi/L.
-
-**How much does radon mitigation cost in Northampton County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-**Want firms to contact you?**One request to Northampton mitigators[Request quotes](https://radonroster.com/quotes/?county=northampton)
-
-Data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026. Guides: [What is radon?](https://radonroster.com/what-is-radon/) · [Testing vs mitigation](https://radonroster.com/testing-vs-mitigation/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/)
-
-Our advice
-
-## What should I check before hiring a radon pro in Northampton?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How many certified radon mitigation firms are in Northampton County?**
-
-1 DEP-certified firms offering mitigation and 7 certified radon firms in total list a business address in Northampton County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Northampton County radon tests are high?**
-
-48% of 78,045 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 3.7 pCi/L.
-
-**How much does radon mitigation cost in Northampton County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
+- [Testing versus mitigation](https://radonroster.com/testing-vs-mitigation/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

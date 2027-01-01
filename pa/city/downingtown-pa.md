@@ -1,240 +1,87 @@
 ---
-title: "Radon Testing & Mitigation in Downingtown, PA | Radon Roster"
-description: "35% of 27,571 basement radon tests in Downingtown, PA were at or above 4 pCi/L (PA DEP data). Find DEP-certified radon testers and mitigators nearby."
+title: "Radon Testing in Downingtown, PA: Results & Certified Firms"
+description: "35% of 27,571 basement radon tests in Downingtown, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/city/downingtown-pa/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Cities](https://radonroster.com/pa/cities/)›Downingtown
+[Pennsylvania](https://radonroster.com/) / [Chester County](https://radonroster.com/pa/county/chester/) / Downingtown
 
-# Radon testing & mitigation in Downingtown, PA
+# Radon testing in Downingtown, PA
 
-**Quick answer:** For homeowners, buyers and sellers in Downingtown, PA: 35% of 27,571 basement radon tests with a Downingtown address in PA DEP's records were at or above EPA's 4 pCi/L action level, higher than Chester County (31%) and below the statewide 37%. Lower odds aren't a pass: neighboring houses can test very differently. Test first; if you're at 4 pCi/L or higher, hire a PA DEP-certified mitigator. Radon Roster lists 3 certified firms based in Downingtown, and you can [request free quotes through Radon Roster](https://radonroster.com/quotes/?city=downingtown).
+Downingtown is in Chester County. 3 PA DEP-certified radon firms are based in Downingtown. The directory below also includes nearby firms.
 
-Downingtown sits in Chester County. In the PA DEP test dataset, 27,571 basement radon tests carry a Downingtown address. Their median was **2.6 pCi/L**, and **35%** came in at or above EPA's 4 pCi/L action level. Across all of Chester County it was 31%, and statewide 37%. Even where the average is lower, neighboring houses can test very differently, so every home should be tested.
+Updated Jan 1, 2027
 
-## Downingtown radon test data
+## Radon test results in Downingtown
 
-Downingtown
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 27,571 | 35% | 2.6 |
+| First floor | 28,053 | 20% | 1.4 |
 
-35%
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes. City figures use the municipality or mailing-address name.
 
-Chester Co.
+Across Chester County, 31% of basement tests were at or above EPA's action level; statewide, the share was 37%.
 
-31%
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-Statewide
+## Certified radon firms for Downingtown
 
-37%
+- [Airotox](https://radonroster.com/pa/firms/airotox-f2741/): Mitigation · Lansdale · Montgomery County · 5.0/5 from 209 Google reviews · Top rated · DEP #2741
+- [Daniel Keogh](https://radonroster.com/pa/firms/daniel-keogh-f2109/): Testing · Phoenixville · 5.0/5 from 190 Google reviews · Top rated · DEP #2109
+- [Andrew Fritsch](https://radonroster.com/pa/firms/andrew-fritsch-f3541/): Mitigation · Ephrata · Lancaster County · 5.0/5 from 135 Google reviews · Top rated · DEP #3541
+- [Gutridge Inspections](https://radonroster.com/pa/firms/gutridge-inspections-f2973/): Mitigation · Testing · Pottstown · 5.0/5 from 111 Google reviews · Top rated · DEP #2973
+- [Keith Rogers](https://radonroster.com/pa/firms/keith-rogers-f3540/): Mitigation · Douglassville · Berks County · 5.0/5 from 51 Google reviews · Top rated · DEP #3540
+- [Piotr Podolecki](https://radonroster.com/pa/firms/piotr-podolecki-f2885/): Mitigation · Alburtis · Berks County · 5.0/5 from 28 Google reviews · Top rated · DEP #2885
+- [Edwin Dunckley](https://radonroster.com/pa/firms/edwin-dunckley-f3253/): Testing · Chester Springs · 4.9/5 from 78 Google reviews · Top rated · DEP #3253
+- [Safe Shelter Environmental](https://radonroster.com/pa/firms/safe-shelter-environmental-f0207/): Mitigation · Testing · West Chester · 4.8/5 from 627 Google reviews · Top rated · DEP #0207
+- [Mary Ann Saenz](https://radonroster.com/pa/firms/mary-ann-saenz-f3589/): Testing · Downingtown · 5.0/5 from 5 Google reviews · DEP #3589
+- [RJH Radon Mitigation](https://radonroster.com/pa/firms/rjh-radon-mitigation-inc-f0565/): Mitigation · Akron · Lancaster County · 5.0/5 from 1 Google review · DEP #0565
+- [Air Quality Control](https://radonroster.com/pa/firms/air-quality-control-inc-f1862/): Mitigation · King Of Prussia · Montgomery County · 4.4/5 from 5 Google reviews · DEP #1862
+- [S. J. Watras](https://radonroster.com/pa/firms/s-j-watras-inc-f7579/): Mitigation · Boyertown · Berks County · 2.4/5 from 15 Google reviews · DEP #7579
+- [Accurate Radon Control](https://radonroster.com/pa/firms/accurate-radon-control-inc-f2112/): Mitigation · Testing · Green Lane · Montgomery County · DEP #2112
+- [Brian Stumm](https://radonroster.com/pa/firms/brian-stumm-f3181/): Testing · Downingtown · DEP #3181
+- [David Yorgey](https://radonroster.com/pa/firms/david-yorgey-f3758/): Mitigation · Conshohocken · Montgomery County · DEP #3758
+- [Gary Olinchak](https://radonroster.com/pa/firms/gary-olinchak-f3003/): Mitigation · Crum Lynne · Delaware County · DEP #3003
+- [Hamid Rafiq](https://radonroster.com/pa/firms/hamid-rafiq-f3552/): Testing · Berwyn · DEP #3552
+- [Homer Inspection Services](https://radonroster.com/pa/firms/homer-inspection-services-f3196/): Testing · Atglen · DEP #3196
+- [Inspection Service](https://radonroster.com/pa/firms/inspection-service-f8877/): Testing · West Chester · DEP #8877
+- [James Labar](https://radonroster.com/pa/firms/james-labar-f3756/): Testing · Downingtown · DEP #3756
+- [Jeffrey Arms Jr.](https://radonroster.com/pa/firms/arms-jr-jeffrey-f2925/): Testing · Chester Springs · DEP #2925
+- [Kevin Kerr](https://radonroster.com/pa/firms/kevin-kerr-f2757/): Testing · Honey Brook · DEP #2757
+- [Margie L. Gordon](https://radonroster.com/pa/firms/margie-l-gordon-f1627/): Testing · Lab kits · Coatesville · DEP #1627
+- [Peach Inspections](https://radonroster.com/pa/firms/peach-inspections-f2288/): Testing · Coatesville · DEP #2288
+- [Scott Errington](https://radonroster.com/pa/firms/scott-errington-f3479/): Testing · Phoenixville · DEP #3479
+- [Spencer Conrad](https://radonroster.com/pa/firms/spencer-conrad-f3020/): Mitigation · Testing · Phoenixville · DEP #3020
+- [Stephen Murphy](https://radonroster.com/pa/firms/stephen-murphy-f3342/): Testing · Lincoln Universi · DEP #3342
+- [The Green Valley Group](https://radonroster.com/pa/firms/the-green-valley-group-f2736/): Testing · Unionville · DEP #2736
+- [Timothy J. Gentry](https://radonroster.com/pa/firms/timothy-j-gentry-f2217/): Mitigation · Testing · Horsham · Montgomery County · DEP #2217
 
-Share of basement tests ≥ 4 pCi/L
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-2.6
+## Before you hire
 
-median pCi/L
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-27,571
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-tests on record
+**Get quotes for Downingtown**
 
-3
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-firms based here
+[Get free quotes](https://radonroster.com/quotes/?county=chester)
 
-City figures come from the municipality / mailing-address name in [PA DEP's Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (computed 2026-10-28, tests with a Downingtown name in Chester County). They count tests, not homes.
+## Nearby areas
 
-Below are the PA DEP-certified firms with a business address in Downingtown, then other firms in Chester County, then mitigation firms in the counties next door. Certified pros often travel, so ask each one whether they cover your street.
+- [Chester County](https://radonroster.com/pa/county/chester/)
+- [Phoenixville](https://radonroster.com/pa/city/phoenixville-pa/)
+- [West Chester](https://radonroster.com/pa/city/west-chester-pa/)
+- [Columbia](https://radonroster.com/pa/city/columbia-pa/)
+- [Elizabethtown](https://radonroster.com/pa/city/elizabethtown-pa/)
+- [Ephrata](https://radonroster.com/pa/city/ephrata-pa/)
 
-[**Read the Downingtown radon hiring guide →**](https://radonroster.com/pa/city/downingtown-pa/radon-guide/) (how to verify certification, questions to ask, costs, FAQ)
+## Related guides
 
-## Which certified radon firms are based in Downingtown, PA? (3)
-
-Radon Roster lists 3 PA DEP-certified radon firms with a business address in Downingtown; none of them is certified for mitigation, so see the county and neighboring-county lists for installers.
-
-## Where can I get radon testing in Downingtown, PA? (3 firms)
-
-### [Labar, James](https://radonroster.com/pa/firms/james-labar-f3756/)
-Downingtown 1 certified person
-
-### [Saenz, Mary Ann](https://radonroster.com/pa/firms/mary-ann-saenz-f3589/)
-Downingtown 1 certified person
-
-### [Stumm, Brian](https://radonroster.com/pa/firms/brian-stumm-f3181/)
-Downingtown 1 certified person
-
-## Which other certified radon firms are in Chester County? (15)
-
-Radon Roster lists 15 more PA DEP-certified firms elsewhere in Chester County. Certified pros often travel, so ask whether they cover your street in Downingtown.
-
-## Who else installs radon mitigation systems in Chester County? (3 firms)
-
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
-
-### [Conrad, Spencer](https://radonroster.com/pa/firms/spencer-conrad-f3020/)
-Phoenixville 1 certified person
-
-### [Gutridge Inspections](https://radonroster.com/pa/firms/gutridge-inspections-f2973/)
-Pottstown 1 certified person
-
-### [Safe Shelter Environmental](https://radonroster.com/pa/firms/safe-shelter-environmental-f0207/)
-West Chester 6 certified people
-
-## Where else can I get radon testing in Chester County? (11 firms)
-
-### [Homer Inspection Services](https://radonroster.com/pa/firms/homer-inspection-services-f3196/)
-Atglen 4 certified people
-
-### [Rafiq, Hamid](https://radonroster.com/pa/firms/hamid-rafiq-f3552/)
-Berwyn 1 certified person
-
-### [Arms, Jr., Jeffrey](https://radonroster.com/pa/firms/arms-jr-jeffrey-f2925/)
-Chester Springs 1 certified person
-
-### [Dunckley, Edwin](https://radonroster.com/pa/firms/edwin-dunckley-f3253/)
-Chester Springs 1 certified person
-
-### [Peach Inspections](https://radonroster.com/pa/firms/peach-inspections-f2288/)
-Coatesville 2 certified people
-
-### [Kerr, Kevin](https://radonroster.com/pa/firms/kevin-kerr-f2757/)
-Honey Brook 1 certified person
-
-### [Murphy, Stephen](https://radonroster.com/pa/firms/stephen-murphy-f3342/)
-Lincoln Universi 1 certified person
-
-### [Errington, Scott](https://radonroster.com/pa/firms/scott-errington-f3479/)
-Phoenixville 1 certified person
-
-### [Keogh, Daniel](https://radonroster.com/pa/firms/daniel-keogh-f2109/)
-Phoenixville 1 certified person
-
-### [The Green Valley Group](https://radonroster.com/pa/firms/the-green-valley-group-f2736/)
-Unionville 2 certified people
-
-### [Inspection Service](https://radonroster.com/pa/firms/inspection-service-f8877/)
-West Chester 1 certified person
-
-## Which other radon labs are in Chester County? (1 firm)
-
-### [Gordon, Margie L.](https://radonroster.com/pa/firms/margie-l-gordon-f1627/)
-Coatesville 1 certified person
-
-## Which radon mitigation firms near Downingtown are in neighboring counties? (16)
-
-16 PA DEP-certified mitigation firms are based in counties next to Chester County. Ask each one whether it serves your address in Downingtown.
-
-### [Rjh Radon Mitigation Inc](https://radonroster.com/pa/firms/rjh-radon-mitigation-inc-f0565/)
-Akron 2 certified people
-
-### [Podolecki, Piotr](https://radonroster.com/pa/firms/piotr-podolecki-f2885/)
-Alburtis 1 certified person
-
-### [S. J. Watras Inc](https://radonroster.com/pa/firms/s-j-watras-inc-f7579/)
-Boyertown 1 certified person
-
-### [S. J. Watras, Inc.](https://radonroster.com/pa/firms/s-j-watras-inc-f1056/)
-Boyertown 3 certified people
-
-### [Yorgey, David](https://radonroster.com/pa/firms/david-yorgey-f3758/)
-Conshohocken 1 certified person
-
-### [Olinchak, Gary](https://radonroster.com/pa/firms/gary-olinchak-f3003/)
-Crum Lynne 1 certified person
-
-### [Rogers, Keith](https://radonroster.com/pa/firms/keith-rogers-f3540/)
-Douglassville 1 certified person
-
-### [Fritsch, Andrew](https://radonroster.com/pa/firms/andrew-fritsch-f3541/)
-Ephrata 1 certified person
-
-### [Accurate Radon Control Inc](https://radonroster.com/pa/firms/accurate-radon-control-inc-f2112/)
-Green Lane 2 certified people
-
-### [Gentry, Timothy J.](https://radonroster.com/pa/firms/timothy-j-gentry-f2217/)
-Horsham 1 certified person
-
-### [Air Quality Control, Inc.](https://radonroster.com/pa/firms/air-quality-control-inc-f1862/)
-King Of Prussia 1 certified person
-
-### [Airotox](https://radonroster.com/pa/firms/airotox-f2741/)
-Lansdale 3 certified people
-
-Showing 12 of 16. See the [Chester County page](https://radonroster.com/pa/county/chester/) for its neighboring counties.
-
-## Chester County radon test data
-
-Chester
-
-31%
-
-Statewide
-
-37%
-
-Share of basement tests ≥ 4 pCi/L
-
-2.4
-
-median basement pCi/L
-
-212,529
-
-basement tests on record
-
-#58
-
-of 67 PA counties by share ≥ 4
-
-First floor: **20%** of 28,053 tests ≥ 4 pCi/L, median 1.4
-
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
-
-[All Chester County listings →](https://radonroster.com/pa/county/chester/) · [Downingtown radon guide](https://radonroster.com/pa/city/downingtown-pa/radon-guide/)
-
-**Want firms to contact you?**One request to Downingtown mitigators
-
-[Request quotes](https://radonroster.com/quotes/?city=downingtown)
-
-## Radon in Downingtown: frequently asked questions
-
-**How common is high radon in Downingtown, PA?**
-
-35% of 27,571 basement radon tests with a Downingtown address in PA DEP's records were at or above EPA's 4 pCi/L action level (median 2.6 pCi/L). Statewide the share is 37%. Only a test tells you your home's level.
-
-**Which DEP-certified radon firms are in or near Downingtown?**
-
-Radon Roster lists 3 PA DEP-certified firms based in Downingtown, 15 more elsewhere in Chester County and 16 mitigation firms in neighboring counties. Check any firm's cert ID in the PA DEP Radon Services Directory or call 800-237-2366.
-
-**What radon level should be fixed?**
-
-EPA recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
-
-**How much does radon mitigation cost near Downingtown?**
-
-We don't have Downingtown-specific price data. PA DEP says most radon mitigation systems typically cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-More guides: [Downingtown radon hiring guide](https://radonroster.com/pa/city/downingtown-pa/radon-guide/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/) · [Free test kits](https://radonroster.com/free-radon-test-kit-pennsylvania/) · [Mitigation in PA](https://radonroster.com/radon-mitigation-pennsylvania/) · [What is radon?](https://radonroster.com/what-is-radon/)
-
-## Which cities near Downingtown have radon pages?
-
-[Columbia](https://radonroster.com/pa/city/columbia-pa/) · [Elizabethtown](https://radonroster.com/pa/city/elizabethtown-pa/) · [Ephrata](https://radonroster.com/pa/city/ephrata-pa/) · [Phoenixville](https://radonroster.com/pa/city/phoenixville-pa/) · [West Chester](https://radonroster.com/pa/city/west-chester-pa/)
-
-Firm data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026; test statistics computed 2026-10-28 from PA DEP's Radon Test Results.
-
-Our advice
-
-## What should I check before hiring a radon pro in Downingtown?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline
-800-237-2366
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
+- [How to hire a radon firm in Downingtown](https://radonroster.com/pa/city/downingtown-pa/radon-guide/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

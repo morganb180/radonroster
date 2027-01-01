@@ -1,360 +1,75 @@
 ---
-title: "Radon Testing & Mitigation in Lehigh County, PA"
-description: "11 DEP-certified radon firms in Lehigh County, PA. 47% of 85,538 basement tests were at or above 4 pCi/L. See DEP cert IDs and contacts."
+title: "Radon Testing in Lehigh County, PA: Results & Certified Firms"
+description: "47% of 85,538 basement radon tests in Lehigh County, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/county/lehigh/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Counties](https://radonroster.com/pa/counties/)›Lehigh
+[Pennsylvania](https://radonroster.com/) / [Counties](https://radonroster.com/pa/counties/) / Lehigh
 
-# Radon testing & mitigation in Lehigh County, PA
+# Radon testing in Lehigh County, PA
 
-47% of basement tests here came back at or above 4 pCi/L, well above the statewide 37%. That means about one in 2 homes tested needs a fix.
+10 PA DEP-certified radon firms list a business address in Lehigh County; 4 offer mitigation.
 
-## Lehigh County radon test data
+Updated Jan 1, 2027
 
-Lehigh**47%**
+## Radon test results in Lehigh County
 
-Statewide**37%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 85,538 | 47% | 3.6 |
+| First floor | 12,594 | 29% | 2.0 |
 
-Share of basement tests ≥ 4 pCi/L
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes.
 
-**3.6**median basement pCi/L
+By the share of basement tests at or above EPA's action level, Lehigh County ranks #31 of 67 Pennsylvania counties. Statewide, 37% of basement tests were high.
 
-**85,538**basement tests on record
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**#31**of 67 PA counties by share ≥ 4
+## Certified radon firms for Lehigh County
 
-First floor: **29%** of 12,594 tests ≥ 4 pCi/L, median 2.0
+- [Cda Inspection Services](https://radonroster.com/pa/firms/cda-inspection-services-f3446/): Testing · Emmaus · 5.0/5 from 622 Google reviews · Top rated · DEP #3446
+- [Integra Environmental](https://radonroster.com/pa/firms/integra-environmental-llc-f2621/): Mitigation · Testing · Allentown · 5.0/5 from 545 Google reviews · Top rated · DEP #2621
+- [Anthony Kovatto](https://radonroster.com/pa/firms/anthony-kovatto-f3388/): Testing · Macungie · 5.0/5 from 166 Google reviews · Top rated · DEP #3388
+- [Michael P Sup Jr.](https://radonroster.com/pa/firms/michael-p-sup-jr-f3572/): Testing · Macungie · 5.0/5 from 122 Google reviews · Top rated · DEP #3572
+- [Allied Inspection Services](https://radonroster.com/pa/firms/allied-inspection-services-inc-f2687/): Testing · Macungie · 4.9/5 from 459 Google reviews · Top rated · DEP #2687
+- [Michael Werst](https://radonroster.com/pa/firms/michael-werst-f2846/): Testing · Allentown · 4.9/5 from 220 Google reviews · Top rated · DEP #2846
+- [Crysti Stout](https://radonroster.com/pa/firms/crysti-stout-f3752/): Testing · Whitehall · DEP #3752
+- [Dale Metzger](https://radonroster.com/pa/firms/dale-metzger-f2921/): Mitigation · Macungie · DEP #2921
+- [SWAT Environmental](https://radonroster.com/pa/firms/swat-environmental-f3272/): Mitigation · Allentown · DEP #3272
+- [Waqas Anwar](https://radonroster.com/pa/firms/waqas-anwar-f3318/): Mitigation · Allentown · DEP #3318
 
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-**11 DEP-certified firms** have a business address in Lehigh County (4 offer mitigation), with 27 certified individuals between them. [Get free quotes](https://radonroster.com/quotes/?county=lehigh)
+## Before you hire
 
-[Mitigation4](#mitigation)[Testing7](#testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-## Who installs radon mitigation systems in Lehigh County, PA? (4 firms)
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
+If you are selling, Pennsylvania's [seller disclosure form](https://radonroster.com/pa/real-estate-radon-disclosure/) asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
 
-### Anwar, Waqas
+**Get quotes for Lehigh County**
 
-✓ PA DEP certifiedMitigation
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-Allentown1 certified person
+[Get free quotes](https://radonroster.com/quotes/?county=lehigh)
 
-#### Address
+## Nearby areas
 
-* 6027 Palomino Dr, Allentown, PA
+- [Allentown](https://radonroster.com/pa/city/allentown-pa/)
+- [Berks County](https://radonroster.com/pa/county/berks/)
+- [Bucks County](https://radonroster.com/pa/county/bucks/)
+- [Carbon County](https://radonroster.com/pa/county/carbon/)
+- [Montgomery County](https://radonroster.com/pa/county/montgomery/)
+- [Northampton County](https://radonroster.com/pa/county/northampton/)
+- [Schuylkill County](https://radonroster.com/pa/county/schuylkill/)
 
-#### Certified individuals
+### Local hiring guides
 
-* Anwar, Waqas (mitigation #3318)
+- [Hiring a radon firm in Allentown](https://radonroster.com/pa/city/allentown-pa/radon-guide/)
 
-#### DEP cert IDs
+## Related guides
 
-mitigation #3318
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3318)
-
-
-### Integra Environmental LLC
-
-✓ PA DEP certifiedMitigationTesting
-
-Allentown6 certified people
-
-#### Address
-
-* 6801 Tilghman St Unit 115, Allentown, PA
-
-#### Certified individuals
-
-* Dilts, Mark (mitigation #7514)
-* Domingues, Tony (testing #2621, mitigation #2621)
-* Gervasi, Joseph (mitigation #7732)
-* Mccrea,Chris (mitigation #7733)
-* Roque, David (mitigation #7646)
-* Weber,Connor (mitigation #7734)
-
-#### DEP cert IDs
-
-mitigation #2621 · mitigation #3398 · mitigation #7514 · mitigation #7646 · mitigation #7732 · mitigation #7733 · mitigation #7734 · testing #2621
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2621)
-
-
-### SWAT Environmental
-
-✓ PA DEP certifiedMitigation
-
-Allentown8 certified people
-
-#### Address
-
-* 1125 S Cedar Crest Blvd, Allentown, PA
-
-#### Certified individuals
-
-* Bird, Dennis (mitigation #7560)
-* Bozek, Joseph (mitigation #7652)
-* Clark-Bailey, Justin (mitigation #3586)
-* Dejesus, Daniel (mitigation #7661)
-* Littlemeyer, William (mitigation #7677)
-* Romagnoli, Jr, Dominic (mitigation #3272)
-* Rowland, Rhadshee (mitigation #7417)
-* Uncapher, Jacob (mitigation #7688)
-
-#### DEP cert IDs
-
-mitigation #3272 · mitigation #3567 · mitigation #3586 · mitigation #7417 · mitigation #7560 · mitigation #7652 · mitigation #7661 · mitigation #7677 · mitigation #7688
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3272)
-
-
-### Metzger, Dale
-
-✓ PA DEP certifiedMitigation
-
-Macungie1 certified person
-
-#### Address
-
-* 3450 Lurman Dr, Macungie, PA
-
-#### Certified individuals
-
-* Metzger, Dale (mitigation #2921)
-
-#### DEP cert IDs
-
-mitigation #2921
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2921)
-
-
-## Where can I get radon testing in Lehigh County, PA? (7 firms)
-
-Want to test your own home first? If you have never tested, you may qualify for a [free radon test kit in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/).
-
-### Werst, Michael
-
-✓ PA DEP certifiedTesting
-
-Allentown1 certified person
-
-#### Address
-
-* 464 Mountain View Ct, Allentown, PA
-
-#### Certified individuals
-
-* Werst, Michael (testing #2846)
-
-#### DEP cert IDs
-
-testing #2846
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2846)
-
-
-### Cda Inspection Services
-
-✓ PA DEP certifiedTesting
-
-Emmaus2 certified people
-
-#### Address
-
-* 173 Green St, Emmaus, PA
-
-#### Certified individuals
-
-* Kirsch, Eric (testing #9082)
-* Mcnamara, Sean (testing #3447)
-
-#### DEP cert IDs
-
-testing #3446 · testing #3447 · testing #9082
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3446)
-
-
-### Cda Inspection Services
-
-⚠ Name may be cut off in DEP records
-
-✓ PA DEP certifiedTesting
-
-Emmaus2 certified people
-
-#### Address
-
-* 173 Green St, Emmaus, PA
-
-#### Certified individuals
-
-* Kapustiak, Dustin (testing #8902)
-* Moore, Greg (testing #8901)
-
-#### DEP cert IDs
-
-testing #8901 · testing #8902
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/WebTestAlpha.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F8901)
-
-
-### Allied Inspection Services, Inc.
-
-✓ PA DEP certifiedTesting
-
-Macungie3 certified people
-
-#### Address
-
-* Po Box 651, Macungie, PA
-
-#### Certified individuals
-
-* Engler, Matthew (testing #8550)
-* Garis, Brock (testing #8984)
-* Lingold, Ryan (testing #2687)
-
-#### DEP cert IDs
-
-testing #2687 · testing #2725 · testing #8550 · testing #8984
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2687)
-
-
-### Kovatto, Anthony
-
-✓ PA DEP certifiedTesting
-
-Macungie1 certified person
-
-#### Address
-
-* 224 Walker Rd, Macungie, PA
-
-#### Certified individuals
-
-* Kovatto, Anthony (testing #3388)
-
-#### DEP cert IDs
-
-testing #3388
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3388)
-
-
-### Sup Jr., Michael P
-
-✓ PA DEP certifiedTesting
-
-Macungie1 certified person
-
-#### Address
-
-* 2173 Aster Rd, Macungie, PA
-
-#### Certified individuals
-
-* Sup Jr., Michael P (testing #3572)
-
-#### DEP cert IDs
-
-testing #3572
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3572)
-
-
-### Stout, Crysti
-
-✓ PA DEP certifiedTesting
-
-Whitehall1 certified person
-
-#### Address
-
-* 4776 Main St, Whitehall, PA
-
-#### Certified individuals
-
-* Stout, Crysti (testing #3752)
-
-#### DEP cert IDs
-
-testing #3752
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3752)
-
-
-## Which counties border Lehigh County, PA?
-
-[Berks](https://radonroster.com/pa/county/berks/) (9 firms) · [Bucks](https://radonroster.com/pa/county/bucks/) (19 firms) · [Carbon](https://radonroster.com/pa/county/carbon/) (2 firms) · [Montgomery](https://radonroster.com/pa/county/montgomery/) (29 firms) · [Northampton](https://radonroster.com/pa/county/northampton/) (7 firms) · [Schuylkill](https://radonroster.com/pa/county/schuylkill/) (5 firms). Firms often serve across county lines.
-
-Adjacency from U.S. Census Bureau county adjacency file.
-
-## Which Lehigh County cities have Radon Roster hiring guides?
-
-[Allentown](https://radonroster.com/pa/city/allentown-pa/) ([guide](https://radonroster.com/pa/city/allentown-pa/radon-guide/))
-
-## How do I hire a radon pro in Lehigh County, PA?
-
-With 47% of 85,538 basement tests at or above 4 pCi/L (above the 37% statewide share), Lehigh County has 4 DEP-certified mitigation firms based locally.
-
-* **Verify:** check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory), ask for the DEP ID ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call 800-237-2366.
-* **Typical cost:** $800-$1,200 for a mitigation system, national range from the [HomeAdvisor cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-radon-gas/).
-* **Selling or buying:** PA's seller disclosure form asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
-
-Detailed local guides: [How to find a radon expert in Allentown](https://radonroster.com/pa/city/allentown-pa/radon-guide/)
-
-## Frequently asked questions
-
-**How many certified radon mitigation firms are in Lehigh County?**
-
-4 DEP-certified firms offering mitigation and 11 certified radon firms in total list a business address in Lehigh County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Lehigh County radon tests are high?**
-
-47% of 85,538 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 3.6 pCi/L.
-
-**How much does radon mitigation cost in Lehigh County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-**Want firms to contact you?**One request to Lehigh mitigators[Request quotes](https://radonroster.com/quotes/?county=lehigh)
-
-Data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026. Guides: [What is radon?](https://radonroster.com/what-is-radon/) · [Testing vs mitigation](https://radonroster.com/testing-vs-mitigation/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/)
-
-Our advice
-
-## What should I check before hiring a radon pro in Lehigh?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How many certified radon mitigation firms are in Lehigh County?**
-
-4 DEP-certified firms offering mitigation and 11 certified radon firms in total list a business address in Lehigh County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Lehigh County radon tests are high?**
-
-47% of 85,538 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 3.6 pCi/L.
-
-**How much does radon mitigation cost in Lehigh County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
+- [Testing versus mitigation](https://radonroster.com/testing-vs-mitigation/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

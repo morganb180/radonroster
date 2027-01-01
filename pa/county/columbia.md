@@ -1,147 +1,68 @@
 ---
-title: "Radon Testing & Mitigation in Columbia County, PA"
-description: "2 DEP-certified radon firms in Columbia County, PA. 51% of 10,285 basement tests were at or above 4 pCi/L. See DEP cert IDs and contacts."
+title: "Radon Testing in Columbia County, PA: Results & Certified Firms"
+description: "51% of 10,285 basement radon tests in Columbia County, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/county/columbia/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Counties](https://radonroster.com/pa/counties/)›Columbia
+[Pennsylvania](https://radonroster.com/) / [Counties](https://radonroster.com/pa/counties/) / Columbia
 
-# Radon testing & mitigation in Columbia County, PA
+# Radon testing in Columbia County, PA
 
-51% of basement tests here came back at or above 4 pCi/L, well above the statewide 37%. That means about one in 2 homes tested needs a fix.
+2 PA DEP-certified radon firms list a business address in Columbia County; 1 offers mitigation.
 
-## Columbia County radon test data
+Updated Jan 1, 2027
 
-Columbia**51%**
+## Radon test results in Columbia County
 
-Statewide**37%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 10,285 | 51% | 4.1 |
+| First floor | 2,269 | 24% | 1.6 |
 
-Share of basement tests ≥ 4 pCi/L
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes.
 
-**4.1**median basement pCi/L
+By the share of basement tests at or above EPA's action level, Columbia County ranks #20 of 67 Pennsylvania counties. Statewide, 37% of basement tests were high.
 
-**10,285**basement tests on record
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**#20**of 67 PA counties by share ≥ 4
+## Certified radon firms for Columbia County
 
-First floor: **24%** of 2,269 tests ≥ 4 pCi/L, median 1.6
+- [Walter Devries](https://radonroster.com/pa/firms/walter-devries-f3598/): Testing · Millville · 5.0/5 from 346 Google reviews · Top rated · DEP #3598
+- [Jeffrey Ralston](https://radonroster.com/pa/firms/jeffrey-ralston-f3163/): Mitigation · Testing · Bloomsburg · 4.4/5 from 7 Google reviews · DEP #3163
 
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
+### Mitigation firms in nearby counties
 
-**2 DEP-certified firms** have a business address in Columbia County (1 offer mitigation), with 2 certified individuals between them. [Get free quotes](https://radonroster.com/quotes/?county=columbia)
+- [James Rossi](https://radonroster.com/pa/firms/james-rossi-f2893/): Mitigation · Pine Grove · Schuylkill County · 5.0/5 from 30 Google reviews · Top rated · DEP #2893
+- [JCN Radon Services](https://radonroster.com/pa/firms/jcn-radon-services-inc-f3518/): Mitigation · Testing · Williamsport · Lycoming County · 5.0/5 from 1 Google review · DEP #3518
+- [Crestwood Radon and Environmental](https://radonroster.com/pa/firms/crestwood-radon-and-environmental-f3720/): Mitigation · Mountain Top · Luzerne County · DEP #3720
 
-[Mitigation1](#mitigation)[Testing1](#testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-## Who installs radon mitigation systems in Columbia County, PA? (1 firm)
+## Before you hire
 
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-### Ralston, Jeffrey
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-✓ PA DEP certifiedMitigationTesting
+If you are selling, Pennsylvania's [seller disclosure form](https://radonroster.com/pa/real-estate-radon-disclosure/) asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
 
-Bloomsburg1 certified person
+**Get quotes for Columbia County**
 
-#### Address
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-* 422 Valley Rd, Bloomsburg, PA
+[Get free quotes](https://radonroster.com/quotes/?county=columbia)
 
-#### Certified individuals
+## Nearby areas
 
-* Ralston, Jeffrey (testing #3163, mitigation #3163)
+- [Luzerne County](https://radonroster.com/pa/county/luzerne/)
+- [Lycoming County](https://radonroster.com/pa/county/lycoming/)
+- [Montour County](https://radonroster.com/pa/county/montour/)
+- [Northumberland County](https://radonroster.com/pa/county/northumberland/)
+- [Schuylkill County](https://radonroster.com/pa/county/schuylkill/)
+- [Sullivan County](https://radonroster.com/pa/county/sullivan/)
 
-#### DEP cert IDs
+## Related guides
 
-mitigation #3163 · testing #3163
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3163)
-
-
-## Where can I get radon testing in Columbia County, PA? (1 firm)
-
-Want to test your own home first? If you have never tested, you may qualify for a [free radon test kit in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/).
-
-### Devries, Walter
-
-✓ PA DEP certifiedTesting
-
-Millville1 certified person
-
-#### Address
-
-* 203 Hogs Back Rd, Millville, PA
-
-#### Certified individuals
-
-* Devries, Walter (testing #3598)
-
-#### DEP cert IDs
-
-testing #3598
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3598)
-
-
-## Which counties border Columbia County, PA?
-
-[Luzerne](https://radonroster.com/pa/county/luzerne/) (13 firms) · [Lycoming](https://radonroster.com/pa/county/lycoming/) (2 firms) · [Montour](https://radonroster.com/pa/county/montour/) (0 firms) · [Northumberland](https://radonroster.com/pa/county/northumberland/) (1 firms) · [Schuylkill](https://radonroster.com/pa/county/schuylkill/) (5 firms) · [Sullivan](https://radonroster.com/pa/county/sullivan/) (0 firms). Firms often serve across county lines.
-
-Adjacency from U.S. Census Bureau county adjacency file.
-
-## How do I hire a radon pro in Columbia County, PA?
-
-With 51% of 10,285 basement tests at or above 4 pCi/L (above the 37% statewide share), Columbia County has 1 DEP-certified mitigation firm based locally.
-
-* **Verify:** check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory), ask for the DEP ID ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call 800-237-2366.
-* **Typical cost:** $800-$1,200 for a mitigation system, national range from the [HomeAdvisor cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-radon-gas/).
-* **Selling or buying:** PA's seller disclosure form asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
-
-## Frequently asked questions
-
-**How many certified radon mitigation firms are in Columbia County?**
-
-1 DEP-certified firms offering mitigation and 2 certified radon firms in total list a business address in Columbia County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Columbia County radon tests are high?**
-
-51% of 10,285 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 4.1 pCi/L.
-
-**How much does radon mitigation cost in Columbia County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-**Want firms to contact you?**One request to Columbia mitigators[Request quotes](https://radonroster.com/quotes/?county=columbia)
-
-Data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026. Guides: [What is radon?](https://radonroster.com/what-is-radon/) · [Testing vs mitigation](https://radonroster.com/testing-vs-mitigation/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/)
-
-Our advice
-
-## What should I check before hiring a radon pro in Columbia?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How many certified radon mitigation firms are in Columbia County?**
-
-1 DEP-certified firms offering mitigation and 2 certified radon firms in total list a business address in Columbia County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Columbia County radon tests are high?**
-
-51% of 10,285 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 4.1 pCi/L.
-
-**How much does radon mitigation cost in Columbia County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
+- [Testing versus mitigation](https://radonroster.com/testing-vs-mitigation/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

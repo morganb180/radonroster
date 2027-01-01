@@ -1,165 +1,70 @@
 ---
-title: "Radon Testing & Mitigation in Fayette County, PA"
-description: "3 DEP-certified radon firms in Fayette County, PA. 34% of 7,625 basement tests were at or above 4 pCi/L. See DEP cert IDs and contacts."
+title: "Radon Testing in Fayette County, PA: Results & Certified Firms"
+description: "34% of 7,625 basement radon tests in Fayette County, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/county/fayette/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Counties](https://radonroster.com/pa/counties/)›Fayette
+[Pennsylvania](https://radonroster.com/) / [Counties](https://radonroster.com/pa/counties/) / Fayette
 
-# Radon testing & mitigation in Fayette County, PA
+# Radon testing in Fayette County, PA
 
-34% of basement tests here came back at or above 4 pCi/L, a little under the statewide 37%. That means about one in 3 homes tested needs a fix.
+3 PA DEP-certified radon firms list a business address in Fayette County; none offers mitigation.
 
-## Fayette County radon test data
+Updated Jan 1, 2027
 
-Fayette**34%**
+## Radon test results in Fayette County
 
-Statewide**37%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 7,625 | 34% | 2.9 |
+| First floor | 833 | 16% | 1.5 |
 
-Share of basement tests ≥ 4 pCi/L
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes.
 
-**2.9**median basement pCi/L
+By the share of basement tests at or above EPA's action level, Fayette County ranks #57 of 67 Pennsylvania counties. Statewide, 37% of basement tests were high.
 
-**7,625**basement tests on record
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**#57**of 67 PA counties by share ≥ 4
+## Certified radon firms for Fayette County
 
-First floor: **16%** of 833 tests ≥ 4 pCi/L, median 1.5
+- [Alpha Detect & Control](https://radonroster.com/pa/firms/alpha-detect-and-control-f1703/): Testing · Connellsville · 5.0/5 from 6 Google reviews · DEP #1703
+- [David Dowling](https://radonroster.com/pa/firms/david-dowling-f3296/): Testing · Uniontown · 5.0/5 from 4 Google reviews · DEP #3296
+- [Shadyside Home Inspections](https://radonroster.com/pa/firms/shadyside-home-inspections-llc-f3679/): Testing · Uniontown · DEP #3679
 
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
+### Mitigation firms in nearby counties
 
-**3 DEP-certified firms** have a business address in Fayette County (0 offer mitigation), with 4 certified individuals between them. [Get free quotes](https://radonroster.com/quotes/?county=fayette)
+- [Restoration Contracting Services In](https://radonroster.com/pa/firms/restoration-contracting-services-in-f3219/): Mitigation · Testing · New Kensington · Westmoreland County · 4.9/5 from 175 Google reviews · Top rated · DEP #3219
+- [Home Radon Pros](https://radonroster.com/pa/firms/home-radon-pros-f3238/): Mitigation · Testing · Venetia · Washington County · 4.8/5 from 22 Google reviews · Top rated · DEP #3238
+- [Alexander Martin](https://radonroster.com/pa/firms/alexander-martin-f3631/): Mitigation · Testing · New Florence · Westmoreland County · DEP #3631
+- [Jerry A. Petrill](https://radonroster.com/pa/firms/jerry-a-petrill-f1801/): Mitigation · Greensburg · Westmoreland County · DEP #1801
+- [Main Street Radon Remediation](https://radonroster.com/pa/firms/main-street-radon-remediation-f3689/): Mitigation · Testing · Irwin · Westmoreland County · DEP #3689
+- [Mathew Blank](https://radonroster.com/pa/firms/mathew-blank-f3696/): Mitigation · Trafford · Westmoreland County · DEP #3696
 
-Mitigation 0[Testing3](#testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-## Where can I get radon testing in Fayette County, PA? (3 firms)
+## Before you hire
 
-Want to test your own home first? If you have never tested, you may qualify for a [free radon test kit in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/).
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-### Alpha Detect & Control
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-✓ PA DEP certifiedTesting
+If you are selling, Pennsylvania's [seller disclosure form](https://radonroster.com/pa/real-estate-radon-disclosure/) asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
 
-Connellsville1 certified person
+**Get quotes for Fayette County**
 
-#### Address
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-* 6 Chestwood Dr, Connellsville, PA
+[Get free quotes](https://radonroster.com/quotes/?county=fayette)
 
-#### Certified individuals
+## Nearby areas
 
-* Jones, Dan (testing #1703)
+- [Greene County](https://radonroster.com/pa/county/greene/)
+- [Somerset County](https://radonroster.com/pa/county/somerset/)
+- [Washington County](https://radonroster.com/pa/county/washington/)
+- [Westmoreland County](https://radonroster.com/pa/county/westmoreland/)
 
-#### DEP cert IDs
+## Related guides
 
-testing #1703
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1703)
-
-
-### Dowling, David
-
-✓ PA DEP certifiedTesting
-
-Uniontown1 certified person
-
-#### Address
-
-* 273 Krulock Rd, Uniontown, PA
-
-#### Certified individuals
-
-* Dowling, David (testing #3296)
-
-#### DEP cert IDs
-
-testing #3296
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3296)
-
-
-### Shadyside Home Inspections, LLC
-
-✓ PA DEP certifiedTesting
-
-Uniontown2 certified people
-
-#### Address
-
-* 265 Shadyside Road, Uniontown, PA
-
-#### Certified individuals
-
-* Domonkos, Richard Jr. (testing #9086)
-* Jobes-Domonkos, Tammy (testing #3679)
-
-#### DEP cert IDs
-
-testing #3679 · testing #3680 · testing #9086
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3679)
-
-
-## Which counties border Fayette County, PA?
-
-[Greene](https://radonroster.com/pa/county/greene/) (0 firms) · [Somerset](https://radonroster.com/pa/county/somerset/) (1 firms) · [Washington](https://radonroster.com/pa/county/washington/) (7 firms) · [Westmoreland](https://radonroster.com/pa/county/westmoreland/) (17 firms). Firms often serve across county lines.
-
-Adjacency from U.S. Census Bureau county adjacency file.
-
-## How do I hire a radon pro in Fayette County, PA?
-
-With 34% of 7,625 basement tests at or above 4 pCi/L (below the 37% statewide share), Fayette County has no locally based mitigation firm, so look at the neighboring counties listed below.
-
-* **Verify:** check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory), ask for the DEP ID ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call 800-237-2366.
-* **Typical cost:** $800-$1,200 for a mitigation system, national range from the [HomeAdvisor cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-radon-gas/).
-* **Selling or buying:** PA's seller disclosure form asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
-
-## Frequently asked questions
-
-**How many certified radon mitigation firms are in Fayette County?**
-
-0 DEP-certified firms offering mitigation and 3 certified radon firms in total list a business address in Fayette County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Fayette County radon tests are high?**
-
-34% of 7,625 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 2.9 pCi/L.
-
-**How much does radon mitigation cost in Fayette County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-**Want firms to contact you?**One request to Fayette mitigators[Request quotes](https://radonroster.com/quotes/?county=fayette)
-
-Data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026. Guides: [What is radon?](https://radonroster.com/what-is-radon/) · [Testing vs mitigation](https://radonroster.com/testing-vs-mitigation/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/)
-
-Our advice
-
-## What should I check before hiring a radon pro in Fayette?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How many certified radon mitigation firms are in Fayette County?**
-
-0 DEP-certified firms offering mitigation and 3 certified radon firms in total list a business address in Fayette County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Fayette County radon tests are high?**
-
-34% of 7,625 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 2.9 pCi/L.
-
-**How much does radon mitigation cost in Fayette County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
+- [Testing versus mitigation](https://radonroster.com/testing-vs-mitigation/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

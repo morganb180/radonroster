@@ -6,7 +6,7 @@
 Each page keeps its own <head> (title, description, canonical, OG, JSON-LD) so URLs and SEO stay put;
 only the stylesheet and scripts are swapped and the <body> is re-rendered.
 """
-import glob, hashlib, html, json, os, re
+import glob, hashlib, html, json, os, re, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 P = lambda *a: os.path.join(ROOT, *a)
@@ -791,63 +791,17 @@ def related_links(title, items):
 
 
 def build_counties():
-    for slug, c in COUNTIES.items():
-        path = P("pa", "county", slug, "index.html")
-        if not os.path.exists(path):
-            continue
-        name = c["name"]
-        crumbs = '<a href="/">Pennsylvania</a><span>›</span><a href="/pa/counties/">Counties</a><span>›</span><span aria-current="page">' + e(name) + "</span>"
-        stat = ""
-        if c.get("pct") is not None:
-            stat = stat_card(c["pct"], f"of basement tests in {e(name)} County were high (4 pCi/L or more)",
-                             [(f"{name}", c["pct"]), ("Pennsylvania", 37)],
-                             f'<dt>Median</dt><dd>{c["median"]} pCi/L</dd><dt>Tests on record</dt><dd class="num">{c["tests"]:,}</dd>'
-                             f'<dt>First floor</dt><dd>{c["pct_first"]:.0f}% high</dd><dt>Rank</dt><dd>#{c["rank"]} of 67 counties</dd>', county=slug)
-        rel = []
-        if c.get("cities"):
-            rel.append(related_links(f"Cities in {name} County", [(f"/pa/city/{k}/", CITIES[k]["name"]) for k in c["cities"] if k in CITIES]))
-        if c.get("neighbors"):
-            rel.append(related_links("Nearby counties", [(f"/pa/county/{k}/", f"{COUNTIES[k]['name']} County") for k in c["neighbors"] if k in COUNTIES]))
-        local = dedupe(c.get("firms", []))
-        direct = testing_direct_answer(f"{name} County, PA", local, c.get("pct"), c.get("tests"))
-        listing(path, crumbs=crumbs, h1=f"Radon testing & mitigation in {name} County", place=f"{name} County",
-                firm_ids=c.get("firms", []), local_ids=c.get("firms", []), stat=stat,
-                faq_items=[(q, e(a)) for q, a in c.get("faq", [])], related='<div style="display:grid;gap:40px">' + "".join(rel) + "</div>",
-                quote_q=f"/quotes/?county={slug}", county_slug=slug, pct=c.get("pct"), copy=local_copy("county", slug),
-                direct=direct)
+    import local_directory
+    for slug in COUNTIES:
+        if os.path.exists(P("pa", "county", slug, "index.html")):
+            local_directory.render(sys.modules[__name__], "county", slug)
 
 
 def build_cities():
-    for slug, c in CITIES.items():
-        path = P("pa", "city", slug, "index.html")
-        if not os.path.exists(path):
-            continue
-        cty = COUNTIES.get(c["county_slug"], {})
-        crumbs = (f'<a href="/">Pennsylvania</a><span>›</span><a href="/pa/county/{c["county_slug"]}/">{e(c["county"])} County</a>'
-                  f'<span>›</span><span aria-current="page">{e(c["name"])}</span>')
-        stat = ""
-        if c["pct"] is not None:
-            rows = [(c["name"], c["pct"])]
-            if cty.get("pct") is not None:
-                rows.append((f"{c['county']} Co.", cty["pct"]))
-            rows.append(("Pennsylvania", 37))
-            stat = stat_card(c["pct"], f"of basement tests in {e(c['name'])} were high (4 pCi/L or more)", rows,
-                             f'<dt>Median</dt><dd>{c["median"]} pCi/L</dd><dt>Tests on record</dt><dd class="num">{c["tests"]:,}</dd>', county=c["county_slug"] if c["county_slug"] in COUNTIES else None)
-        rel = [f'<div class="own"><p><b>Hiring in {e(c["name"])}?</b> Our guide covers what to ask, what it costs, and how to check a pro.</p><a class="btn ghost" href="{c["guide"]}">Read the {e(c["name"])} guide</a></div>'] if c.get("guide") else []
-        others = [k for k, v in CITIES.items() if v["county_slug"] == c["county_slug"] and k != slug]
-        rel.append(related_links("Nearby", [(f"/pa/county/{c['county_slug']}/", f"{c['county']} County")] + [(f"/pa/city/{k}/", CITIES[k]["name"]) for k in others]))
-        local = firms_based_in(c["name"], c.get("county_slug"))
-        direct = testing_direct_answer(f"{c['name']}, PA", local, c.get("pct"), c.get("tests"))
-        faq_items = [(q, e(a)) for q, a in c.get("faq", [])]
-        extra = ""
-        if slug in CITY_QUERY_PAGES:
-            qq, qa, extra, _md = city_query_answer(slug, c)
-            faq_items = faq_items + [(qq + "?", e(qa))]
-        listing(path, crumbs=crumbs, h1=f"Radon testing & mitigation in {c['name']}, PA", place=c["name"],
-                firm_ids=c["firms"], local_ids=c["firms"], stat=stat, faq_items=faq_items,
-                related='<div style="display:grid;gap:40px">' + "".join(rel) + "</div>",
-                quote_q=f"/quotes/?county={c['county_slug']}", county_slug=c["county_slug"], pct=c.get("pct"), copy=local_copy("city", slug),
-                direct=direct, extra=extra)
+    import local_directory
+    for slug in CITIES:
+        if os.path.exists(P("pa", "city", slug, "index.html")):
+            local_directory.render(sys.modules[__name__], "city", slug)
 
 
 # ---------------------------------------------------------------- city query answer blocks (Dec 2026)
@@ -949,6 +903,7 @@ def city_query_answer(slug, c):
 
 
 def write_city_query_md():
+    return  # Local Markdown twins are now generated with their HTML by local_directory.
     for slug in CITY_QUERY_PAGES:
         c = CITIES.get(slug)
         path = P("pa", "city", f"{slug}.md")
@@ -1599,9 +1554,12 @@ def reshell():
 
 
 if __name__ == "__main__":
+    import local_directory
+    _LOCAL_SITEMAP_BEFORE = read(P("sitemap.xml"))
     build_home(); build_quotes(); build_counties(); build_cities(); build_firms()
     n = reshell()
     write_city_query_md()
     ng = upgrade_guides()
     publish_claims()
+    local_directory.finish(sys.modules[__name__])
     print(f"built home, quotes, {len(COUNTIES)} counties, {len(CITIES)} cities, {len(FIRMS)} firms; new shell on {n} other pages; guides index JSON-LD lists {ng} guides")

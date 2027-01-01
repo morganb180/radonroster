@@ -1,313 +1,73 @@
 ---
-title: "Radon Testing & Mitigation in Berks County, PA"
-description: "9 DEP-certified radon firms in Berks County, PA. 51% of 78,443 basement tests were at or above 4 pCi/L. See DEP cert IDs and contacts."
+title: "Radon Testing in Berks County, PA: Results & Certified Firms"
+description: "51% of 78,443 basement radon tests in Berks County, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/county/berks/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Counties](https://radonroster.com/pa/counties/)›Berks
+[Pennsylvania](https://radonroster.com/) / [Counties](https://radonroster.com/pa/counties/) / Berks
 
-# Radon testing & mitigation in Berks County, PA
+# Radon testing in Berks County, PA
 
-51% of basement tests here came back at or above 4 pCi/L, well above the statewide 37%. That means about one in 2 homes tested needs a fix.
+8 PA DEP-certified radon firms list a business address in Berks County; 3 offer mitigation.
 
-## Berks County radon test data
+Updated Jan 1, 2027
 
-Berks**51%**
+## Radon test results in Berks County
 
-Statewide**37%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 78,443 | 51% | 4.0 |
+| First floor | 8,048 | 37% | 2.6 |
 
-Share of basement tests ≥ 4 pCi/L
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes.
 
-**4.0**median basement pCi/L
+By the share of basement tests at or above EPA's action level, Berks County ranks #21 of 67 Pennsylvania counties. Statewide, 37% of basement tests were high.
 
-**78,443**basement tests on record
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**#21**of 67 PA counties by share ≥ 4
+## Certified radon firms for Berks County
 
-First floor: **37%** of 8,048 tests ≥ 4 pCi/L, median 2.6
+- [Keith Rogers](https://radonroster.com/pa/firms/keith-rogers-f3540/): Mitigation · Douglassville · 5.0/5 from 51 Google reviews · Top rated · DEP #3540
+- [Piotr Podolecki](https://radonroster.com/pa/firms/piotr-podolecki-f2885/): Mitigation · Alburtis · 5.0/5 from 28 Google reviews · Top rated · DEP #2885
+- [David Artigliere](https://radonroster.com/pa/firms/david-artigliere-f2398/): Testing · Reading · 4.9/5 from 83 Google reviews · Top rated · DEP #2398
+- [S. J. Watras](https://radonroster.com/pa/firms/s-j-watras-inc-f7579/): Mitigation · Boyertown · 2.4/5 from 15 Google reviews · DEP #7579
+- [A-1 Realty Ser](https://radonroster.com/pa/firms/a-1-realty-ser-f2751/): Testing · Kutztown · DEP #2751
+- [A.B.E. Radiation Measurements Labs](https://radonroster.com/pa/firms/a-b-e-radiation-measurements-labs-f0048/): Testing · Lab kits · Lenhartsville · DEP #0048
+- [Jarel Melendez](https://radonroster.com/pa/firms/jarel-melendez-f3605/): Testing · Reading · DEP #3605
+- [Suburban Property](https://radonroster.com/pa/firms/suburban-property-f8392/): Testing · Temple · DEP #8392
 
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-**9 DEP-certified firms** have a business address in Berks County (4 offer mitigation), with 18 certified individuals between them. [Get free quotes](https://radonroster.com/quotes/?county=berks)
+## Before you hire
 
-[Mitigation4](#mitigation)[Testing5](#testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-## Who installs radon mitigation systems in Berks County, PA? (4 firms)
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
+If you are selling, Pennsylvania's [seller disclosure form](https://radonroster.com/pa/real-estate-radon-disclosure/) asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
 
-### Podolecki, Piotr
+**Get quotes for Berks County**
 
-✓ PA DEP certifiedMitigation
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-Alburtis1 certified person
+[Get free quotes](https://radonroster.com/quotes/?county=berks)
 
-#### Address
+## Nearby areas
 
-* 11 Timber Dr, Alburtis, PA
+- [Reading](https://radonroster.com/pa/city/reading-pa/)
+- [Chester County](https://radonroster.com/pa/county/chester/)
+- [Lancaster County](https://radonroster.com/pa/county/lancaster/)
+- [Lebanon County](https://radonroster.com/pa/county/lebanon/)
+- [Lehigh County](https://radonroster.com/pa/county/lehigh/)
+- [Montgomery County](https://radonroster.com/pa/county/montgomery/)
+- [Schuylkill County](https://radonroster.com/pa/county/schuylkill/)
 
-#### Certified individuals
+### Local hiring guides
 
-* Podolecki, Piotr (mitigation #2885)
+- [Hiring a radon firm in Reading](https://radonroster.com/pa/city/reading-pa/radon-guide/)
 
-#### DEP cert IDs
+## Related guides
 
-mitigation #2885
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2885)
-
-
-### S. J. Watras Inc
-
-✓ PA DEP certifiedMitigation
-
-Boyertown1 certified person
-
-#### Address
-
-* 32 Indian Ln, Boyertown, PA
-
-#### Certified individuals
-
-* Cameron, Paul (mitigation #7579)
-
-#### DEP cert IDs
-
-mitigation #7579
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F7579)
-
-
-### S. J. Watras, Inc.
-
-✓ PA DEP certifiedMitigationTesting
-
-Boyertown3 certified people
-
-#### Address
-
-* 32 Indian Ln, Boyertown, PA
-
-#### Certified individuals
-
-* Berry, James (mitigation #7580)
-* Watras, Michael (mitigation #7111)
-* Watras, Stanley J. (testing #1056, mitigation #1056)
-
-#### DEP cert IDs
-
-mitigation #1056 · mitigation #1057 · mitigation #7111 · mitigation #7580 · testing #1056 · testing #1057
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1056)
-
-
-### Rogers, Keith
-
-✓ PA DEP certifiedMitigation
-
-Douglassville1 certified person
-
-#### Address
-
-* 305 Cameron Dr, Douglassville, PA
-
-#### Certified individuals
-
-* Rogers, Keith (mitigation #3540)
-
-#### DEP cert IDs
-
-mitigation #3540
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3540)
-
-
-## Where can I get radon testing in Berks County, PA? (5 firms)
-
-Want to test your own home first? If you have never tested, you may qualify for a [free radon test kit in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/).
-
-### A-1 Realty Ser
-
-⚠ Name may be cut off in DEP records
-
-✓ PA DEP certifiedTesting
-
-Kutztown1 certified person
-
-#### Address
-
-* Po Box 179, Kutztown, PA
-
-#### Certified individuals
-
-* Zimmerman, Jeffrey (testing #2751)
-
-#### DEP cert IDs
-
-testing #2751
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2751)
-
-
-### A.B.E. Radiation Measurements Labs
-
-✓ PA DEP certifiedLabTesting
-
-Lenhartsville5 certified people
-
-#### Address
-
-* 1005 Old Route 22, Lenhartsville, PA
-
-#### Certified individuals
-
-* Bowers, Joshua (testing #9085)
-* Lamastra, Anthony (testing #0050, lab #0050)
-* Lamastra, Dolores (testing #8014)
-* Steber, Clay (testing #8833)
-* Steber, Jeanette (testing #8834)
-
-#### DEP cert IDs
-
-lab #0048 · lab #0050 · testing #0048 · testing #0050 · testing #8014 · testing #8833 · testing #8834 · testing #9085
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyLab.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/WebTestAlpha.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F0048)
-
-
-### Artigliere, David
-
-✓ PA DEP certifiedTesting
-
-Reading2 certified people
-
-#### Address
-
-* Po Box 4475, Reading, PA
-
-#### Certified individuals
-
-* Artigliere, David (testing #2399)
-* Artigliere, Tina (testing #2398)
-
-#### DEP cert IDs
-
-testing #2398 · testing #2399
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2398)
-
-
-### Melendez, Jarel
-
-✓ PA DEP certifiedTesting
-
-Reading1 certified person
-
-#### Address
-
-* 613 Bingaman St, Reading, PA
-
-#### Certified individuals
-
-* Melendez, Jarel (testing #3605)
-
-#### DEP cert IDs
-
-testing #3605
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3605)
-
-
-### Suburban Property
-
-⚠ Name may be cut off in DEP records
-
-✓ PA DEP certifiedTesting
-
-Temple3 certified people
-
-#### Address
-
-* 4600 Kutztown Rd, Temple, PA
-
-#### Certified individuals
-
-* Becker, Jonathan (testing #8778)
-* Cutrer, Morgan (testing #8830)
-* Stump, Jonathan (testing #8392)
-
-#### DEP cert IDs
-
-testing #8392 · testing #8778 · testing #8830
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/WebTestAlpha.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F8392)
-
-
-## Which counties border Berks County, PA?
-
-[Chester](https://radonroster.com/pa/county/chester/) (18 firms) · [Lancaster](https://radonroster.com/pa/county/lancaster/) (9 firms) · [Lebanon](https://radonroster.com/pa/county/lebanon/) (4 firms) · [Lehigh](https://radonroster.com/pa/county/lehigh/) (11 firms) · [Montgomery](https://radonroster.com/pa/county/montgomery/) (29 firms) · [Schuylkill](https://radonroster.com/pa/county/schuylkill/) (5 firms). Firms often serve across county lines.
-
-Adjacency from U.S. Census Bureau county adjacency file.
-
-## Which Berks County cities have Radon Roster hiring guides?
-
-[Reading](https://radonroster.com/pa/city/reading-pa/) ([guide](https://radonroster.com/pa/city/reading-pa/radon-guide/))
-
-## How do I hire a radon pro in Berks County, PA?
-
-With 51% of 78,443 basement tests at or above 4 pCi/L (above the 37% statewide share), Berks County has 4 DEP-certified mitigation firms based locally.
-
-* **Verify:** check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory), ask for the DEP ID ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call 800-237-2366.
-* **Typical cost:** $800-$1,200 for a mitigation system, national range from the [HomeAdvisor cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-radon-gas/).
-* **Selling or buying:** PA's seller disclosure form asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
-
-Detailed local guides: [How to find a radon expert in Reading](https://radonroster.com/pa/city/reading-pa/radon-guide/)
-
-## Frequently asked questions
-
-**How many certified radon mitigation firms are in Berks County?**
-
-4 DEP-certified firms offering mitigation and 9 certified radon firms in total list a business address in Berks County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Berks County radon tests are high?**
-
-51% of 78,443 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 4.0 pCi/L.
-
-**How much does radon mitigation cost in Berks County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-**Want firms to contact you?**One request to Berks mitigators[Request quotes](https://radonroster.com/quotes/?county=berks)
-
-Data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026. Guides: [What is radon?](https://radonroster.com/what-is-radon/) · [Testing vs mitigation](https://radonroster.com/testing-vs-mitigation/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/)
-
-Our advice
-
-## What should I check before hiring a radon pro in Berks?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How many certified radon mitigation firms are in Berks County?**
-
-4 DEP-certified firms offering mitigation and 9 certified radon firms in total list a business address in Berks County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Berks County radon tests are high?**
-
-51% of 78,443 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 4.0 pCi/L.
-
-**How much does radon mitigation cost in Berks County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
+- [Testing versus mitigation](https://radonroster.com/testing-vs-mitigation/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

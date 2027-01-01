@@ -1,558 +1,74 @@
 ---
-title: "Radon Testing & Mitigation in Canonsburg, PA | Radon Roster"
-description: "29% of 9,725 basement radon tests in Canonsburg, PA were at or above 4 pCi/L (PA DEP data). Find DEP-certified radon testers and mitigators nearby."
+title: "Radon Testing in Canonsburg, PA: Results & Certified Firms"
+description: "29% of 9,725 basement radon tests in Canonsburg, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/city/canonsburg-pa/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Cities](https://radonroster.com/pa/cities/)›Canonsburg
+[Pennsylvania](https://radonroster.com/) / [Washington County](https://radonroster.com/pa/county/washington/) / Canonsburg
 
-# Radon testing & mitigation in Canonsburg, PA
+# Radon testing in Canonsburg, PA
 
-**Quick answer:** For homeowners, buyers and sellers in Canonsburg, PA: 29% of 9,725 basement radon tests with a Canonsburg address in PA DEP's records were at or above EPA's 4 pCi/L action level, lower than Washington County (34%) and below the statewide 37%. Lower odds aren't a pass: neighboring houses can test very differently. Test first; if you're at 4 pCi/L or higher, hire a PA DEP-certified mitigator. Radon Roster lists 4 certified firms based in Canonsburg, and you can [request free quotes through Radon Roster](https://radonroster.com/quotes/?city=canonsburg).
+Canonsburg is in Washington County. 4 PA DEP-certified radon firms are based in Canonsburg. The directory below also includes nearby firms.
 
-Canonsburg sits in Washington County. In the PA DEP test dataset, 9,725 basement radon tests carry a Canonsburg address. Their median was **2.6 pCi/L**, and **29%** came in at or above EPA's 4 pCi/L action level. Across all of Washington County it was 34%, and statewide 37%. Even where the average is lower, neighboring houses can test very differently, so every home should be tested.
+Updated Jan 1, 2027
 
-## Canonsburg radon test data
+## Radon test results in Canonsburg
 
-Canonsburg**29%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 9,725 | 29% | 2.6 |
+| First floor | 2,316 | 21% | 1.8 |
 
-Washington Co.**34%**
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes. City figures use the municipality or mailing-address name.
 
-Statewide**37%**
+Across Washington County, 34% of basement tests were at or above EPA's action level; statewide, the share was 37%.
 
-Share of basement tests ≥ 4 pCi/L
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**2.6**median pCi/L
+## Certified radon firms for Canonsburg
 
-**9,725**tests on record
+- [Alpha Radon](https://radonroster.com/pa/firms/alpha-radon-llc-f3321/): Mitigation · Testing · Aliquippa · Beaver County · 5.0/5 from 209 Google reviews · Top rated · DEP #3322
+- [Restoration Contracting Services In](https://radonroster.com/pa/firms/restoration-contracting-services-in-f3219/): Mitigation · Testing · New Kensington · Westmoreland County · 4.9/5 from 175 Google reviews · Top rated · DEP #3219
+- [Mark Jaworski](https://radonroster.com/pa/firms/mark-jaworski-f2935/): Testing · Canonsburg · 4.9/5 from 18 Google reviews · DEP #2935
+- [Home Radon Pros](https://radonroster.com/pa/firms/home-radon-pros-f3238/): Mitigation · Testing · Venetia · 4.8/5 from 22 Google reviews · Top rated · DEP #3238
+- [Heritage Home Insp](https://radonroster.com/pa/firms/heritage-home-insp-f9003/): Testing · Canonsburg · 4.6/5 from 19 Google reviews · DEP #9003
+- [Heritage Home Inspectors](https://radonroster.com/pa/firms/heritage-home-inspectors-f3335/): Testing · Canonsburg · 4.6/5 from 19 Google reviews · DEP #3335
+- [Jon Shaffer](https://radonroster.com/pa/firms/jon-shaffer-f2499/): Mitigation · Pittsburgh · Allegheny County · 4.0/5 from 1 Google review · DEP #2499
+- [Radon Detection and Control](https://radonroster.com/pa/firms/radon-detection-and-control-f0492/): Mitigation · Testing · South Heights · Beaver County · 3.5/5 from 30 Google reviews · DEP #0492
+- [Alexander Martin](https://radonroster.com/pa/firms/alexander-martin-f3631/): Mitigation · Testing · New Florence · Westmoreland County · DEP #3631
+- [Brian C. Bacchus](https://radonroster.com/pa/firms/brian-c-bacchus-f1771/): Mitigation · Testing · Wexford · Allegheny County · DEP #1771
+- [Jerry A. Petrill](https://radonroster.com/pa/firms/jerry-a-petrill-f1801/): Mitigation · Greensburg · Westmoreland County · DEP #1801
+- [Joseph Lydic](https://radonroster.com/pa/firms/joseph-lydic-f3397/): Testing · Canonsburg · DEP #3397
+- [Main Street Radon Remediation](https://radonroster.com/pa/firms/main-street-radon-remediation-f3689/): Mitigation · Testing · Irwin · Westmoreland County · DEP #3689
+- [Mathew Blank](https://radonroster.com/pa/firms/mathew-blank-f3696/): Mitigation · Trafford · Westmoreland County · DEP #3696
+- [Paul Muller](https://radonroster.com/pa/firms/paul-muller-f3326/): Mitigation · Freedom · Beaver County · DEP #3326
+- [Robert Scott Klein Jr.](https://radonroster.com/pa/firms/robert-scott-klein-jr-f2880/): Testing · Mcmurray · DEP #2880
+- [Steel City Radon](https://radonroster.com/pa/firms/steel-city-radon-f2002/): Mitigation · Pittsburgh · Allegheny County · DEP #2002
+- [Steven Buffone](https://radonroster.com/pa/firms/steven-buffone-f3700/): Mitigation · Testing · Pittsburgh · Allegheny County · DEP #3700
+- [Tayzak](https://radonroster.com/pa/firms/tayzak-inc-f8854/): Testing · Mc Donald · DEP #8854
 
-**4**firms based here
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-City figures come from the municipality / mailing-address name in [PA DEP's Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (computed 2026-10-11). They count tests, not homes.
+## Before you hire
 
-Below are the PA DEP-certified firms with a business address in Canonsburg, then other firms in Washington County, then mitigation firms in the counties next door. Certified pros often travel, so ask each one whether they cover your street.
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-[**Read the Canonsburg radon hiring guide →**](https://radonroster.com/pa/city/canonsburg-pa/radon-guide/) (how to verify certification, questions to ask, costs, FAQ)
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-## Which certified radon firms are based in Canonsburg, PA? (4)
+**Get quotes for Canonsburg**
 
-Radon Roster lists 4 PA DEP-certified radon firms with a business address in Canonsburg; none of them is certified for mitigation, so see the county and neighboring-county lists for installers.
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-Mitigation 0[Testing4](#local-testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+[Get free quotes](https://radonroster.com/quotes/?county=washington)
 
-## Where can I get radon testing in Canonsburg, PA? (4 firms)
+## Nearby areas
 
-### Heritage Home Insp
+- [Washington County](https://radonroster.com/pa/county/washington/)
+- [Greensburg](https://radonroster.com/pa/city/greensburg-pa/)
+- [Pittsburgh](https://radonroster.com/pa/city/pittsburgh-pa/)
 
-⚠ Name may be cut off in DEP records
+## Related guides
 
-✓ PA DEP certifiedTesting
-
-Canonsburg1 certified person
-
-#### Address
-
-* 1148 Meadow Brook Drive, Canonsburg, PA
-
-#### Certified individuals
-
-* Sobetsky, Cami (testing #9003)
-
-#### DEP cert IDs
-
-testing #9003
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/WebTestAlpha.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F9003)
-
-
-### Heritage Home Inspectors
-
-✓ PA DEP certifiedTesting
-
-Canonsburg3 certified people
-
-#### Address
-
-* 1148 Meadowbrook Dr, Canonsburg, PA
-
-#### Certified individuals
-
-* Clifford, Tyler (testing #9076)
-* Morris, Stephen (testing #3335)
-* Morris,Evan (testing #9131)
-
-#### DEP cert IDs
-
-testing #3335 · testing #3569 · testing #9076 · testing #9131
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3335)
-
-
-### Jaworski, Mark
-
-✓ PA DEP certifiedTesting
-
-Canonsburg1 certified person
-
-#### Address
-
-* 75 Putorti Ln, Canonsburg, PA
-
-#### Certified individuals
-
-* Jaworski, Mark (testing #2935)
-
-#### DEP cert IDs
-
-testing #2935
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2935)
-
-
-### Lydic, Joseph
-
-✓ PA DEP certifiedTesting
-
-Canonsburg1 certified person
-
-#### Address
-
-* 3935 Washington Rd., Canonsburg, PA
-
-#### Certified individuals
-
-* Lydic, Joseph (testing #3397)
-
-#### DEP cert IDs
-
-testing #3397
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3397)
-
-
-## Which other certified radon firms are in Washington County? (3)
-
-Radon Roster lists 3 more PA DEP-certified firms elsewhere in Washington County. Certified pros often travel, so ask whether they cover your street in Canonsburg.
-
-[Mitigation1](#county-mitigation)[Testing2](#county-testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
-
-## Who else installs radon mitigation systems in Washington County? (1 firm)
-
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
-
-### Home Radon Pros
-
-✓ PA DEP certifiedMitigationTesting
-
-Venetia9 certified people
-
-#### Address
-
-* 549 Mccombs Rd, Venetia, PA
-
-#### Certified individuals
-
-* Anesin, Richard (mitigation #7704)
-* Broomhead, Steven (mitigation #7673)
-* Kail, Alexander (mitigation #7703)
-* Kail, William (testing #3238, mitigation #3238)
-* Kail, William Jr. (mitigation #7674)
-* Lanham, Joshua (mitigation #7602)
-* Mcauley, Daniel (mitigation #7600)
-* Mihalik, Joseph (mitigation #7264)
-* Moon, Ethan (mitigation #7718)
-
-#### DEP cert IDs
-
-mitigation #3238 · mitigation #3476 · mitigation #7264 · mitigation #7600 · mitigation #7602 · mitigation #7673 · mitigation #7674 · mitigation #7703 · mitigation #7704 · mitigation #7718 · testing #3238
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3238)
-
-
-## Where else can I get radon testing in Washington County? (2 firms)
-
-### Tayzak Inc
-
-✓ PA DEP certifiedTesting
-
-Mc Donald1 certified person
-
-#### Address
-
-* 523 Burnside Rd, Mc Donald, PA
-
-#### Certified individuals
-
-* Bellhy, Thomas (testing #8854)
-
-#### DEP cert IDs
-
-testing #8854
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/WebTestAlpha.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F8854)
-
-
-### Klein Jr., Robert Scott
-
-✓ PA DEP certifiedTesting
-
-Mcmurray1 certified person
-
-#### Address
-
-* 4017 Washington Rd, Mcmurray, PA
-
-#### Certified individuals
-
-* Klein Jr., Robert Scott (testing #2880)
-
-#### DEP cert IDs
-
-testing #2880
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2880)
-
-
-## Which radon mitigation firms near Canonsburg are in neighboring counties? (12)
-
-12 PA DEP-certified mitigation firms are based in counties next to Washington County. Ask each one whether it serves your address in Canonsburg.
-
-### Bacchus, Brian C.
-
-✓ PA DEP certifiedMitigationTestingAllegheny County
-
-Wexford1 certified person
-
-#### Address
-
-* 125 Twin Oaks Dr, Wexford, PA
-
-#### Certified individuals
-
-* Bacchus, Brian C. (testing #1771, mitigation #1771)
-
-#### DEP cert IDs
-
-mitigation #1771 · testing #1771
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1771)
-
-
-### Buffone, Steven
-
-✓ PA DEP certifiedMitigationTestingAllegheny County
-
-Pittsburgh1 certified person
-
-#### Address
-
-* 301 S Hills Vlg, Pittsburgh, PA
-
-#### Certified individuals
-
-* Buffone, Steven (testing #3700, mitigation #3700)
-
-#### DEP cert IDs
-
-mitigation #3700 · testing #3700
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3700)
-
-
-### Shaffer, Jon
-
-✓ PA DEP certifiedMitigationAllegheny County
-
-Pittsburgh1 certified person
-
-#### Address
-
-* 1115 Cornell St, Pittsburgh, PA
-
-#### Certified individuals
-
-* Shaffer, Jon (mitigation #2499)
-
-#### DEP cert IDs
-
-mitigation #2499
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2499)
-
-
-### Steel City Radon
-
-✓ PA DEP certifiedMitigationAllegheny County
-
-Pittsburgh2 certified people
-
-#### Address
-
-* 1223 Southgate Dr, Pittsburgh, PA
-
-#### Certified individuals
-
-* Nowicki, Michael (mitigation #2038)
-* Nowicki, Susan (mitigation #7315)
-
-#### DEP cert IDs
-
-mitigation #2002 · mitigation #2038 · mitigation #7315
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2002)
-
-
-### Alpha Radon, LLC
-
-✓ PA DEP certifiedMitigationTestingBeaver County
-
-Aliquippa2 certified people
-
-#### Address
-
-* 121 Cottonwood Dr, Aliquippa, PA
-
-#### Certified individuals
-
-* Hoenig, Bryce (mitigation #3322)
-* Micco, Alexander (testing #3321)
-
-#### DEP cert IDs
-
-mitigation #3322 · testing #3321
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3321)
-
-
-### Muller, Paul
-
-✓ PA DEP certifiedMitigationBeaver County
-
-Freedom1 certified person
-
-#### Address
-
-* 156 Ridge Ave, Freedom, PA
-
-#### Certified individuals
-
-* Muller, Paul (mitigation #3326)
-
-#### DEP cert IDs
-
-mitigation #3326
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3326)
-
-
-### Radon Detection And Control
-
-✓ PA DEP certifiedMitigationTestingBeaver County
-
-South Heights15 certified people
-
-#### Address
-
-* Po Box 419, South Heights, PA
-
-#### Certified individuals
-
-* Adams, John (mitigation #7524)
-* Bertko, Kenneth (mitigation #7727)
-* Garofalo, Ronald (mitigation #7089, testing #8379)
-* Helms, David (mitigation #7669)
-* Hughes, Victor (mitigation #7172)
-* Krasinski, Don (mitigation #7093)
-* Krasinski, Joe (mitigation #7521)
-* Krasinski, Paul (mitigation #7094)
-* Mallon, John B., Jr. (testing #0492, mitigation #0492)
-* Mallon, Robert (mitigation #3027, testing #8684)
-* Mycyk, Nate (mitigation #7092)
-* Norton, Eric (mitigation #7670)
-* Payne, Randy (testing #9078)
-* Taylor, Skylan (mitigation #7696)
-* Veon, Faith (testing #8810)
-
-#### DEP cert IDs
-
-mitigation #0492 · mitigation #0493 · mitigation #3027 · mitigation #7089 · mitigation #7092 · mitigation #7093 · mitigation #7094 · mitigation #7172 · mitigation #7521 · mitigation #7524 · mitigation #7669 · mitigation #7670 · mitigation #7696 · mitigation #7727 · testing #0492 · testing #0493 · testing #8379 · testing #8684 · testing #8810 · testing #9078
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F0492)
-
-
-### Blank, Mathew
-
-✓ PA DEP certifiedMitigationWestmoreland County
-
-Trafford1 certified person
-
-#### Address
-
-* 120 Loyola Ln, Trafford, PA
-
-#### Certified individuals
-
-* Blank, Mathew (mitigation #3696)
-
-#### DEP cert IDs
-
-mitigation #3696
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3696)
-
-
-### Main Street Radon Remediation
-
-✓ PA DEP certifiedMitigationTestingWestmoreland County
-
-Irwin1 certified person
-
-#### Address
-
-* 13610 Lincoln Way, Irwin, PA
-
-#### Certified individuals
-
-* Warhold, Chad (testing #3689, mitigation #3689)
-
-#### DEP cert IDs
-
-mitigation #3689 · mitigation #3690 · testing #3689 · testing #3690
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3689)
-
-
-### Martin, Alexander
-
-✓ PA DEP certifiedMitigationTestingWestmoreland County
-
-New Florence1 certified person
-
-#### Address
-
-* 156 N View Hts, New Florence, PA
-
-#### Certified individuals
-
-* Martin, Alexander (testing #3631, mitigation #3631)
-
-#### DEP cert IDs
-
-mitigation #3631 · testing #3631
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3631)
-
-
-### Petrill, Jerry A.
-
-✓ PA DEP certifiedMitigationWestmoreland County
-
-Greensburg1 certified person
-
-#### Address
-
-* 290 Forbes Trail Rd, Greensburg, PA
-
-#### Certified individuals
-
-* Petrill, Jerry A. (mitigation #1801)
-
-#### DEP cert IDs
-
-mitigation #1801
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1801)
-
-
-### Restoration Contracting Services In
-
-⚠ Name may be cut off in DEP records
-
-✓ PA DEP certifiedMitigationTestingWestmoreland County
-
-New Kensington3 certified people
-
-#### Address
-
-* 720 Anderson St, New Kensington, PA
-
-#### Certified individuals
-
-* Angelini, Kenneth (mitigation #7534)
-* Bonura, Jr., Michael (testing #3219, mitigation #3219)
-* Bonura, Zeke (mitigation #7650)
-
-#### DEP cert IDs
-
-mitigation #3219 · mitigation #3220 · mitigation #7534 · mitigation #7650 · testing #3219
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3219)
-
-
-## Washington County radon test data
-
-Washington**34%**
-
-Statewide**37%**
-
-Share of basement tests ≥ 4 pCi/L
-
-**2.9**median basement pCi/L
-
-**38,759**basement tests on record
-
-**#54**of 67 PA counties by share ≥ 4
-
-First floor: **21%** of 2,316 tests ≥ 4 pCi/L, median 1.8
-
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
-
-[All Washington County listings →](https://radonroster.com/pa/county/washington/) · [Canonsburg radon guide](https://radonroster.com/pa/city/canonsburg-pa/radon-guide/)
-
-**Want firms to contact you?**One request to Canonsburg mitigators[Request quotes](https://radonroster.com/quotes/?city=canonsburg)
-
-## Which cities near Canonsburg have radon pages?
-
-[Greensburg](https://radonroster.com/pa/city/greensburg-pa/) · [Pittsburgh](https://radonroster.com/pa/city/pittsburgh-pa/)
-
-Firm data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026; test statistics computed 2026-10-11 from PA DEP's Radon Test Results.
-
-Our advice
-
-## What should I check before hiring a radon pro in Canonsburg?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How common is high radon in Canonsburg, PA?**
-
-29% of 9,725 basement radon tests with a Canonsburg address in PA DEP's records were at or above EPA's 4 pCi/L action level (median 2.6 pCi/L). Statewide the share is 37%. Only a test tells you your home's level.
-
-**Which DEP-certified radon firms are in or near Canonsburg?**
-
-Radon Roster lists 4 PA DEP-certified firms based in Canonsburg, 3 more elsewhere in Washington County and 12 mitigation firms in neighboring counties. Check any firm's cert ID in the PA DEP Radon Services Directory or call 800-237-2366.
-
-**What radon level should be fixed?**
-
-EPA recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
-
-**How much does radon mitigation cost near Canonsburg?**
-
-We don't have Canonsburg-specific price data. PA DEP says most radon mitigation systems typically cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-More guides: [Canonsburg radon hiring guide](https://radonroster.com/pa/city/canonsburg-pa/radon-guide/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/) · [Free test kits](https://radonroster.com/free-radon-test-kit-pennsylvania/) · [Mitigation in PA](https://radonroster.com/radon-mitigation-pennsylvania/) · [What is radon?](https://radonroster.com/what-is-radon/)
-
-Nearby city pages[Greensburg](https://radonroster.com/pa/city/greensburg-pa/) · [Pittsburgh](https://radonroster.com/pa/city/pittsburgh-pa/)
+- [How to hire a radon firm in Canonsburg](https://radonroster.com/pa/city/canonsburg-pa/radon-guide/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

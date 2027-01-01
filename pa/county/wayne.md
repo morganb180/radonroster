@@ -1,194 +1,71 @@
 ---
-title: "Radon Testing & Mitigation in Wayne County, PA"
-description: "4 DEP-certified radon firms in Wayne County, PA. 29% of 14,704 basement tests were at or above 4 pCi/L. See DEP cert IDs and contacts."
+title: "Radon Testing in Wayne County, PA: Results & Certified Firms"
+description: "29% of 14,704 basement radon tests in Wayne County, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/county/wayne/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Counties](https://radonroster.com/pa/counties/)›Wayne
+[Pennsylvania](https://radonroster.com/) / [Counties](https://radonroster.com/pa/counties/) / Wayne
 
-# Radon testing & mitigation in Wayne County, PA
+# Radon testing in Wayne County, PA
 
-29% of basement tests here came back at or above 4 pCi/L, well below the statewide 37%. That means about one in 3 homes tested needs a fix.
+4 PA DEP-certified radon firms list a business address in Wayne County; 1 offers mitigation.
 
-## Wayne County radon test data
+Updated Jan 1, 2027
 
-Wayne**29%**
+## Radon test results in Wayne County
 
-Statewide**37%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 14,704 | 29% | 2.4 |
+| First floor | 2,970 | 11% | 1.2 |
 
-Share of basement tests ≥ 4 pCi/L
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes.
 
-**2.4**median basement pCi/L
+By the share of basement tests at or above EPA's action level, Wayne County ranks #61 of 67 Pennsylvania counties. Statewide, 37% of basement tests were high.
 
-**14,704**basement tests on record
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**#61**of 67 PA counties by share ≥ 4
+## Certified radon firms for Wayne County
 
-First floor: **11%** of 2,970 tests ≥ 4 pCi/L, median 1.2
+- [All in One Home Inspections](https://radonroster.com/pa/firms/all-in-one-home-inspections-inc-f3248/): Testing · Honesdale · 5.0/5 from 47 Google reviews · Top rated · DEP #3248
+- [Daniel Frederici](https://radonroster.com/pa/firms/daniel-frederici-f3580/): Testing · Forest City · 4.9/5 from 159 Google reviews · Top rated · DEP #3580
+- [Northern Radon Solutions](https://radonroster.com/pa/firms/northern-radon-solutions-f3370/): Mitigation · Honesdale · 5.0/5 from 10 Google reviews · DEP #3370
+- [Stephen Scott](https://radonroster.com/pa/firms/stephen-scott-f3588/): Testing · Lake Ariel · DEP #3588
 
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
+### Mitigation firms in nearby counties
 
-**4 DEP-certified firms** have a business address in Wayne County (1 offer mitigation), with 9 certified individuals between them. [Get free quotes](https://radonroster.com/quotes/?county=wayne)
+- [Randy Knesnik](https://radonroster.com/pa/firms/randy-knesnik-f1880/): Mitigation · Milford · Pike County · 5.0/5 from 7 Google reviews · DEP #1880
+- [Disaster Blaster](https://radonroster.com/pa/firms/disaster-blaster-inc-f2848/): Mitigation · Scranton · Lackawanna County · 4.7/5 from 63 Google reviews · Top rated · DEP #2848
+- [Jim Kotz](https://radonroster.com/pa/firms/jim-kotz-f3441/): Mitigation · Clarks Summit · Lackawanna County · 5.0/5 from 4 Google reviews · DEP #3441
+- [A R M Environmental](https://radonroster.com/pa/firms/a-r-m-environmental-llc-f2303/): Mitigation · Testing · Tannersville · Monroe County · 4.4/5 from 24 Google reviews · DEP #2303
+- [Affordable Radon Mitigation](https://radonroster.com/pa/firms/affordable-radon-mitigation-f1716/): Mitigation · Scott Township · Lackawanna County · DEP #1716
+- [Benjamin Levine](https://radonroster.com/pa/firms/benjamin-levine-f3656/): Mitigation · East Stroudsburg · Monroe County · DEP #3656
 
-[Mitigation1](#mitigation)[Testing3](#testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-## Who installs radon mitigation systems in Wayne County, PA? (1 firm)
+## Before you hire
 
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-### Northern Radon Solutions
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-✓ PA DEP certifiedMitigation
+If you are selling, Pennsylvania's [seller disclosure form](https://radonroster.com/pa/real-estate-radon-disclosure/) asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
 
-Honesdale4 certified people
+**Get quotes for Wayne County**
 
-#### Address
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-* 152 Bunnell Pond Rd, Honesdale, PA
+[Get free quotes](https://radonroster.com/quotes/?county=wayne)
 
-#### Certified individuals
+## Nearby areas
 
-* Carmody, Robert (mitigation #3491)
-* Grossman, Cameron (mitigation #7667)
-* Malti, David (mitigation #7612)
-* Mchugh, Robert (mitigation #7666)
+- [Lackawanna County](https://radonroster.com/pa/county/lackawanna/)
+- [Monroe County](https://radonroster.com/pa/county/monroe/)
+- [Pike County](https://radonroster.com/pa/county/pike/)
+- [Susquehanna County](https://radonroster.com/pa/county/susquehanna/)
 
-#### DEP cert IDs
+## Related guides
 
-mitigation #3370 · mitigation #3491 · mitigation #7612 · mitigation #7666 · mitigation #7667
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3370)
-
-
-## Where can I get radon testing in Wayne County, PA? (3 firms)
-
-Want to test your own home first? If you have never tested, you may qualify for a [free radon test kit in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/).
-
-### Frederici, Daniel
-
-✓ PA DEP certifiedTesting
-
-Forest City1 certified person
-
-#### Address
-
-* 395 Brace Brook Rd, Forest City, PA
-
-#### Certified individuals
-
-* Frederici, Daniel (testing #3580)
-
-#### DEP cert IDs
-
-testing #3580
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3580)
-
-
-### All In One Home Inspections, Inc.
-
-✓ PA DEP certifiedTesting
-
-Honesdale3 certified people
-
-#### Address
-
-* 1029 Main St Ste 2, Honesdale, PA
-
-#### Certified individuals
-
-* Russell, Cody (testing #8755)
-* Russell, Lynne (testing #9056)
-* Russell, Patrick (testing #3627)
-
-#### DEP cert IDs
-
-testing #3248 · testing #3627 · testing #8755 · testing #9056
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3248)
-
-
-### Scott, Stephen
-
-✓ PA DEP certifiedTesting
-
-Lake Ariel1 certified person
-
-#### Address
-
-* 678 Stock Farm Rd, Lake Ariel, PA
-
-#### Certified individuals
-
-* Scott, Stephen (testing #3588)
-
-#### DEP cert IDs
-
-testing #3588
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3588)
-
-
-## Which counties border Wayne County, PA?
-
-[Lackawanna](https://radonroster.com/pa/county/lackawanna/) (9 firms) · [Monroe](https://radonroster.com/pa/county/monroe/) (11 firms) · [Pike](https://radonroster.com/pa/county/pike/) (7 firms) · [Susquehanna](https://radonroster.com/pa/county/susquehanna/) (1 firms). Firms often serve across county lines.
-
-Adjacency from U.S. Census Bureau county adjacency file.
-
-## How do I hire a radon pro in Wayne County, PA?
-
-With 29% of 14,704 basement tests at or above 4 pCi/L (below the 37% statewide share), Wayne County has 1 DEP-certified mitigation firm based locally.
-
-* **Verify:** check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory), ask for the DEP ID ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call 800-237-2366.
-* **Typical cost:** $800-$1,200 for a mitigation system, national range from the [HomeAdvisor cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-radon-gas/).
-* **Selling or buying:** PA's seller disclosure form asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
-
-## Frequently asked questions
-
-**How many certified radon mitigation firms are in Wayne County?**
-
-1 DEP-certified firms offering mitigation and 4 certified radon firms in total list a business address in Wayne County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Wayne County radon tests are high?**
-
-29% of 14,704 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 2.4 pCi/L.
-
-**How much does radon mitigation cost in Wayne County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-**Want firms to contact you?**One request to Wayne mitigators[Request quotes](https://radonroster.com/quotes/?county=wayne)
-
-Data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026. Guides: [What is radon?](https://radonroster.com/what-is-radon/) · [Testing vs mitigation](https://radonroster.com/testing-vs-mitigation/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/)
-
-Our advice
-
-## What should I check before hiring a radon pro in Wayne?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How many certified radon mitigation firms are in Wayne County?**
-
-1 DEP-certified firms offering mitigation and 4 certified radon firms in total list a business address in Wayne County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Wayne County radon tests are high?**
-
-29% of 14,704 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 2.4 pCi/L.
-
-**How much does radon mitigation cost in Wayne County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
+- [Testing versus mitigation](https://radonroster.com/testing-vs-mitigation/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

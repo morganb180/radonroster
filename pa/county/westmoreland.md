@@ -1,475 +1,83 @@
 ---
-title: "Radon Testing & Mitigation in Westmoreland County, PA"
-description: "17 DEP-certified radon firms in Westmoreland County, PA. 40% of 66,800 basement tests were at or above 4 pCi/L. See DEP cert IDs and contacts."
+title: "Radon Testing in Westmoreland County, PA: Results & Certified Firms"
+description: "40% of 66,800 basement radon tests in Westmoreland County, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/county/westmoreland/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Counties](https://radonroster.com/pa/counties/)›Westmoreland
+[Pennsylvania](https://radonroster.com/) / [Counties](https://radonroster.com/pa/counties/) / Westmoreland
 
-# Radon testing & mitigation in Westmoreland County, PA
+# Radon testing in Westmoreland County, PA
 
-40% of basement tests here came back at or above 4 pCi/L, above the statewide 37%. That means about one in 3 homes tested needs a fix.
+17 PA DEP-certified radon firms list a business address in Westmoreland County; 5 offer mitigation.
 
-## Westmoreland County radon test data
+Updated Jan 1, 2027
 
-Westmoreland**40%**
+## Radon test results in Westmoreland County
 
-Statewide**37%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 66,800 | 40% | 3.2 |
+| First floor | 4,116 | 25% | 1.9 |
 
-Share of basement tests ≥ 4 pCi/L
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes.
 
-**3.2**median basement pCi/L
+By the share of basement tests at or above EPA's action level, Westmoreland County ranks #48 of 67 Pennsylvania counties. Statewide, 37% of basement tests were high.
 
-**66,800**basement tests on record
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**#48**of 67 PA counties by share ≥ 4
+## Certified radon firms for Westmoreland County
 
-First floor: **25%** of 4,116 tests ≥ 4 pCi/L, median 1.9
+- [Liberty Inspectors](https://radonroster.com/pa/firms/liberty-inspectors-f3363/): Testing · North Huntingdon · 4.9/5 from 226 Google reviews · Top rated · DEP #3363
+- [Restoration Contracting Services In](https://radonroster.com/pa/firms/restoration-contracting-services-in-f3219/): Mitigation · Testing · New Kensington · 4.9/5 from 175 Google reviews · Top rated · DEP #3219
+- [Brian Brucker](https://radonroster.com/pa/firms/brian-brucker-f3001/): Testing · Export · 4.9/5 from 27 Google reviews · Top rated · DEP #3001
+- [Patrick Mcmanus](https://radonroster.com/pa/firms/patrick-mcmanus-f3264/): Testing · North Huntingdon · 5.0/5 from 3 Google reviews · DEP #3264
+- [Andrew Joseph](https://radonroster.com/pa/firms/andrew-joseph-f3299/): Testing · Greensburg · 3.6/5 from 16 Google reviews · DEP #3299
+- [Alexander Martin](https://radonroster.com/pa/firms/alexander-martin-f3631/): Mitigation · Testing · New Florence · DEP #3631
+- [Bryan Cole](https://radonroster.com/pa/firms/bryan-cole-f1656/): Testing · Trafford · DEP #1656
+- [Celia Rajkovich](https://radonroster.com/pa/firms/celia-rajkovich-f2258/): Testing · Lab kits · Derry · DEP #2258
+- [Christopher Thomas](https://radonroster.com/pa/firms/christopher-thomas-f3646/): Testing · Greensburg · DEP #3646
+- [Donald Lucas](https://radonroster.com/pa/firms/donald-lucas-f3662/): Testing · Youngwood · DEP #3662
+- [Jerry A. Petrill](https://radonroster.com/pa/firms/jerry-a-petrill-f1801/): Mitigation · Greensburg · DEP #1801
+- [Jonathan J Helman](https://radonroster.com/pa/firms/jonathan-j-helman-f3547/): Testing · Rostraver Twp · DEP #3547
+- [Main Street Radon Remediation](https://radonroster.com/pa/firms/main-street-radon-remediation-f3689/): Mitigation · Testing · Irwin · DEP #3689
+- [Mathew Blank](https://radonroster.com/pa/firms/mathew-blank-f3696/): Mitigation · Trafford · DEP #3696
+- [Nathan Braden](https://radonroster.com/pa/firms/nathan-braden-f3455/): Testing · Derry · DEP #3455
+- [Thomas Grove](https://radonroster.com/pa/firms/thomas-grove-f3025/): Testing · Irwin · DEP #3025
+- [Yvonne Sorovacu](https://radonroster.com/pa/firms/yvonne-sorovacu-f3660/): Testing · Harrison City · DEP #3660
 
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-**17 DEP-certified firms** have a business address in Westmoreland County (5 offer mitigation), with 22 certified individuals between them. [Get free quotes](https://radonroster.com/quotes/?county=westmoreland)
+## Before you hire
 
-[Mitigation5](#mitigation)[Testing12](#testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-## Who installs radon mitigation systems in Westmoreland County, PA? (5 firms)
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
+If you are selling, Pennsylvania's [seller disclosure form](https://radonroster.com/pa/real-estate-radon-disclosure/) asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
 
-### Petrill, Jerry A.
+**Get quotes for Westmoreland County**
 
-✓ PA DEP certifiedMitigation
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-Greensburg1 certified person
+[Get free quotes](https://radonroster.com/quotes/?county=westmoreland)
 
-#### Address
+## Nearby areas
 
-* 290 Forbes Trail Rd, Greensburg, PA
+- [Greensburg](https://radonroster.com/pa/city/greensburg-pa/)
+- [Allegheny County](https://radonroster.com/pa/county/allegheny/)
+- [Armstrong County](https://radonroster.com/pa/county/armstrong/)
+- [Cambria County](https://radonroster.com/pa/county/cambria/)
+- [Fayette County](https://radonroster.com/pa/county/fayette/)
+- [Indiana County](https://radonroster.com/pa/county/indiana/)
+- [Somerset County](https://radonroster.com/pa/county/somerset/)
+- [Washington County](https://radonroster.com/pa/county/washington/)
 
-#### Certified individuals
+### Local hiring guides
 
-* Petrill, Jerry A. (mitigation #1801)
+- [Hiring a radon firm in Greensburg](https://radonroster.com/pa/city/greensburg-pa/radon-guide/)
 
-#### DEP cert IDs
+## Related guides
 
-mitigation #1801
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1801)
-
-
-### Main Street Radon Remediation
-
-✓ PA DEP certifiedMitigationTesting
-
-Irwin1 certified person
-
-#### Address
-
-* 13610 Lincoln Way, Irwin, PA
-
-#### Certified individuals
-
-* Warhold, Chad (testing #3689, mitigation #3689)
-
-#### DEP cert IDs
-
-mitigation #3689 · mitigation #3690 · testing #3689 · testing #3690
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3689)
-
-
-### Martin, Alexander
-
-✓ PA DEP certifiedMitigationTesting
-
-New Florence1 certified person
-
-#### Address
-
-* 156 N View Hts, New Florence, PA
-
-#### Certified individuals
-
-* Martin, Alexander (testing #3631, mitigation #3631)
-
-#### DEP cert IDs
-
-mitigation #3631 · testing #3631
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3631)
-
-
-### Restoration Contracting Services In
-
-⚠ Name may be cut off in DEP records
-
-✓ PA DEP certifiedMitigationTesting
-
-New Kensington3 certified people
-
-#### Address
-
-* 720 Anderson St, New Kensington, PA
-
-#### Certified individuals
-
-* Angelini, Kenneth (mitigation #7534)
-* Bonura, Jr., Michael (testing #3219, mitigation #3219)
-* Bonura, Zeke (mitigation #7650)
-
-#### DEP cert IDs
-
-mitigation #3219 · mitigation #3220 · mitigation #7534 · mitigation #7650 · testing #3219
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3219)
-
-
-### Blank, Mathew
-
-✓ PA DEP certifiedMitigation
-
-Trafford1 certified person
-
-#### Address
-
-* 120 Loyola Ln, Trafford, PA
-
-#### Certified individuals
-
-* Blank, Mathew (mitigation #3696)
-
-#### DEP cert IDs
-
-mitigation #3696
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3696)
-
-
-## Where can I get radon testing in Westmoreland County, PA? (12 firms)
-
-Want to test your own home first? If you have never tested, you may qualify for a [free radon test kit in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/).
-
-### Braden, Nathan
-
-✓ PA DEP certifiedTesting
-
-Derry1 certified person
-
-#### Address
-
-* 307 Pandora Rd, Derry, PA
-
-#### Certified individuals
-
-* Braden, Nathan (testing #3455)
-
-#### DEP cert IDs
-
-testing #3455
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3455)
-
-
-### Rajkovich, Celia
-
-✓ PA DEP certifiedLabTesting
-
-Derry1 certified person
-
-#### Address
-
-* 122 W 5Th Ave, Derry, PA
-
-#### Certified individuals
-
-* Rajkovich, Celia (testing #2258, lab #2258)
-
-#### DEP cert IDs
-
-lab #2258 · testing #2258
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyLab.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2258)
-
-
-### Brucker, Brian
-
-✓ PA DEP certifiedTesting
-
-Export1 certified person
-
-#### Address
-
-* 2376 Mount Vernon Ave, Export, PA
-
-#### Certified individuals
-
-* Brucker, Brian (testing #3001)
-
-#### DEP cert IDs
-
-testing #3001
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3001)
-
-
-### Joseph, Andrew
-
-✓ PA DEP certifiedTesting
-
-Greensburg1 certified person
-
-#### Address
-
-* 1103 Hemingway Dr, Greensburg, PA
-
-#### Certified individuals
-
-* Joseph, Andrew (testing #3299)
-
-#### DEP cert IDs
-
-testing #3299
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3299)
-
-
-### Thomas, Christopher
-
-✓ PA DEP certifiedTesting
-
-Greensburg1 certified person
-
-#### Address
-
-* 640 Keystone St, Greensburg, PA
-
-#### Certified individuals
-
-* Thomas, Christopher (testing #3646)
-
-#### DEP cert IDs
-
-testing #3646
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3646)
-
-
-### Sorovacu, Yvonne
-
-✓ PA DEP certifiedTesting
-
-Harrison City1 certified person
-
-#### Address
-
-* Po Box 137, Harrison City, PA
-
-#### Certified individuals
-
-* Sorovacu, Yvonne (testing #3660)
-
-#### DEP cert IDs
-
-testing #3660
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3660)
-
-
-### Grove, Thomas
-
-✓ PA DEP certifiedTesting
-
-Irwin1 certified person
-
-#### Address
-
-* 118 Dolores Dr, Irwin, PA
-
-#### Certified individuals
-
-* Grove, Thomas (testing #3025)
-
-#### DEP cert IDs
-
-testing #3025
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3025)
-
-
-### Liberty Inspectors
-
-✓ PA DEP certifiedTesting
-
-North Huntingdon4 certified people
-
-#### Address
-
-* 2460 Devlin Ct, North Huntingdon, PA
-
-#### Certified individuals
-
-* Bechtold, Terry (testing #3363)
-* Guglielmo, Dante (testing #9045)
-* King, Jonathan (testing #9125)
-* Metzgar, Elijah (testing #8908)
-
-#### DEP cert IDs
-
-testing #3363 · testing #3394 · testing #8908 · testing #9045 · testing #9125
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3363)
-
-
-### Mcmanus, Patrick
-
-✓ PA DEP certifiedTesting
-
-North Huntingdon1 certified person
-
-#### Address
-
-* 608 Cedardale Dr, North Huntingdon, PA
-
-#### Certified individuals
-
-* Mcmanus, Patrick (testing #3264)
-
-#### DEP cert IDs
-
-testing #3264
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3264)
-
-
-### Helman, Jonathan J
-
-✓ PA DEP certifiedTesting
-
-Rostraver Twp1 certified person
-
-#### Address
-
-* 189 Valley View Dr, Rostraver Twp, PA
-
-#### Certified individuals
-
-* Helman, Jonathan J (testing #3547)
-
-#### DEP cert IDs
-
-testing #3547
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3547)
-
-
-### Cole, Bryan
-
-✓ PA DEP certifiedTesting
-
-Trafford1 certified person
-
-#### Address
-
-* 317 Mcwilliams Rd, Trafford, PA
-
-#### Certified individuals
-
-* Cole, Bryan (testing #1656)
-
-#### DEP cert IDs
-
-testing #1656
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1656)
-
-
-### Lucas, Donald
-
-✓ PA DEP certifiedTesting
-
-Youngwood1 certified person
-
-#### Address
-
-* 4 N 3Rd St, Youngwood, PA
-
-#### Certified individuals
-
-* Lucas, Donald (testing #3662)
-
-#### DEP cert IDs
-
-testing #3662
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3662)
-
-
-## Which counties border Westmoreland County, PA?
-
-[Allegheny](https://radonroster.com/pa/county/allegheny/) (44 firms) · [Armstrong](https://radonroster.com/pa/county/armstrong/) (2 firms) · [Cambria](https://radonroster.com/pa/county/cambria/) (4 firms) · [Fayette](https://radonroster.com/pa/county/fayette/) (3 firms) · [Indiana](https://radonroster.com/pa/county/indiana/) (2 firms) · [Somerset](https://radonroster.com/pa/county/somerset/) (1 firms) · [Washington](https://radonroster.com/pa/county/washington/) (7 firms). Firms often serve across county lines.
-
-Adjacency from U.S. Census Bureau county adjacency file.
-
-## Which Westmoreland County cities have Radon Roster hiring guides?
-
-[Greensburg](https://radonroster.com/pa/city/greensburg-pa/) ([guide](https://radonroster.com/pa/city/greensburg-pa/radon-guide/))
-
-## How do I hire a radon pro in Westmoreland County, PA?
-
-With 40% of 66,800 basement tests at or above 4 pCi/L (above the 37% statewide share), Westmoreland County has 5 DEP-certified mitigation firms based locally.
-
-* **Verify:** check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory), ask for the DEP ID ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call 800-237-2366.
-* **Typical cost:** $800-$1,200 for a mitigation system, national range from the [HomeAdvisor cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-radon-gas/).
-* **Selling or buying:** PA's seller disclosure form asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
-
-Detailed local guides: [How to find a radon expert in Greensburg](https://radonroster.com/pa/city/greensburg-pa/radon-guide/)
-
-## Frequently asked questions
-
-**How many certified radon mitigation firms are in Westmoreland County?**
-
-5 DEP-certified firms offering mitigation and 17 certified radon firms in total list a business address in Westmoreland County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Westmoreland County radon tests are high?**
-
-40% of 66,800 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 3.2 pCi/L.
-
-**How much does radon mitigation cost in Westmoreland County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-**Want firms to contact you?**One request to Westmoreland mitigators[Request quotes](https://radonroster.com/quotes/?county=westmoreland)
-
-Data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026. Guides: [What is radon?](https://radonroster.com/what-is-radon/) · [Testing vs mitigation](https://radonroster.com/testing-vs-mitigation/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/)
-
-Our advice
-
-## What should I check before hiring a radon pro in Westmoreland?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How many certified radon mitigation firms are in Westmoreland County?**
-
-5 DEP-certified firms offering mitigation and 17 certified radon firms in total list a business address in Westmoreland County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Westmoreland County radon tests are high?**
-
-40% of 66,800 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 3.2 pCi/L.
-
-**How much does radon mitigation cost in Westmoreland County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
+- [Testing versus mitigation](https://radonroster.com/testing-vs-mitigation/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

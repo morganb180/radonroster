@@ -140,7 +140,7 @@
   /* ---------- listing: filter + sort ---------- */
   var list = $("#list");
   if (list) {
-    var cards = $$(".pcard", list), chips = $$(".toolbar .chip[data-f]"), sortSel = $("#sort"), count = $("#count"), none = $("#none");
+    var cards = $$(".pcard, .rl-firm", list), chips = $$(".toolbar .chip[data-f]"), sortSel = $("#sort"), count = $("#count"), none = $("#none");
     var f = "all";
     var map = { test: "t", testing: "t", mitigation: "m", fix: "m", result: "m", lab: "l", kit: "l" };
     if (map[qs.get("need")]) f = map[qs.get("need")];

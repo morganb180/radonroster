@@ -1,270 +1,80 @@
 ---
-title: "Radon Testing & Mitigation in Washington County, PA"
-description: "7 DEP-certified radon firms in Washington County, PA. 34% of 38,759 basement tests were at or above 4 pCi/L. See DEP cert IDs and contacts."
+title: "Radon Testing in Washington County, PA: Results & Certified Firms"
+description: "34% of 38,759 basement radon tests in Washington County, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/county/washington/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Counties](https://radonroster.com/pa/counties/)›Washington
+[Pennsylvania](https://radonroster.com/) / [Counties](https://radonroster.com/pa/counties/) / Washington
 
-# Radon testing & mitigation in Washington County, PA
+# Radon testing in Washington County, PA
 
-34% of basement tests here came back at or above 4 pCi/L, a little under the statewide 37%. That means about one in 3 homes tested needs a fix.
+7 PA DEP-certified radon firms list a business address in Washington County; 1 offers mitigation.
 
-## Washington County radon test data
+Updated Jan 1, 2027
 
-Washington**34%**
+## Radon test results in Washington County
 
-Statewide**37%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 38,759 | 34% | 2.9 |
+| First floor | 2,316 | 21% | 1.8 |
 
-Share of basement tests ≥ 4 pCi/L
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes.
 
-**2.9**median basement pCi/L
+By the share of basement tests at or above EPA's action level, Washington County ranks #54 of 67 Pennsylvania counties. Statewide, 37% of basement tests were high.
 
-**38,759**basement tests on record
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**#54**of 67 PA counties by share ≥ 4
+## Certified radon firms for Washington County
 
-First floor: **21%** of 2,316 tests ≥ 4 pCi/L, median 1.8
+- [Mark Jaworski](https://radonroster.com/pa/firms/mark-jaworski-f2935/): Testing · Canonsburg · 4.9/5 from 18 Google reviews · DEP #2935
+- [Home Radon Pros](https://radonroster.com/pa/firms/home-radon-pros-f3238/): Mitigation · Testing · Venetia · 4.8/5 from 22 Google reviews · Top rated · DEP #3238
+- [Heritage Home Insp](https://radonroster.com/pa/firms/heritage-home-insp-f9003/): Testing · Canonsburg · 4.6/5 from 19 Google reviews · DEP #9003
+- [Heritage Home Inspectors](https://radonroster.com/pa/firms/heritage-home-inspectors-f3335/): Testing · Canonsburg · 4.6/5 from 19 Google reviews · DEP #3335
+- [Joseph Lydic](https://radonroster.com/pa/firms/joseph-lydic-f3397/): Testing · Canonsburg · DEP #3397
+- [Robert Scott Klein Jr.](https://radonroster.com/pa/firms/robert-scott-klein-jr-f2880/): Testing · Mcmurray · DEP #2880
+- [Tayzak](https://radonroster.com/pa/firms/tayzak-inc-f8854/): Testing · Mc Donald · DEP #8854
 
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
+### Mitigation firms in nearby counties
 
-**7 DEP-certified firms** have a business address in Washington County (1 offer mitigation), with 17 certified individuals between them. [Get free quotes](https://radonroster.com/quotes/?county=washington)
+- [Alpha Radon](https://radonroster.com/pa/firms/alpha-radon-llc-f3321/): Mitigation · Testing · Aliquippa · Beaver County · 5.0/5 from 209 Google reviews · Top rated · DEP #3322
+- [Restoration Contracting Services In](https://radonroster.com/pa/firms/restoration-contracting-services-in-f3219/): Mitigation · Testing · New Kensington · Westmoreland County · 4.9/5 from 175 Google reviews · Top rated · DEP #3219
+- [Jon Shaffer](https://radonroster.com/pa/firms/jon-shaffer-f2499/): Mitigation · Pittsburgh · Allegheny County · 4.0/5 from 1 Google review · DEP #2499
+- [Radon Detection and Control](https://radonroster.com/pa/firms/radon-detection-and-control-f0492/): Mitigation · Testing · South Heights · Beaver County · 3.5/5 from 30 Google reviews · DEP #0492
+- [Alexander Martin](https://radonroster.com/pa/firms/alexander-martin-f3631/): Mitigation · Testing · New Florence · Westmoreland County · DEP #3631
+- [Brian C. Bacchus](https://radonroster.com/pa/firms/brian-c-bacchus-f1771/): Mitigation · Testing · Wexford · Allegheny County · DEP #1771
 
-[Mitigation1](#mitigation)[Testing6](#testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-## Who installs radon mitigation systems in Washington County, PA? (1 firm)
+## Before you hire
 
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-### Home Radon Pros
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-✓ PA DEP certifiedMitigationTesting
+If you are selling, Pennsylvania's [seller disclosure form](https://radonroster.com/pa/real-estate-radon-disclosure/) asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
 
-Venetia9 certified people
+**Get quotes for Washington County**
 
-#### Address
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-* 549 Mccombs Rd, Venetia, PA
+[Get free quotes](https://radonroster.com/quotes/?county=washington)
 
-#### Certified individuals
+## Nearby areas
 
-* Anesin, Richard (mitigation #7704)
-* Broomhead, Steven (mitigation #7673)
-* Kail, Alexander (mitigation #7703)
-* Kail, William (testing #3238, mitigation #3238)
-* Kail, William Jr. (mitigation #7674)
-* Lanham, Joshua (mitigation #7602)
-* Mcauley, Daniel (mitigation #7600)
-* Mihalik, Joseph (mitigation #7264)
-* Moon, Ethan (mitigation #7718)
+- [Canonsburg](https://radonroster.com/pa/city/canonsburg-pa/)
+- [Allegheny County](https://radonroster.com/pa/county/allegheny/)
+- [Beaver County](https://radonroster.com/pa/county/beaver/)
+- [Fayette County](https://radonroster.com/pa/county/fayette/)
+- [Greene County](https://radonroster.com/pa/county/greene/)
+- [Westmoreland County](https://radonroster.com/pa/county/westmoreland/)
 
-#### DEP cert IDs
+### Local hiring guides
 
-mitigation #3238 · mitigation #3476 · mitigation #7264 · mitigation #7600 · mitigation #7602 · mitigation #7673 · mitigation #7674 · mitigation #7703 · mitigation #7704 · mitigation #7718 · testing #3238
+- [Hiring a radon firm in Canonsburg](https://radonroster.com/pa/city/canonsburg-pa/radon-guide/)
 
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3238)
+## Related guides
 
-
-## Where can I get radon testing in Washington County, PA? (6 firms)
-
-Want to test your own home first? If you have never tested, you may qualify for a [free radon test kit in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/).
-
-### Heritage Home Insp
-
-⚠ Name may be cut off in DEP records
-
-✓ PA DEP certifiedTesting
-
-Canonsburg1 certified person
-
-#### Address
-
-* 1148 Meadow Brook Drive, Canonsburg, PA
-
-#### Certified individuals
-
-* Sobetsky, Cami (testing #9003)
-
-#### DEP cert IDs
-
-testing #9003
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/WebTestAlpha.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F9003)
-
-
-### Heritage Home Inspectors
-
-✓ PA DEP certifiedTesting
-
-Canonsburg3 certified people
-
-#### Address
-
-* 1148 Meadowbrook Dr, Canonsburg, PA
-
-#### Certified individuals
-
-* Clifford, Tyler (testing #9076)
-* Morris, Stephen (testing #3335)
-* Morris,Evan (testing #9131)
-
-#### DEP cert IDs
-
-testing #3335 · testing #3569 · testing #9076 · testing #9131
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3335)
-
-
-### Jaworski, Mark
-
-✓ PA DEP certifiedTesting
-
-Canonsburg1 certified person
-
-#### Address
-
-* 75 Putorti Ln, Canonsburg, PA
-
-#### Certified individuals
-
-* Jaworski, Mark (testing #2935)
-
-#### DEP cert IDs
-
-testing #2935
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2935)
-
-
-### Lydic, Joseph
-
-✓ PA DEP certifiedTesting
-
-Canonsburg1 certified person
-
-#### Address
-
-* 3935 Washington Rd., Canonsburg, PA
-
-#### Certified individuals
-
-* Lydic, Joseph (testing #3397)
-
-#### DEP cert IDs
-
-testing #3397
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3397)
-
-
-### Tayzak Inc
-
-✓ PA DEP certifiedTesting
-
-Mc Donald1 certified person
-
-#### Address
-
-* 523 Burnside Rd, Mc Donald, PA
-
-#### Certified individuals
-
-* Bellhy, Thomas (testing #8854)
-
-#### DEP cert IDs
-
-testing #8854
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/WebTestAlpha.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F8854)
-
-
-### Klein Jr., Robert Scott
-
-✓ PA DEP certifiedTesting
-
-Mcmurray1 certified person
-
-#### Address
-
-* 4017 Washington Rd, Mcmurray, PA
-
-#### Certified individuals
-
-* Klein Jr., Robert Scott (testing #2880)
-
-#### DEP cert IDs
-
-testing #2880
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2880)
-
-
-## Which counties border Washington County, PA?
-
-[Allegheny](https://radonroster.com/pa/county/allegheny/) (44 firms) · [Beaver](https://radonroster.com/pa/county/beaver/) (6 firms) · [Fayette](https://radonroster.com/pa/county/fayette/) (3 firms) · [Greene](https://radonroster.com/pa/county/greene/) (0 firms) · [Westmoreland](https://radonroster.com/pa/county/westmoreland/) (17 firms). Firms often serve across county lines.
-
-Adjacency from U.S. Census Bureau county adjacency file.
-
-## Which Washington County cities have Radon Roster hiring guides?
-
-[Canonsburg](https://radonroster.com/pa/city/canonsburg-pa/) ([guide](https://radonroster.com/pa/city/canonsburg-pa/radon-guide/))
-
-## How do I hire a radon pro in Washington County, PA?
-
-With 34% of 38,759 basement tests at or above 4 pCi/L (below the 37% statewide share), Washington County has 1 DEP-certified mitigation firm based locally.
-
-* **Verify:** check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory), ask for the DEP ID ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call 800-237-2366.
-* **Typical cost:** $800-$1,200 for a mitigation system, national range from the [HomeAdvisor cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-radon-gas/).
-* **Selling or buying:** PA's seller disclosure form asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
-
-Detailed local guides: [How to find a radon expert in Canonsburg](https://radonroster.com/pa/city/canonsburg-pa/radon-guide/)
-
-## Frequently asked questions
-
-**How many certified radon mitigation firms are in Washington County?**
-
-1 DEP-certified firms offering mitigation and 7 certified radon firms in total list a business address in Washington County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Washington County radon tests are high?**
-
-34% of 38,759 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 2.9 pCi/L.
-
-**How much does radon mitigation cost in Washington County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-**Want firms to contact you?**One request to Washington mitigators[Request quotes](https://radonroster.com/quotes/?county=washington)
-
-Data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026. Guides: [What is radon?](https://radonroster.com/what-is-radon/) · [Testing vs mitigation](https://radonroster.com/testing-vs-mitigation/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/)
-
-Our advice
-
-## What should I check before hiring a radon pro in Washington?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How many certified radon mitigation firms are in Washington County?**
-
-1 DEP-certified firms offering mitigation and 7 certified radon firms in total list a business address in Washington County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Washington County radon tests are high?**
-
-34% of 38,759 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 2.9 pCi/L.
-
-**How much does radon mitigation cost in Washington County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
+- [Testing versus mitigation](https://radonroster.com/testing-vs-mitigation/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

@@ -1,770 +1,85 @@
 ---
-title: "Radon Testing & Mitigation in Allentown, PA | Radon Roster"
-description: "47% of 29,724 basement radon tests in Allentown, PA were at or above 4 pCi/L (PA DEP data). Find DEP-certified radon testers and mitigators nearby."
+title: "Radon Testing in Allentown, PA: Results & Certified Firms"
+description: "47% of 29,724 basement radon tests in Allentown, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/city/allentown-pa/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Cities](https://radonroster.com/pa/cities/)›Allentown
+[Pennsylvania](https://radonroster.com/) / [Lehigh County](https://radonroster.com/pa/county/lehigh/) / Allentown
 
-# Radon testing & mitigation in Allentown, PA
+# Radon testing in Allentown, PA
 
-**Quick answer:** For homeowners, buyers and sellers in Allentown, PA: 47% of 29,724 basement radon tests with a Allentown address in PA DEP's records were at or above EPA's 4 pCi/L action level, about the same as Lehigh County (47%) and above the statewide 37%. Test first; if you're at 4 pCi/L or higher, hire a PA DEP-certified mitigator. Radon Roster lists 4 certified firms based in Allentown, and you can [request free quotes through Radon Roster](https://radonroster.com/quotes/?city=allentown).
+Allentown is in Lehigh County. 4 PA DEP-certified radon firms are based in Allentown. The directory below also includes nearby firms.
 
-Allentown sits in Lehigh County. In the PA DEP test dataset, 29,724 basement radon tests carry a Allentown address. Their median was **3.6 pCi/L**, and **47%** came in at or above EPA's 4 pCi/L action level. Across all of Lehigh County it was 47%, and statewide 37%. Even where the average is lower, neighboring houses can test very differently, so every home should be tested.
+Updated Jan 1, 2027
 
-## Allentown radon test data
+## Radon test results in Allentown
 
-Allentown**47%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 29,724 | 47% | 3.6 |
+| First floor | 12,594 | 29% | 2.0 |
 
-Lehigh Co.**47%**
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes. City figures use the municipality or mailing-address name.
 
-Statewide**37%**
+Across Lehigh County, 47% of basement tests were at or above EPA's action level; statewide, the share was 37%.
 
-Share of basement tests ≥ 4 pCi/L
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**3.6**median pCi/L
+## Certified radon firms for Allentown
 
-**29,724**tests on record
+- [Cda Inspection Services](https://radonroster.com/pa/firms/cda-inspection-services-f3446/): Testing · Emmaus · 5.0/5 from 622 Google reviews · Top rated · DEP #3446
+- [Integra Environmental](https://radonroster.com/pa/firms/integra-environmental-llc-f2621/): Mitigation · Testing · Allentown · 5.0/5 from 545 Google reviews · Top rated · DEP #2621
+- [Airotox](https://radonroster.com/pa/firms/airotox-f2741/): Mitigation · Lansdale · Montgomery County · 5.0/5 from 209 Google reviews · Top rated · DEP #2741
+- [Anthony Kovatto](https://radonroster.com/pa/firms/anthony-kovatto-f3388/): Testing · Macungie · 5.0/5 from 166 Google reviews · Top rated · DEP #3388
+- [Michael P Sup Jr.](https://radonroster.com/pa/firms/michael-p-sup-jr-f3572/): Testing · Macungie · 5.0/5 from 122 Google reviews · Top rated · DEP #3572
+- [Keith Rogers](https://radonroster.com/pa/firms/keith-rogers-f3540/): Mitigation · Douglassville · Berks County · 5.0/5 from 51 Google reviews · Top rated · DEP #3540
+- [James Rossi](https://radonroster.com/pa/firms/james-rossi-f2893/): Mitigation · Pine Grove · Schuylkill County · 5.0/5 from 30 Google reviews · Top rated · DEP #2893
+- [Piotr Podolecki](https://radonroster.com/pa/firms/piotr-podolecki-f2885/): Mitigation · Alburtis · Berks County · 5.0/5 from 28 Google reviews · Top rated · DEP #2885
+- [Allied Inspection Services](https://radonroster.com/pa/firms/allied-inspection-services-inc-f2687/): Testing · Macungie · 4.9/5 from 459 Google reviews · Top rated · DEP #2687
+- [Radon Technology & Enviromental](https://radonroster.com/pa/firms/radon-technology-and-enviromental-inc-f1308/): Mitigation · Royersford · Montgomery County · 4.9/5 from 246 Google reviews · Top rated · DEP #1308
+- [Michael Werst](https://radonroster.com/pa/firms/michael-werst-f2846/): Testing · Allentown · 4.9/5 from 220 Google reviews · Top rated · DEP #2846
+- [Radon-Rid](https://radonroster.com/pa/firms/radon-rid-llc-f2585/): Mitigation · Testing · Phoenixville · Montgomery County · 4.7/5 from 59 Google reviews · Top rated · DEP #2585
+- [Indoor Air Surgeons](https://radonroster.com/pa/firms/indoor-air-surgeons-llc-f3063/): Mitigation · Bensalem · Bucks County · 4.6/5 from 9 Google reviews · DEP #3063
+- [Air Quality Control](https://radonroster.com/pa/firms/air-quality-control-inc-f1862/): Mitigation · King Of Prussia · Montgomery County · 4.4/5 from 5 Google reviews · DEP #1862
+- [S. J. Watras](https://radonroster.com/pa/firms/s-j-watras-inc-f7579/): Mitigation · Boyertown · Berks County · 2.4/5 from 15 Google reviews · DEP #7579
+- [Accurate Radon Control](https://radonroster.com/pa/firms/accurate-radon-control-inc-f2112/): Mitigation · Testing · Green Lane · Montgomery County · DEP #2112
+- [Crysti Stout](https://radonroster.com/pa/firms/crysti-stout-f3752/): Testing · Whitehall · DEP #3752
+- [Dale Metzger](https://radonroster.com/pa/firms/dale-metzger-f2921/): Mitigation · Macungie · DEP #2921
+- [David Yorgey](https://radonroster.com/pa/firms/david-yorgey-f3758/): Mitigation · Conshohocken · Montgomery County · DEP #3758
+- [Insight Property Services](https://radonroster.com/pa/firms/insight-property-services-f1990/): Mitigation · Testing · Doylestown · Bucks County · DEP #1990
+- [Luis Cruz](https://radonroster.com/pa/firms/luis-cruz-f3712/): Mitigation · Northampton · Northampton County · DEP #3712
+- [SWAT Environmental](https://radonroster.com/pa/firms/swat-environmental-f3272/): Mitigation · Allentown · DEP #3272
+- [The Radon Bros](https://radonroster.com/pa/firms/the-radon-bros-f3556/): Mitigation · Testing · Quakertown · Bucks County · DEP #3556
+- [The Radon Bros](https://radonroster.com/pa/firms/the-radon-bros-f2749/): Mitigation · Testing · Perkiomenville · Montgomery County · DEP #2749
+- [Timothy J. Gentry](https://radonroster.com/pa/firms/timothy-j-gentry-f2217/): Mitigation · Testing · Horsham · Montgomery County · DEP #2217
+- [Waqas Anwar](https://radonroster.com/pa/firms/waqas-anwar-f3318/): Mitigation · Allentown · DEP #3318
 
-**4**firms based here
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-City figures come from the municipality / mailing-address name in [PA DEP's Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (computed 2026-10-11). They count tests, not homes.
+## Before you hire
 
-Below are the PA DEP-certified firms with a business address in Allentown, then other firms in Lehigh County, then mitigation firms in the counties next door. Certified pros often travel, so ask each one whether they cover your street.
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-[**Read the Allentown radon hiring guide →**](https://radonroster.com/pa/city/allentown-pa/radon-guide/) (how to verify certification, questions to ask, costs, FAQ)
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-## Which certified radon firms are based in Allentown, PA? (4)
+**Get quotes for Allentown**
 
-Radon Roster lists 4 PA DEP-certified radon firms with a business address in Allentown; 3 of them are certified for mitigation.
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-[Mitigation3](#local-mitigation)[Testing1](#local-testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+[Get free quotes](https://radonroster.com/quotes/?county=lehigh)
 
-## Who installs radon mitigation systems in Allentown, PA? (3 firms)
+## Nearby areas
 
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
+- [Lehigh County](https://radonroster.com/pa/county/lehigh/)
+- [Bethlehem](https://radonroster.com/pa/city/bethlehem-pa/)
+- [Doylestown](https://radonroster.com/pa/city/doylestown-pa/)
+- [Easton](https://radonroster.com/pa/city/easton-pa/)
+- [King of Prussia](https://radonroster.com/pa/city/king-of-prussia-pa/)
+- [Lansdale](https://radonroster.com/pa/city/lansdale-pa/)
+- [Norristown](https://radonroster.com/pa/city/norristown-pa/)
 
-### Anwar, Waqas
+## Related guides
 
-✓ PA DEP certifiedMitigation
-
-Allentown1 certified person
-
-#### Address
-
-* 6027 Palomino Dr, Allentown, PA
-
-#### Certified individuals
-
-* Anwar, Waqas (mitigation #3318)
-
-#### DEP cert IDs
-
-mitigation #3318
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3318)
-
-
-### Integra Environmental LLC
-
-✓ PA DEP certifiedMitigationTesting
-
-Allentown6 certified people
-
-#### Address
-
-* 6801 Tilghman St Unit 115, Allentown, PA
-
-#### Certified individuals
-
-* Dilts, Mark (mitigation #7514)
-* Domingues, Tony (testing #2621, mitigation #2621)
-* Gervasi, Joseph (mitigation #7732)
-* Mccrea,Chris (mitigation #7733)
-* Roque, David (mitigation #7646)
-* Weber,Connor (mitigation #7734)
-
-#### DEP cert IDs
-
-mitigation #2621 · mitigation #3398 · mitigation #7514 · mitigation #7646 · mitigation #7732 · mitigation #7733 · mitigation #7734 · testing #2621
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2621)
-
-
-### SWAT Environmental
-
-✓ PA DEP certifiedMitigation
-
-Allentown8 certified people
-
-#### Address
-
-* 1125 S Cedar Crest Blvd, Allentown, PA
-
-#### Certified individuals
-
-* Bird, Dennis (mitigation #7560)
-* Bozek, Joseph (mitigation #7652)
-* Clark-Bailey, Justin (mitigation #3586)
-* Dejesus, Daniel (mitigation #7661)
-* Littlemeyer, William (mitigation #7677)
-* Romagnoli, Jr, Dominic (mitigation #3272)
-* Rowland, Rhadshee (mitigation #7417)
-* Uncapher, Jacob (mitigation #7688)
-
-#### DEP cert IDs
-
-mitigation #3272 · mitigation #3567 · mitigation #3586 · mitigation #7417 · mitigation #7560 · mitigation #7652 · mitigation #7661 · mitigation #7677 · mitigation #7688
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3272)
-
-
-## Where can I get radon testing in Allentown, PA? (1 firm)
-
-### Werst, Michael
-
-✓ PA DEP certifiedTesting
-
-Allentown1 certified person
-
-#### Address
-
-* 464 Mountain View Ct, Allentown, PA
-
-#### Certified individuals
-
-* Werst, Michael (testing #2846)
-
-#### DEP cert IDs
-
-testing #2846
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2846)
-
-
-## Which other certified radon firms are in Lehigh County? (7)
-
-Radon Roster lists 7 more PA DEP-certified firms elsewhere in Lehigh County. Certified pros often travel, so ask whether they cover your street in Allentown.
-
-[Mitigation1](#county-mitigation)[Testing6](#county-testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
-
-## Who else installs radon mitigation systems in Lehigh County? (1 firm)
-
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
-
-### Metzger, Dale
-
-✓ PA DEP certifiedMitigation
-
-Macungie1 certified person
-
-#### Address
-
-* 3450 Lurman Dr, Macungie, PA
-
-#### Certified individuals
-
-* Metzger, Dale (mitigation #2921)
-
-#### DEP cert IDs
-
-mitigation #2921
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2921)
-
-
-## Where else can I get radon testing in Lehigh County? (6 firms)
-
-### Cda Inspection Services
-
-✓ PA DEP certifiedTesting
-
-Emmaus2 certified people
-
-#### Address
-
-* 173 Green St, Emmaus, PA
-
-#### Certified individuals
-
-* Kirsch, Eric (testing #9082)
-* Mcnamara, Sean (testing #3447)
-
-#### DEP cert IDs
-
-testing #3446 · testing #3447 · testing #9082
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3446)
-
-
-### Cda Inspection Services
-
-⚠ Name may be cut off in DEP records
-
-✓ PA DEP certifiedTesting
-
-Emmaus2 certified people
-
-#### Address
-
-* 173 Green St, Emmaus, PA
-
-#### Certified individuals
-
-* Kapustiak, Dustin (testing #8902)
-* Moore, Greg (testing #8901)
-
-#### DEP cert IDs
-
-testing #8901 · testing #8902
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/WebTestAlpha.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F8901)
-
-
-### Allied Inspection Services, Inc.
-
-✓ PA DEP certifiedTesting
-
-Macungie3 certified people
-
-#### Address
-
-* Po Box 651, Macungie, PA
-
-#### Certified individuals
-
-* Engler, Matthew (testing #8550)
-* Garis, Brock (testing #8984)
-* Lingold, Ryan (testing #2687)
-
-#### DEP cert IDs
-
-testing #2687 · testing #2725 · testing #8550 · testing #8984
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2687)
-
-
-### Kovatto, Anthony
-
-✓ PA DEP certifiedTesting
-
-Macungie1 certified person
-
-#### Address
-
-* 224 Walker Rd, Macungie, PA
-
-#### Certified individuals
-
-* Kovatto, Anthony (testing #3388)
-
-#### DEP cert IDs
-
-testing #3388
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3388)
-
-
-### Sup Jr., Michael P
-
-✓ PA DEP certifiedTesting
-
-Macungie1 certified person
-
-#### Address
-
-* 2173 Aster Rd, Macungie, PA
-
-#### Certified individuals
-
-* Sup Jr., Michael P (testing #3572)
-
-#### DEP cert IDs
-
-testing #3572
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3572)
-
-
-### Stout, Crysti
-
-✓ PA DEP certifiedTesting
-
-Whitehall1 certified person
-
-#### Address
-
-* 4776 Main St, Whitehall, PA
-
-#### Certified individuals
-
-* Stout, Crysti (testing #3752)
-
-#### DEP cert IDs
-
-testing #3752
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3752)
-
-
-## Which radon mitigation firms near Allentown are in neighboring counties? (18)
-
-18 PA DEP-certified mitigation firms are based in counties next to Lehigh County. Ask each one whether it serves your address in Allentown.
-
-### Podolecki, Piotr
-
-✓ PA DEP certifiedMitigationBerks County
-
-Alburtis1 certified person
-
-#### Address
-
-* 11 Timber Dr, Alburtis, PA
-
-#### Certified individuals
-
-* Podolecki, Piotr (mitigation #2885)
-
-#### DEP cert IDs
-
-mitigation #2885
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2885)
-
-
-### Rogers, Keith
-
-✓ PA DEP certifiedMitigationBerks County
-
-Douglassville1 certified person
-
-#### Address
-
-* 305 Cameron Dr, Douglassville, PA
-
-#### Certified individuals
-
-* Rogers, Keith (mitigation #3540)
-
-#### DEP cert IDs
-
-mitigation #3540
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3540)
-
-
-### S. J. Watras Inc
-
-✓ PA DEP certifiedMitigationBerks County
-
-Boyertown1 certified person
-
-#### Address
-
-* 32 Indian Ln, Boyertown, PA
-
-#### Certified individuals
-
-* Cameron, Paul (mitigation #7579)
-
-#### DEP cert IDs
-
-mitigation #7579
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F7579)
-
-
-### S. J. Watras, Inc.
-
-✓ PA DEP certifiedMitigationTestingBerks County
-
-Boyertown3 certified people
-
-#### Address
-
-* 32 Indian Ln, Boyertown, PA
-
-#### Certified individuals
-
-* Berry, James (mitigation #7580)
-* Watras, Michael (mitigation #7111)
-* Watras, Stanley J. (testing #1056, mitigation #1056)
-
-#### DEP cert IDs
-
-mitigation #1056 · mitigation #1057 · mitigation #7111 · mitigation #7580 · testing #1056 · testing #1057
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1056)
-
-
-### Indoor Air Surgeons, LLC
-
-✓ PA DEP certifiedMitigationBucks County
-
-Bensalem1 certified person
-
-#### Address
-
-* 3070 Bristol Pike, Bensalem, PA
-
-#### Certified individuals
-
-* Jackson, Corwin (mitigation #3063)
-
-#### DEP cert IDs
-
-mitigation #3063 · mitigation #3347
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3063)
-
-
-### Insight Property Services
-
-✓ PA DEP certifiedMitigationTestingBucks County
-
-Doylestown1 certified person
-
-#### Address
-
-* 368 Pine Run Rd, Doylestown, PA
-
-#### Certified individuals
-
-* Schluth, Edward M. (testing #1990, mitigation #1990)
-
-#### DEP cert IDs
-
-mitigation #1990 · testing #1990
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1990)
-
-
-### The Radon Bros
-
-✓ PA DEP certifiedMitigationTestingBucks County
-
-Quakertown3 certified people
-
-#### Address
-
-* 2288 Township Rd, Quakertown, PA
-
-#### Certified individuals
-
-* Griffith, Bryan (testing #9106, mitigation #7668)
-* Mcgann, Edward (testing #9104, mitigation #7712)
-* Smith, Jacob (testing #9105)
-
-#### DEP cert IDs
-
-mitigation #3556 · mitigation #7668 · mitigation #7712 · testing #3714 · testing #9104 · testing #9105 · testing #9106
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3556)
-
-
-### The Radon Bros
-
-✓ PA DEP certifiedMitigationBucks County
-
-Quakertown1 certified person
-
-#### Address
-
-* 2288 Township Road, Quakertown, PA
-
-#### Certified individuals
-
-* Smith, Jacob (mitigation #7699)
-
-#### DEP cert IDs
-
-mitigation #7699
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F7699)
-
-
-### Accurate Radon Control Inc
-
-✓ PA DEP certifiedMitigationTestingMontgomery County
-
-Green Lane2 certified people
-
-#### Address
-
-* Po Box 296, Green Lane, PA
-
-#### Certified individuals
-
-* Demar, David (testing #2112, mitigation #2112)
-* Demar, Zachariah (mitigation #7709)
-
-#### DEP cert IDs
-
-mitigation #2112 · mitigation #2113 · mitigation #7709 · testing #2112
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2112)
-
-
-### Air Quality Control, Inc.
-
-✓ PA DEP certifiedMitigationMontgomery County
-
-King Of Prussia1 certified person
-
-#### Address
-
-* 630 Freedom Business Ctr, King Of Prussia, PA
-
-#### Certified individuals
-
-* Burens, Jr., Roger (mitigation #1862)
-
-#### DEP cert IDs
-
-mitigation #1862
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1862)
-
-
-### Airotox
-
-✓ PA DEP certifiedMitigationMontgomery County
-
-Lansdale3 certified people
-
-#### Address
-
-* 14 E Main St, Lansdale, PA
-
-#### Certified individuals
-
-* Achuff, Mark (mitigation #2741)
-* Achuff, Matthew (mitigation #7422)
-* Achuff, Ryan (mitigation #7424)
-
-#### DEP cert IDs
-
-mitigation #2741 · mitigation #3109 · mitigation #7422 · mitigation #7424
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2741)
-
-
-### Gentry, Timothy J.
-
-✓ PA DEP certifiedMitigationTestingMontgomery County
-
-Horsham1 certified person
-
-#### Address
-
-* Po Box 1642, Horsham, PA
-
-#### Certified individuals
-
-* Gentry, Timothy J. (testing #2217, mitigation #2217)
-
-#### DEP cert IDs
-
-mitigation #2217 · testing #2217
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2217)
-
-
-### Radon Technology & Enviromental Inc
-
-✓ PA DEP certifiedMitigationMontgomery County
-
-Royersford5 certified people
-
-#### Address
-
-* 828 Oak St, Royersford, PA
-
-#### Certified individuals
-
-* Carney, Matthew (mitigation #7364)
-* Hadfield, John (mitigation #7627)
-* Kollmeyer, Jr., Bruce (mitigation #3024)
-* Kollmeyer, Shane (mitigation #7441)
-* Kollmeyer, Sr, Bruce (mitigation #7047)
-
-#### DEP cert IDs
-
-mitigation #1308 · mitigation #3024 · mitigation #7047 · mitigation #7364 · mitigation #7441 · mitigation #7627
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1308)
-
-
-### Radon-Rid LLC
-
-✓ PA DEP certifiedMitigationTestingMontgomery County
-
-Phoenixville1 certified person
-
-#### Address
-
-* 693 Egypt Rd, Phoenixville, PA
-
-#### Certified individuals
-
-* Marino, Marc A. (testing #2585, mitigation #2585)
-
-#### DEP cert IDs
-
-mitigation #2585 · mitigation #2586 · testing #2585
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2585)
-
-
-### The Radon Bros
-
-✓ PA DEP certifiedMitigationTestingMontgomery County
-
-Perkiomenville2 certified people
-
-#### Address
-
-* 2522 Deep Creek Rd, Perkiomenville, PA
-
-#### Certified individuals
-
-* Allen, Brian (testing #3585)
-* Hollingsworth, Thomas (testing #2749, mitigation #2749)
-
-#### DEP cert IDs
-
-mitigation #2749 · testing #2749 · testing #3585
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2749)
-
-
-### Yorgey, David
-
-✓ PA DEP certifiedMitigationMontgomery County
-
-Conshohocken1 certified person
-
-#### Address
-
-* 347 Roberts Ave, Conshohocken, PA
-
-#### Certified individuals
-
-* Yorgey, David (mitigation #3758)
-
-#### DEP cert IDs
-
-mitigation #3758
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3758)
-
-
-### Cruz, Luis
-
-✓ PA DEP certifiedMitigationNorthampton County
-
-Northampton1 certified person
-
-#### Address
-
-* 4086 Sycamore Dr, Northampton, PA
-
-#### Certified individuals
-
-* Cruz, Luis (mitigation #3712)
-
-#### DEP cert IDs
-
-mitigation #3712
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3712)
-
-
-### Rossi, James
-
-✓ PA DEP certifiedMitigationSchuylkill County
-
-Pine Grove1 certified person
-
-#### Address
-
-* 18 Nut Grove Rd, Pine Grove, PA
-
-#### Certified individuals
-
-* Rossi, James (mitigation #2893)
-
-#### DEP cert IDs
-
-mitigation #2893
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2893)
-
-
-## Lehigh County radon test data
-
-Lehigh**47%**
-
-Statewide**37%**
-
-Share of basement tests ≥ 4 pCi/L
-
-**3.6**median basement pCi/L
-
-**85,538**basement tests on record
-
-**#31**of 67 PA counties by share ≥ 4
-
-First floor: **29%** of 12,594 tests ≥ 4 pCi/L, median 2.0
-
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
-
-[All Lehigh County listings →](https://radonroster.com/pa/county/lehigh/) · [Allentown radon guide](https://radonroster.com/pa/city/allentown-pa/radon-guide/)
-
-**Want firms to contact you?**One request to Allentown mitigators[Request quotes](https://radonroster.com/quotes/?city=allentown)
-
-## Which cities near Allentown have radon pages?
-
-[Bethlehem](https://radonroster.com/pa/city/bethlehem-pa/) · [Doylestown](https://radonroster.com/pa/city/doylestown-pa/) · [Easton](https://radonroster.com/pa/city/easton-pa/) · [King of Prussia](https://radonroster.com/pa/city/king-of-prussia-pa/) · [Lansdale](https://radonroster.com/pa/city/lansdale-pa/) · [Norristown](https://radonroster.com/pa/city/norristown-pa/)
-
-Firm data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026; test statistics computed 2026-10-11 from PA DEP's Radon Test Results.
-
-Our advice
-
-## What should I check before hiring a radon pro in Allentown?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How common is high radon in Allentown, PA?**
-
-47% of 29,724 basement radon tests with a Allentown address in PA DEP's records were at or above EPA's 4 pCi/L action level (median 3.6 pCi/L). Statewide the share is 37%. Only a test tells you your home's level.
-
-**Which DEP-certified radon firms are in or near Allentown?**
-
-Radon Roster lists 4 PA DEP-certified firms based in Allentown, 7 more elsewhere in Lehigh County and 18 mitigation firms in neighboring counties. Check any firm's cert ID in the PA DEP Radon Services Directory or call 800-237-2366.
-
-**What radon level should be fixed?**
-
-EPA recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
-
-**How much does radon mitigation cost near Allentown?**
-
-We don't have Allentown-specific price data. PA DEP says most radon mitigation systems typically cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-More guides: [Allentown radon hiring guide](https://radonroster.com/pa/city/allentown-pa/radon-guide/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/) · [Free test kits](https://radonroster.com/free-radon-test-kit-pennsylvania/) · [Mitigation in PA](https://radonroster.com/radon-mitigation-pennsylvania/) · [What is radon?](https://radonroster.com/what-is-radon/)
-
-Nearby city pages[Bethlehem](https://radonroster.com/pa/city/bethlehem-pa/) · [Doylestown](https://radonroster.com/pa/city/doylestown-pa/) · [Easton](https://radonroster.com/pa/city/easton-pa/) · [King of Prussia](https://radonroster.com/pa/city/king-of-prussia-pa/) · [Lansdale](https://radonroster.com/pa/city/lansdale-pa/) · [Norristown](https://radonroster.com/pa/city/norristown-pa/)
+- [How to hire a radon firm in Allentown](https://radonroster.com/pa/city/allentown-pa/radon-guide/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

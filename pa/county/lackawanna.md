@@ -1,307 +1,73 @@
 ---
-title: "Radon Testing & Mitigation in Lackawanna County, PA"
-description: "9 DEP-certified radon firms in Lackawanna County, PA. 28% of 36,863 basement tests were at or above 4 pCi/L. See DEP cert IDs and contacts."
+title: "Radon Testing in Lackawanna County, PA: Results & Certified Firms"
+description: "28% of 36,863 basement radon tests in Lackawanna County, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/county/lackawanna/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Counties](https://radonroster.com/pa/counties/)›Lackawanna
+[Pennsylvania](https://radonroster.com/) / [Counties](https://radonroster.com/pa/counties/) / Lackawanna
 
-# Radon testing & mitigation in Lackawanna County, PA
+# Radon testing in Lackawanna County, PA
 
-28% of basement tests here came back at or above 4 pCi/L, well below the statewide 37%. That means about one in 4 homes tested needs a fix.
+9 PA DEP-certified radon firms list a business address in Lackawanna County; 4 offer mitigation.
 
-## Lackawanna County radon test data
+Updated Jan 1, 2027
 
-Lackawanna**28%**
+## Radon test results in Lackawanna County
 
-Statewide**37%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 36,863 | 28% | 2.3 |
+| First floor | 4,938 | 9% | 0.9 |
 
-Share of basement tests ≥ 4 pCi/L
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes.
 
-**2.3**median basement pCi/L
+By the share of basement tests at or above EPA's action level, Lackawanna County ranks #64 of 67 Pennsylvania counties. Statewide, 37% of basement tests were high.
 
-**36,863**basement tests on record
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**#64**of 67 PA counties by share ≥ 4
+## Certified radon firms for Lackawanna County
 
-First floor: **9%** of 4,938 tests ≥ 4 pCi/L, median 0.9
+- [Jody Viscomi](https://radonroster.com/pa/firms/jody-viscomi-f2513/): Testing · Scranton · 5.0/5 from 27 Google reviews · Top rated · DEP #2513
+- [Disaster Blaster](https://radonroster.com/pa/firms/disaster-blaster-inc-f2848/): Mitigation · Scranton · 4.7/5 from 63 Google reviews · Top rated · DEP #2848
+- [Jim Kotz](https://radonroster.com/pa/firms/jim-kotz-f3441/): Mitigation · Clarks Summit · 5.0/5 from 4 Google reviews · DEP #3441
+- [Affordable Radon Mitigation](https://radonroster.com/pa/firms/affordable-radon-mitigation-f1716/): Mitigation · Scott Township · DEP #1716
+- [Brian Poplarchick](https://radonroster.com/pa/firms/brian-poplarchick-f3192/): Testing · Dunmore · DEP #3192
+- [Eric Zigga](https://radonroster.com/pa/firms/eric-zigga-f2233/): Mitigation · Throop · DEP #2233
+- [Harvey Home Inspections](https://radonroster.com/pa/firms/harvey-home-inspections-f1713/): Testing · Clarks Summit · DEP #1713
+- [Realty Inspection](https://radonroster.com/pa/firms/realty-inspection-f8365/): Testing · Spring Brook Tow · DEP #8365
+- [Ryan Mcgrady](https://radonroster.com/pa/firms/ryan-mcgrady-f3240/): Testing · Dunmore · DEP #3240
 
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-**9 DEP-certified firms** have a business address in Lackawanna County (4 offer mitigation), with 16 certified individuals between them. [Get free quotes](https://radonroster.com/quotes/?county=lackawanna)
+## Before you hire
 
-[Mitigation4](#mitigation)[Testing5](#testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-## Who installs radon mitigation systems in Lackawanna County, PA? (4 firms)
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
+If you are selling, Pennsylvania's [seller disclosure form](https://radonroster.com/pa/real-estate-radon-disclosure/) asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
 
-### Kotz, Jim
+**Get quotes for Lackawanna County**
 
-✓ PA DEP certifiedMitigation
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-Clarks Summit1 certified person
+[Get free quotes](https://radonroster.com/quotes/?county=lackawanna)
 
-#### Address
+## Nearby areas
 
-* 405 Carbondale Rd, Clarks Summit, PA
+- [Scranton](https://radonroster.com/pa/city/scranton-pa/)
+- [Luzerne County](https://radonroster.com/pa/county/luzerne/)
+- [Monroe County](https://radonroster.com/pa/county/monroe/)
+- [Susquehanna County](https://radonroster.com/pa/county/susquehanna/)
+- [Wayne County](https://radonroster.com/pa/county/wayne/)
+- [Wyoming County](https://radonroster.com/pa/county/wyoming/)
 
-#### Certified individuals
+### Local hiring guides
 
-* Kotz, Jim (mitigation #3441)
+- [Hiring a radon firm in Scranton](https://radonroster.com/pa/city/scranton-pa/radon-guide/)
 
-#### DEP cert IDs
+## Related guides
 
-mitigation #3441
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3441)
-
-
-### Affordable Radon Mitigation
-
-✓ PA DEP certifiedMitigation
-
-Scott Township1 certified person
-
-#### Address
-
-* 24 Amanda Ln, Scott Township, PA
-
-#### Certified individuals
-
-* Vail, Jr, Robert (mitigation #1716)
-
-#### DEP cert IDs
-
-mitigation #1716
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1716)
-
-
-### Disaster Blaster Inc
-
-✓ PA DEP certifiedMitigation
-
-Scranton4 certified people
-
-#### Address
-
-* 536 N Main Ave, Scranton, PA
-
-#### Certified individuals
-
-* Lyons, Allen (mitigation #7235)
-* Lyons, Gary (mitigation #2849)
-* Lyons, Matthew (mitigation #7412)
-* Schneider, William (mitigation #7299)
-
-#### DEP cert IDs
-
-mitigation #2848 · mitigation #2849 · mitigation #7235 · mitigation #7299 · mitigation #7412
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2848)
-
-
-### Zigga, Eric
-
-✓ PA DEP certifiedMitigation
-
-Throop1 certified person
-
-#### Address
-
-* 835 Murray St, Throop, PA
-
-#### Certified individuals
-
-* Zigga, Eric (mitigation #2233)
-
-#### DEP cert IDs
-
-mitigation #2233
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2233)
-
-
-## Where can I get radon testing in Lackawanna County, PA? (5 firms)
-
-Want to test your own home first? If you have never tested, you may qualify for a [free radon test kit in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/).
-
-### Harvey Home Inspections
-
-✓ PA DEP certifiedTesting
-
-Clarks Summit3 certified people
-
-#### Address
-
-* 1639 Newton Ransom Blvd, Clarks Summit, PA
-
-#### Certified individuals
-
-* Berardelli, Tom (testing #1713)
-* Harvey, Earl (testing #9071)
-* Walter, Daniel (testing #8634)
-
-#### DEP cert IDs
-
-testing #1713 · testing #2993 · testing #8634 · testing #9071
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1713)
-
-
-### Mcgrady, Ryan
-
-✓ PA DEP certifiedTesting
-
-Dunmore1 certified person
-
-#### Address
-
-* 1000 Dunham Dr, Dunmore, PA
-
-#### Certified individuals
-
-* Mcgrady, Ryan (testing #3240)
-
-#### DEP cert IDs
-
-testing #3240
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3240)
-
-
-### Poplarchick, Brian
-
-✓ PA DEP certifiedTesting
-
-Dunmore1 certified person
-
-#### Address
-
-* 1000 Dunham Dr, Dunmore, PA
-
-#### Certified individuals
-
-* Poplarchick, Brian (testing #3192)
-
-#### DEP cert IDs
-
-testing #3192
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3192)
-
-
-### Viscomi, Jody
-
-✓ PA DEP certifiedTesting
-
-Scranton1 certified person
-
-#### Address
-
-* 320 N Horatio Ave, Scranton, PA
-
-#### Certified individuals
-
-* Viscomi, Jody (testing #2513)
-
-#### DEP cert IDs
-
-testing #2513
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2513)
-
-
-### Realty Inspection
-
-✓ PA DEP certifiedTesting
-
-Spring Brook Tow3 certified people
-
-#### Address
-
-* 770 State Route 307 Ste 101, Spring Brook Tow, PA
-
-#### Certified individuals
-
-* Canning, Frank (testing #8455)
-* Czachor, William (testing #8365)
-* Wright, William, Iii (testing #8458)
-
-#### DEP cert IDs
-
-testing #8365 · testing #8455 · testing #8458
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/WebTestAlpha.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F8365)
-
-
-## Which counties border Lackawanna County, PA?
-
-[Luzerne](https://radonroster.com/pa/county/luzerne/) (13 firms) · [Monroe](https://radonroster.com/pa/county/monroe/) (11 firms) · [Susquehanna](https://radonroster.com/pa/county/susquehanna/) (1 firms) · [Wayne](https://radonroster.com/pa/county/wayne/) (4 firms) · [Wyoming](https://radonroster.com/pa/county/wyoming/) (0 firms). Firms often serve across county lines.
-
-Adjacency from U.S. Census Bureau county adjacency file.
-
-## Which Lackawanna County cities have Radon Roster hiring guides?
-
-[Scranton](https://radonroster.com/pa/city/scranton-pa/) ([guide](https://radonroster.com/pa/city/scranton-pa/radon-guide/))
-
-## How do I hire a radon pro in Lackawanna County, PA?
-
-With 28% of 36,863 basement tests at or above 4 pCi/L (below the 37% statewide share), Lackawanna County has 4 DEP-certified mitigation firms based locally.
-
-* **Verify:** check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory), ask for the DEP ID ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call 800-237-2366.
-* **Typical cost:** $800-$1,200 for a mitigation system, national range from the [HomeAdvisor cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-radon-gas/).
-* **Selling or buying:** PA's seller disclosure form asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
-
-Detailed local guides: [How to find a radon expert in Scranton](https://radonroster.com/pa/city/scranton-pa/radon-guide/)
-
-## Frequently asked questions
-
-**How many certified radon mitigation firms are in Lackawanna County?**
-
-4 DEP-certified firms offering mitigation and 9 certified radon firms in total list a business address in Lackawanna County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Lackawanna County radon tests are high?**
-
-28% of 36,863 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 2.3 pCi/L.
-
-**How much does radon mitigation cost in Lackawanna County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-**Want firms to contact you?**One request to Lackawanna mitigators[Request quotes](https://radonroster.com/quotes/?county=lackawanna)
-
-Data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026. Guides: [What is radon?](https://radonroster.com/what-is-radon/) · [Testing vs mitigation](https://radonroster.com/testing-vs-mitigation/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/)
-
-Our advice
-
-## What should I check before hiring a radon pro in Lackawanna?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How many certified radon mitigation firms are in Lackawanna County?**
-
-4 DEP-certified firms offering mitigation and 9 certified radon firms in total list a business address in Lackawanna County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Lackawanna County radon tests are high?**
-
-28% of 36,863 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 2.3 pCi/L.
-
-**How much does radon mitigation cost in Lackawanna County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
+- [Testing versus mitigation](https://radonroster.com/testing-vs-mitigation/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

@@ -1,285 +1,76 @@
 ---
-title: "Radon Testing & Mitigation in Dauphin County, PA"
-description: "8 DEP-certified radon firms in Dauphin County, PA. 51% of 67,255 basement tests were at or above 4 pCi/L. See DEP cert IDs and contacts."
+title: "Radon Testing in Dauphin County, PA: Results & Certified Firms"
+description: "51% of 67,255 basement radon tests in Dauphin County, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/county/dauphin/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Counties](https://radonroster.com/pa/counties/)›Dauphin
+[Pennsylvania](https://radonroster.com/) / [Counties](https://radonroster.com/pa/counties/) / Dauphin
 
-# Radon testing & mitigation in Dauphin County, PA
+# Radon testing in Dauphin County, PA
 
-51% of basement tests here came back at or above 4 pCi/L, well above the statewide 37%. That means about one in 2 homes tested needs a fix.
+7 PA DEP-certified radon firms list a business address in Dauphin County; 3 offer mitigation.
 
-## Dauphin County radon test data
+Updated Jan 1, 2027
 
-Dauphin**51%**
+## Radon test results in Dauphin County
 
-Statewide**37%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 67,255 | 51% | 4.1 |
+| First floor | 19,267 | 24% | 1.4 |
 
-Share of basement tests ≥ 4 pCi/L
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes.
 
-**4.1**median basement pCi/L
+By the share of basement tests at or above EPA's action level, Dauphin County ranks #19 of 67 Pennsylvania counties. Statewide, 37% of basement tests were high.
 
-**67,255**basement tests on record
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**#19**of 67 PA counties by share ≥ 4
+## Certified radon firms for Dauphin County
 
-First floor: **24%** of 19,267 tests ≥ 4 pCi/L, median 1.4
+- [Enviroquest](https://radonroster.com/pa/firms/enviroquest-inc-f1512/): Mitigation · Testing · Harrisburg · 4.8/5 from 320 Google reviews · Top rated · DEP #1512
+- [Accustar Labs](https://radonroster.com/pa/firms/accustar-labs-f1935/): Lab kits · Harrisburg · 3.7/5 from 6 Google reviews · DEP #1935
+- [Brian Wentz](https://radonroster.com/pa/firms/brian-wentz-f2829/): Testing · Harrisburg · DEP #2829
+- [Chris Matteson](https://radonroster.com/pa/firms/chris-matteson-f2337/): Testing · Hershey · DEP #2337
+- [Joseph Radon](https://radonroster.com/pa/firms/joseph-radon-f1234/): Mitigation · Testing · Harrisburg · DEP #1234
+- [Michael Biechler](https://radonroster.com/pa/firms/michael-biechler-f2102/): Testing · Middletown · DEP #2102
+- [Steven Sipe](https://radonroster.com/pa/firms/steven-sipe-f3287/): Mitigation · Testing · Halifax · DEP #3287
 
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-**8 DEP-certified firms** have a business address in Dauphin County (4 offer mitigation), with 12 certified individuals between them. [Get free quotes](https://radonroster.com/quotes/?county=dauphin)
+## Before you hire
 
-[Mitigation5](#mitigation)[Testing3](#testing)[Labs1](#lab)Listed here by town, then name; the web page sorts by Google rating · never by payment
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-## Who installs radon mitigation systems in Dauphin County, PA? (4 firms)
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
+If you are selling, Pennsylvania's [seller disclosure form](https://radonroster.com/pa/real-estate-radon-disclosure/) asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
 
-### Sipe, Steven
+**Get quotes for Dauphin County**
 
-✓ PA DEP certifiedMitigationTesting
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-Halifax1 certified person
+[Get free quotes](https://radonroster.com/quotes/?county=dauphin)
 
-#### Address
+## Nearby areas
 
-* 69 Million Dollar Rd, Halifax, PA
+- [Harrisburg](https://radonroster.com/pa/city/harrisburg-pa/)
+- [Hershey](https://radonroster.com/pa/city/hershey-pa/)
+- [Cumberland County](https://radonroster.com/pa/county/cumberland/)
+- [Juniata County](https://radonroster.com/pa/county/juniata/)
+- [Lancaster County](https://radonroster.com/pa/county/lancaster/)
+- [Lebanon County](https://radonroster.com/pa/county/lebanon/)
+- [Northumberland County](https://radonroster.com/pa/county/northumberland/)
+- [Perry County](https://radonroster.com/pa/county/perry/)
+- [Schuylkill County](https://radonroster.com/pa/county/schuylkill/)
+- [York County](https://radonroster.com/pa/county/york/)
 
-#### Certified individuals
+### Local hiring guides
 
-* Sipe, Steven (testing #3287, mitigation #3287)
+- [Hiring a radon firm in Harrisburg](https://radonroster.com/pa/city/harrisburg-pa/radon-guide/)
+- [Hiring a radon firm in Hershey](https://radonroster.com/pa/city/hershey-pa/radon-guide/)
 
-#### DEP cert IDs
+## Related guides
 
-mitigation #3287 · testing #3287
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3287)
-
-
-### Enviroquest, Inc.
-
-✓ PA DEP certifiedMitigationTesting
-
-Harrisburg4 certified people
-
-#### Address
-
-* 1738 N 3Rd St Ste A, Harrisburg, PA
-
-#### Certified individuals
-
-* Durborow, Brent (testing #9068)
-* Miller, Cory (mitigation #7516)
-* Staz, Iii, John (testing #1512, mitigation #1512)
-* Staz, Michael (mitigation #7227)
-
-#### DEP cert IDs
-
-mitigation #1512 · mitigation #1725 · mitigation #7227 · mitigation #7516 · testing #1512 · testing #1725 · testing #9068
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1512)
-
-
-### Enviroquest, Inc.
-
-✓ PA DEP certifiedMitigation
-
-Harrisburg1 certified person
-
-#### Address
-
-* 1738 N. 3Rd St, Harrisburg, PA
-
-#### Certified individuals
-
-* Durborow, Brent (mitigation #7458)
-
-#### DEP cert IDs
-
-mitigation #7458
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F7458)
-
-
-### Radon, Joseph
-
-✓ PA DEP certifiedMitigationTesting
-
-Harrisburg1 certified person
-
-#### Address
-
-* 400 Market St, Harrisburg, PA
-
-#### Certified individuals
-
-* Radon, Joseph (testing #1234, mitigation #1234)
-
-#### DEP cert IDs
-
-mitigation #1234 · testing #1234
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1234)
-
-
-## Where can I get radon testing in Dauphin County, PA? (3 firms)
-
-Want to test your own home first? If you have never tested, you may qualify for a [free radon test kit in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/).
-
-### Wentz, Brian
-
-✓ PA DEP certifiedTesting
-
-Harrisburg1 certified person
-
-#### Address
-
-* 6235 Warren Ave, Harrisburg, PA
-
-#### Certified individuals
-
-* Wentz, Brian (testing #2829)
-
-#### DEP cert IDs
-
-testing #2829
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2829)
-
-
-### Matteson, Chris
-
-✓ PA DEP certifiedTesting
-
-Hershey1 certified person
-
-#### Address
-
-* 151 W Chocolate Ave, Hershey, PA
-
-#### Certified individuals
-
-* Matteson, Chris (testing #2337)
-
-#### DEP cert IDs
-
-testing #2337
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2337)
-
-
-### Biechler, Michael
-
-✓ PA DEP certifiedTesting
-
-Middletown1 certified person
-
-#### Address
-
-* 2466 Roundtop Rd, Middletown, PA
-
-#### Certified individuals
-
-* Biechler, Michael (testing #2102)
-
-#### DEP cert IDs
-
-testing #2102
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2102)
-
-
-## Which radon labs are in Dauphin County, PA? (1 firm)
-
-### Accustar Labs
-
-✓ PA DEP certifiedLab
-
-Harrisburg2 certified people
-
-#### Address
-
-* 6951 Allentown Blvd, Harrisburg, PA
-
-#### Certified individuals
-
-* Kapturowski, David (lab #1935)
-* Price, Shawn (lab #3583)
-
-#### DEP cert IDs
-
-lab #1935 · lab #3583
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyLab.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1935)
-
-
-## Which counties border Dauphin County, PA?
-
-[Cumberland](https://radonroster.com/pa/county/cumberland/) (6 firms) · [Juniata](https://radonroster.com/pa/county/juniata/) (0 firms) · [Lancaster](https://radonroster.com/pa/county/lancaster/) (9 firms) · [Lebanon](https://radonroster.com/pa/county/lebanon/) (4 firms) · [Northumberland](https://radonroster.com/pa/county/northumberland/) (1 firms) · [Perry](https://radonroster.com/pa/county/perry/) (1 firms) · [Schuylkill](https://radonroster.com/pa/county/schuylkill/) (5 firms) · [York](https://radonroster.com/pa/county/york/) (8 firms). Firms often serve across county lines.
-
-Adjacency from U.S. Census Bureau county adjacency file.
-
-## Which Dauphin County cities have Radon Roster hiring guides?
-
-[Harrisburg](https://radonroster.com/pa/city/harrisburg-pa/) ([guide](https://radonroster.com/pa/city/harrisburg-pa/radon-guide/)) · [Hershey](https://radonroster.com/pa/city/hershey-pa/) ([guide](https://radonroster.com/pa/city/hershey-pa/radon-guide/))
-
-## How do I hire a radon pro in Dauphin County, PA?
-
-With 51% of 67,255 basement tests at or above 4 pCi/L (above the 37% statewide share), Dauphin County has 4 DEP-certified mitigation firms based locally.
-
-* **Verify:** check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory), ask for the DEP ID ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call 800-237-2366.
-* **Typical cost:** $800-$1,200 for a mitigation system, national range from the [HomeAdvisor cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-radon-gas/).
-* **Selling or buying:** PA's seller disclosure form asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
-
-Detailed local guides: [How to find a radon expert in Harrisburg](https://radonroster.com/pa/city/harrisburg-pa/radon-guide/) · [How to find a radon expert in Hershey](https://radonroster.com/pa/city/hershey-pa/radon-guide/)
-
-## Frequently asked questions
-
-**How many certified radon mitigation firms are in Dauphin County?**
-
-4 DEP-certified firms offering mitigation and 8 certified radon firms in total list a business address in Dauphin County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Dauphin County radon tests are high?**
-
-51% of 67,255 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 4.1 pCi/L.
-
-**How much does radon mitigation cost in Dauphin County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-**Want firms to contact you?**One request to Dauphin mitigators[Request quotes](https://radonroster.com/quotes/?county=dauphin)
-
-Data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026. Guides: [What is radon?](https://radonroster.com/what-is-radon/) · [Testing vs mitigation](https://radonroster.com/testing-vs-mitigation/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/)
-
-Our advice
-
-## What should I check before hiring a radon pro in Dauphin?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How many certified radon mitigation firms are in Dauphin County?**
-
-4 DEP-certified firms offering mitigation and 8 certified radon firms in total list a business address in Dauphin County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Dauphin County radon tests are high?**
-
-51% of 67,255 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 4.1 pCi/L.
-
-**How much does radon mitigation cost in Dauphin County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
+- [Testing versus mitigation](https://radonroster.com/testing-vs-mitigation/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

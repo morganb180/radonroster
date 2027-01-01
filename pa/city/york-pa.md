@@ -1,569 +1,79 @@
 ---
-title: "Radon Testing & Mitigation in York, PA | Radon Roster"
-description: "58% of 28,440 basement radon tests in York, PA were at or above 4 pCi/L (PA DEP data). Find DEP-certified radon testers and mitigators nearby."
+title: "Radon Testing in York, PA: Results & Certified Firms"
+description: "58% of 28,440 basement radon tests in York, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/city/york-pa/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Cities](https://radonroster.com/pa/cities/)›York
+[Pennsylvania](https://radonroster.com/) / [York County](https://radonroster.com/pa/county/york/) / York
 
-# Radon testing & mitigation in York, PA
+# Radon testing in York, PA
 
-**Quick answer:** For homeowners, buyers and sellers in York, PA: 58% of 28,440 basement radon tests with a York address in PA DEP's records were at or above EPA's 4 pCi/L action level and above the statewide 37%. The median York result, 5.0 pCi/L, is itself over the line. Test first; if you're at 4 pCi/L or higher, hire a PA DEP-certified mitigator. Radon Roster lists 5 certified firms based in York, and you can [request free quotes through Radon Roster](https://radonroster.com/quotes/?city=york).
+4 PA DEP-certified radon firms are based in York. The directory below also includes nearby firms.
 
-York sits in York County. In the PA DEP test dataset, 28,440 basement radon tests carry a York address. Their median was **5.0 pCi/L**, and **58%** came in at or above EPA's 4 pCi/L action level. Across all of York County it was 56%, and statewide 37%. Even where the average is lower, neighboring houses can test very differently, so every home should be tested.
+Updated Jan 1, 2027
 
-## York radon test data
+## Radon test results in York
 
-York**58%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 28,440 | 58% | 5.0 |
+| First floor | 10,682 | 33% | 2.1 |
 
-York Co.**56%**
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes. City figures use the municipality or mailing-address name.
 
-Statewide**37%**
+Across York County, 56% of basement tests were at or above EPA's action level; statewide, the share was 37%.
 
-Share of basement tests ≥ 4 pCi/L
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**5.0**median pCi/L
+## Certified radon firms for York
 
-**28,440**tests on record
+- [Andrew Fritsch](https://radonroster.com/pa/firms/andrew-fritsch-f3541/): Mitigation · Ephrata · Lancaster County · 5.0/5 from 135 Google reviews · Top rated · DEP #3541
+- [Precision Inspections & Radon Solutions](https://radonroster.com/pa/firms/precision-inspections-and-radon-solutions-f2404/): Mitigation · Testing · Mechanicsburg · Cumberland County · 5.0/5 from 102 Google reviews · Top rated · DEP #2404
+- [Dan Hoffman](https://radonroster.com/pa/firms/dan-hoffman-f3493/): Testing · York · 5.0/5 from 96 Google reviews · Top rated · DEP #3493
+- [American Radon Solutions](https://radonroster.com/pa/firms/american-radon-solutions-inc-f1418/): Mitigation · Camp Hill · Cumberland County · 5.0/5 from 46 Google reviews · Top rated · DEP #1418
+- [The Mitigator](https://radonroster.com/pa/firms/seymour-levine-f2735/): Mitigation · Testing · Central Pennsylvania · 5.0/5 from 34 Google reviews · Top rated · DEP #2735
+- [JK Mechanical](https://radonroster.com/pa/firms/jk-mechanical-inc-f3747/): Mitigation · Testing · Willow Street · Lancaster County · 4.9/5 from 1,483 Google reviews · Top rated · DEP #3747
+- [Jooik Ro](https://radonroster.com/pa/firms/jooik-ro-f2760/): Mitigation · Testing · Carlisle · Cumberland County · 5.0/5 from 16 Google reviews · DEP #2760
+- [Enviroquest](https://radonroster.com/pa/firms/enviroquest-inc-f1512/): Mitigation · Testing · Harrisburg · Dauphin County · 4.8/5 from 320 Google reviews · Top rated · DEP #1512
+- [Radon Protection Services of Gettysburg](https://radonroster.com/pa/firms/radon-protection-services-of-gettysburg-f0275/): Mitigation · Testing · Gettysburg · Adams County · 5.0/5 from 4 Google reviews · DEP #0275
+- [RJH Radon Mitigation](https://radonroster.com/pa/firms/rjh-radon-mitigation-inc-f0565/): Mitigation · Akron · Lancaster County · 5.0/5 from 1 Google review · DEP #0565
+- [Absolute Radon Mitigation](https://radonroster.com/pa/firms/absolute-radon-mitigation-llc-f1965/): Mitigation · Testing · York · 4.2/5 from 25 Google reviews · DEP #1965
+- [Mike Sheely](https://radonroster.com/pa/firms/mike-sheely-f2691/): Mitigation · Enola · Cumberland County · 4.0/5 from 35 Google reviews · DEP #2691
+- [Robert Meyer Jr.](https://radonroster.com/pa/firms/meyer-jr-robert-f1800/): Mitigation · Testing · Wellsville · 3.7/5 from 9 Google reviews · DEP #1800
+- [Homechek](https://radonroster.com/pa/firms/homechek-inc-f8760/): Testing · York · DEP #8760
+- [Isaiah Unger](https://radonroster.com/pa/firms/isaiah-unger-f3674/): Testing · York · DEP #3674
+- [Joseph Radon](https://radonroster.com/pa/firms/joseph-radon-f1234/): Mitigation · Testing · Harrisburg · Dauphin County · DEP #1234
+- [Shawn Haney](https://radonroster.com/pa/firms/shawn-haney-f3093/): Testing · Wrightsville · DEP #3093
+- [Steven Sipe](https://radonroster.com/pa/firms/steven-sipe-f3287/): Mitigation · Testing · Halifax · Dauphin County · DEP #3287
 
-**5**firms based here
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-City figures come from the municipality / mailing-address name in [PA DEP's Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (computed 2026-10-11). They count tests, not homes.
+## Before you hire
 
-Below are the PA DEP-certified firms with a business address in York, then other firms in York County, then mitigation firms in the counties next door. Certified pros often travel, so ask each one whether they cover your street.
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-[**Read the York radon hiring guide →**](https://radonroster.com/pa/city/york-pa/radon-guide/) (how to verify certification, questions to ask, costs, FAQ)
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-## Which certified radon firms are based in York, PA? (5)
+**Get quotes for York**
 
-Radon Roster lists 5 PA DEP-certified radon firms with a business address in York; 1 of them is certified for mitigation.
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-[Mitigation1](#local-mitigation)[Testing4](#local-testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+[Get free quotes](https://radonroster.com/quotes/?county=york)
 
-## Who installs radon mitigation systems in York, PA? (1 firm)
+## Nearby areas
 
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
+- [York County](https://radonroster.com/pa/county/york/)
+- [Hanover](https://radonroster.com/pa/city/hanover-pa/)
+- [Camp Hill](https://radonroster.com/pa/city/camp-hill-pa/)
+- [Gettysburg](https://radonroster.com/pa/city/gettysburg-pa/)
+- [Harrisburg](https://radonroster.com/pa/city/harrisburg-pa/)
+- [Hershey](https://radonroster.com/pa/city/hershey-pa/)
+- [Lancaster](https://radonroster.com/pa/city/lancaster-pa/)
+- [Mechanicsburg](https://radonroster.com/pa/city/mechanicsburg-pa/)
+- [Carlisle](https://radonroster.com/pa/city/carlisle-pa/)
 
-### Absolute Radon Mitigation, LLC
+## Related guides
 
-✓ PA DEP certifiedMitigationTesting
-
-York2 certified people
-
-#### Address
-
-* 800 Locust Grove Rd, York, PA
-
-#### Certified individuals
-
-* Richard, Troy (mitigation #7244)
-* Schlaline, Jeffrey (testing #1965, mitigation #1965)
-
-#### DEP cert IDs
-
-mitigation #1965 · mitigation #1966 · mitigation #7244 · testing #1965
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1965)
-
-
-## Where can I get radon testing in York, PA? (4 firms)
-
-### Hoffman, Dan
-
-✓ PA DEP certifiedTesting
-
-York1 certified person
-
-#### Address
-
-* 118 N Manheim St, York, PA
-
-#### Certified individuals
-
-* Hoffman, Dan (testing #3493)
-
-#### DEP cert IDs
-
-testing #3493
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3493)
-
-
-### Homechek Inc
-
-✓ PA DEP certifiedTesting
-
-York1 certified person
-
-#### Address
-
-* 2575 Eastern Blvd Ste 210, York, PA
-
-#### Certified individuals
-
-* Kruszon, Tate (testing #8760)
-
-#### DEP cert IDs
-
-testing #8760
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F8760)
-
-
-### Homechek, Inc.
-
-✓ PA DEP certifiedTesting
-
-York4 certified people
-
-#### Address
-
-* 2575 Eastern Blvd, York, PA
-
-#### Certified individuals
-
-* Hodges, Matt (testing #8438)
-* Johnson, Steven (testing #1630)
-* Murog, Alex (testing #8699)
-* Wilson, Nicholas (testing #9130)
-
-#### DEP cert IDs
-
-testing #1630 · testing #1631 · testing #8438 · testing #8699 · testing #9130
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1630)
-
-
-### Unger, Isaiah
-
-✓ PA DEP certifiedTesting
-
-York1 certified person
-
-#### Address
-
-* 613 Edgewood Rd, York, PA
-
-#### Certified individuals
-
-* Unger, Isaiah (testing #3674)
-
-#### DEP cert IDs
-
-testing #3674
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3674)
-
-
-## Which other certified radon firms are in York County? (3)
-
-Radon Roster lists 3 more PA DEP-certified firms elsewhere in York County. Certified pros often travel, so ask whether they cover your street in York.
-
-[Mitigation2](#county-mitigation)[Testing1](#county-testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
-
-## Who else installs radon mitigation systems in York County? (2 firms)
-
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
-
-### The Mitigator
-
-✓ PA DEP certifiedMitigationTesting
-
-Central Pennsylvania · 1 certified person
-
-#### Service area
-
-* Central Pennsylvania
-
-#### Certified individuals
-
-* Levine, Seymour (testing #2735, mitigation #2735)
-
-#### DEP cert IDs
-
-mitigation #2735 · testing #2735
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2735)
-
-
-### Meyer, Jr., Robert
-
-✓ PA DEP certifiedMitigationTesting
-
-Wellsville1 certified person
-
-#### Address
-
-* 247 Mine Bank Rd, Wellsville, PA
-
-#### Certified individuals
-
-* Meyer, Jr., Robert (testing #1800, mitigation #1800)
-
-#### DEP cert IDs
-
-mitigation #1800 · testing #1800
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1800)
-
-
-## Where else can I get radon testing in York County? (1 firm)
-
-### Haney, Shawn
-
-✓ PA DEP certifiedTesting
-
-Wrightsville1 certified person
-
-#### Address
-
-* 320 Walnut St., Wrightsville, PA
-
-#### Certified individuals
-
-* Haney, Shawn (testing #3093)
-
-#### DEP cert IDs
-
-testing #3093
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3093)
-
-
-## Which radon mitigation firms near York are in neighboring counties? (13)
-
-13 PA DEP-certified mitigation firms are based in counties next to York County. Ask each one whether it serves your address in York.
-
-### Radon Protection Services Of Gettysburg
-
-✓ PA DEP certifiedMitigationTestingAdams County
-
-Gettysburg5 certified people
-
-#### Address
-
-* 282 Longstreet Dr, Gettysburg, PA
-
-#### Certified individuals
-
-* Anderson, Robert (testing #1688, mitigation #1688)
-* Caruso, John (testing #8714)
-* Giuffreda, Matthew (testing #9120)
-* Giuffreda, Matthew P. (mitigation #7624)
-* Gorman, Steven (testing #9067)
-
-#### DEP cert IDs
-
-mitigation #0275 · mitigation #1688 · mitigation #7624 · testing #0275 · testing #1688 · testing #8714 · testing #9067 · testing #9120
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F0275)
-
-
-### American Radon Solutions, Inc.
-
-✓ PA DEP certifiedMitigationCumberland County
-
-Camp Hill2 certified people
-
-#### Address
-
-* 3537 Hartzdale Dr Suite H, Camp Hill, PA
-
-#### Certified individuals
-
-* Nguyen, Cuong (mitigation #7058)
-* Nguyen, Tuan (mitigation #1419)
-
-#### DEP cert IDs
-
-mitigation #1418 · mitigation #1419 · mitigation #7058
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1418)
-
-
-### Precision Inspections & Radon Solutions
-
-✓ PA DEP certifiedMitigationTestingCumberland County
-
-Mechanicsburg4 certified people
-
-#### Address
-
-* 4900 Carlisle Pk #277, Mechanicsburg, PA
-
-#### Certified individuals
-
-* Ling, Jeremy (testing #8493, mitigation #2404)
-* Ling, Selena (testing #3104)
-* Pealer, Connor (mitigation #7544)
-* Price, Michael (testing #8909)
-
-#### DEP cert IDs
-
-mitigation #2404 · mitigation #3355 · mitigation #7544 · testing #3104 · testing #3105 · testing #8493 · testing #8909
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2404)
-
-
-### Ro, Jooik
-
-✓ PA DEP certifiedMitigationTestingCumberland County
-
-Carlisle1 certified person
-
-#### Address
-
-* 30 Sunset Dr, Carlisle, PA
-
-#### Certified individuals
-
-* Ro, Jooik (testing #2760, mitigation #2760)
-
-#### DEP cert IDs
-
-mitigation #2760 · testing #2760
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2760)
-
-
-### Sheely, Mike
-
-✓ PA DEP certifiedMitigationCumberland County
-
-Enola1 certified person
-
-#### Address
-
-* 1000 Wolfe Rd, Enola, PA
-
-#### Certified individuals
-
-* Sheely, Mike (mitigation #2691)
-
-#### DEP cert IDs
-
-mitigation #2691
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2691)
-
-
-### Enviroquest, Inc.
-
-✓ PA DEP certifiedMitigationTestingDauphin County
-
-Harrisburg4 certified people
-
-#### Address
-
-* 1738 N 3Rd St Ste A, Harrisburg, PA
-
-#### Certified individuals
-
-* Durborow, Brent (testing #9068)
-* Miller, Cory (mitigation #7516)
-* Staz, Iii, John (testing #1512, mitigation #1512)
-* Staz, Michael (mitigation #7227)
-
-#### DEP cert IDs
-
-mitigation #1512 · mitigation #1725 · mitigation #7227 · mitigation #7516 · testing #1512 · testing #1725 · testing #9068
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1512)
-
-
-### Enviroquest, Inc.
-
-✓ PA DEP certifiedMitigationDauphin County
-
-Harrisburg1 certified person
-
-#### Address
-
-* 1738 N. 3Rd St, Harrisburg, PA
-
-#### Certified individuals
-
-* Durborow, Brent (mitigation #7458)
-
-#### DEP cert IDs
-
-mitigation #7458
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F7458)
-
-
-### Radon, Joseph
-
-✓ PA DEP certifiedMitigationTestingDauphin County
-
-Harrisburg1 certified person
-
-#### Address
-
-* 400 Market St, Harrisburg, PA
-
-#### Certified individuals
-
-* Radon, Joseph (testing #1234, mitigation #1234)
-
-#### DEP cert IDs
-
-mitigation #1234 · testing #1234
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1234)
-
-
-### Sipe, Steven
-
-✓ PA DEP certifiedMitigationTestingDauphin County
-
-Halifax1 certified person
-
-#### Address
-
-* 69 Million Dollar Rd, Halifax, PA
-
-#### Certified individuals
-
-* Sipe, Steven (testing #3287, mitigation #3287)
-
-#### DEP cert IDs
-
-mitigation #3287 · testing #3287
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3287)
-
-
-### Fritsch, Andrew
-
-✓ PA DEP certifiedMitigationLancaster County
-
-Ephrata1 certified person
-
-#### Address
-
-* 110 S Line Rd, Ephrata, PA
-
-#### Certified individuals
-
-* Fritsch, Andrew (mitigation #3541)
-
-#### DEP cert IDs
-
-mitigation #3541
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3541)
-
-
-### Jk Mechanical Inc
-
-✓ PA DEP certifiedMitigationTestingLancaster County
-
-Willow Street3 certified people
-
-#### Address
-
-* 202 W Kendig Rd, Willow Street, PA
-
-#### Certified individuals
-
-* Salvatore, Alexander (mitigation #7729)
-* Salvatore, Andrew (mitigation #7730)
-* Shimp, Brian (testing #3747, mitigation #3747)
-
-#### DEP cert IDs
-
-mitigation #3747 · mitigation #3748 · mitigation #7729 · mitigation #7730 · testing #3747
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3747)
-
-
-### Rjh Radon Mitigation Inc
-
-✓ PA DEP certifiedMitigationLancaster County
-
-Akron2 certified people
-
-#### Address
-
-* Po Box 91, Akron, PA
-
-#### Certified individuals
-
-* Hoffman, Elliot (mitigation #3058)
-* Sauder, Keith (mitigation #7582)
-
-#### DEP cert IDs
-
-mitigation #0565 · mitigation #3058 · mitigation #7582
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F0565)
-
-
-## York County radon test data
-
-York**56%**
-
-Statewide**37%**
-
-Share of basement tests ≥ 4 pCi/L
-
-**4.9**median basement pCi/L
-
-**81,840**basement tests on record
-
-**#7**of 67 PA counties by share ≥ 4
-
-First floor: **33%** of 10,682 tests ≥ 4 pCi/L, median 2.1
-
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
-
-[All York County listings →](https://radonroster.com/pa/county/york/) · [York radon guide](https://radonroster.com/pa/city/york-pa/radon-guide/)
-
-**Want firms to contact you?**One request to York mitigators[Request quotes](https://radonroster.com/quotes/?city=york)
-
-## Which cities near York have radon pages?
-
-[Camp Hill](https://radonroster.com/pa/city/camp-hill-pa/) · [Gettysburg](https://radonroster.com/pa/city/gettysburg-pa/) · [Harrisburg](https://radonroster.com/pa/city/harrisburg-pa/) · [Hershey](https://radonroster.com/pa/city/hershey-pa/) · [Lancaster](https://radonroster.com/pa/city/lancaster-pa/) · [Mechanicsburg](https://radonroster.com/pa/city/mechanicsburg-pa/)
-
-Firm data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026; test statistics computed 2026-10-11 from PA DEP's Radon Test Results.
-
-Our advice
-
-## What should I check before hiring a radon pro in York?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How common is high radon in York, PA?**
-
-58% of 28,440 basement radon tests with a York address in PA DEP's records were at or above EPA's 4 pCi/L action level (median 5.0 pCi/L). Statewide the share is 37%. Only a test tells you your home's level.
-
-**Which DEP-certified radon firms are in or near York?**
-
-Radon Roster lists 5 PA DEP-certified firms based in York, 3 more elsewhere in York County and 13 mitigation firms in neighboring counties. Check any firm's cert ID in the PA DEP Radon Services Directory or call 800-237-2366.
-
-**What radon level should be fixed?**
-
-EPA recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
-
-**How much does radon mitigation cost near York?**
-
-We don't have York-specific price data. PA DEP says most radon mitigation systems typically cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-More guides: [York radon hiring guide](https://radonroster.com/pa/city/york-pa/radon-guide/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/) · [Free test kits](https://radonroster.com/free-radon-test-kit-pennsylvania/) · [Mitigation in PA](https://radonroster.com/radon-mitigation-pennsylvania/) · [What is radon?](https://radonroster.com/what-is-radon/)
-
-Nearby city pages[Camp Hill](https://radonroster.com/pa/city/camp-hill-pa/) · [Gettysburg](https://radonroster.com/pa/city/gettysburg-pa/) · [Harrisburg](https://radonroster.com/pa/city/harrisburg-pa/) · [Hershey](https://radonroster.com/pa/city/hershey-pa/) · [Lancaster](https://radonroster.com/pa/city/lancaster-pa/) · [Mechanicsburg](https://radonroster.com/pa/city/mechanicsburg-pa/) · [Hanover](https://radonroster.com/pa/city/hanover-pa/) · [Carlisle](https://radonroster.com/pa/city/carlisle-pa/)
+- [How to hire a radon firm in York](https://radonroster.com/pa/city/york-pa/radon-guide/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

@@ -1,374 +1,82 @@
 ---
-title: "Radon Testing & Mitigation in Delaware County, PA"
-description: "12 DEP-certified radon firms in Delaware County, PA. 20% of 151,566 basement tests were at or above 4 pCi/L. See DEP cert IDs and contacts."
+title: "Radon Testing in Delaware County, PA: Results & Certified Firms"
+description: "20% of 151,566 basement radon tests in Delaware County, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/county/delaware/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Counties](https://radonroster.com/pa/counties/)›Delaware
+[Pennsylvania](https://radonroster.com/) / [Counties](https://radonroster.com/pa/counties/) / Delaware
 
-# Radon testing & mitigation in Delaware County, PA
+# Radon testing in Delaware County, PA
 
-20% of basement tests here came back at or above 4 pCi/L, well below the statewide 37%. That means about one in 5 homes tested needs a fix.
+11 PA DEP-certified radon firms list a business address in Delaware County; 1 offers mitigation.
 
-## Delaware County radon test data
+Updated Jan 1, 2027
 
-Delaware**20%**
+## Radon test results in Delaware County
 
-Statewide**37%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 151,566 | 20% | 2.0 |
+| First floor | 23,151 | 8% | 1.1 |
 
-Share of basement tests ≥ 4 pCi/L
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes.
 
-**2.0**median basement pCi/L
+By the share of basement tests at or above EPA's action level, Delaware County ranks #66 of 67 Pennsylvania counties. Statewide, 37% of basement tests were high.
 
-**151,566**basement tests on record
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**#66**of 67 PA counties by share ≥ 4
+## Certified radon firms for Delaware County
 
-First floor: **8%** of 23,151 tests ≥ 4 pCi/L, median 1.1
+- [House Inspect](https://radonroster.com/pa/firms/house-inspect-inc-f8063/): Testing · Media · 4.4/5 from 35 Google reviews · DEP #8063
+- [Boro Environmental](https://radonroster.com/pa/firms/boro-environmental-inc-f0125/): Testing · Glenolden · DEP #0125
+- [Castle Inspecti](https://radonroster.com/pa/firms/castle-inspecti-f8354/): Testing · Springfield · DEP #8354
+- [Dominick Peda](https://radonroster.com/pa/firms/dominick-peda-f2624/): Testing · Media · DEP #2624
+- [Eugene Spoehr Jr.](https://radonroster.com/pa/firms/spoehr-jr-eugene-f1915/): Testing · Chadds Ford · DEP #1915
+- [Gary Olinchak](https://radonroster.com/pa/firms/gary-olinchak-f3003/): Mitigation · Crum Lynne · DEP #3003
+- [Homepro Systems O](https://radonroster.com/pa/firms/homepro-systems-o-f8736/): Testing · Brookhaven · DEP #8736
+- [Jeffrey Hunt](https://radonroster.com/pa/firms/jeffrey-hunt-f3022/): Testing · Chadds Ford · DEP #3022
+- [Jon Knell](https://radonroster.com/pa/firms/jon-knell-f3699/): Testing · Aston · DEP #3699
+- [Michael Bednar Jr.](https://radonroster.com/pa/firms/bednar-jr-michael-f3740/): Testing · Springfield · DEP #3740
+- [Stephen J. Fiorelli](https://radonroster.com/pa/firms/stephen-j-fiorelli-f1609/): Testing · Ridley Park · DEP #1609
 
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
+### Mitigation firms in nearby counties
 
-**12 DEP-certified firms** have a business address in Delaware County (1 offer mitigation), with 19 certified individuals between them. [Get free quotes](https://radonroster.com/quotes/?county=delaware)
+- [Airotox](https://radonroster.com/pa/firms/airotox-f2741/): Mitigation · Lansdale · Montgomery County · 5.0/5 from 209 Google reviews · Top rated · DEP #2741
+- [RVS Radon Mitigation](https://radonroster.com/pa/firms/rvs-radon-mitigation-f7735/): Mitigation · Philadelphia · Philadelphia County · 5.0/5 from 129 Google reviews · Top rated · DEP #7735
+- [Gutridge Inspections](https://radonroster.com/pa/firms/gutridge-inspections-f2973/): Mitigation · Testing · Pottstown · Chester County · 5.0/5 from 111 Google reviews · Top rated · DEP #2973
+- [Radon Technology & Enviromental](https://radonroster.com/pa/firms/radon-technology-and-enviromental-inc-f1308/): Mitigation · Royersford · Montgomery County · 4.9/5 from 246 Google reviews · Top rated · DEP #1308
+- [Safe Shelter Environmental](https://radonroster.com/pa/firms/safe-shelter-environmental-f0207/): Mitigation · Testing · West Chester · Chester County · 4.8/5 from 627 Google reviews · Top rated · DEP #0207
+- [Radon-Rid](https://radonroster.com/pa/firms/radon-rid-llc-f2585/): Mitigation · Testing · Phoenixville · Montgomery County · 4.7/5 from 59 Google reviews · Top rated · DEP #2585
 
-[Mitigation1](#mitigation)[Testing11](#testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-## Who installs radon mitigation systems in Delaware County, PA? (1 firm)
+## Before you hire
 
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-### Olinchak, Gary
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-✓ PA DEP certifiedMitigation
+If you are selling, Pennsylvania's [seller disclosure form](https://radonroster.com/pa/real-estate-radon-disclosure/) asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
 
-Crum Lynne1 certified person
+**Get quotes for Delaware County**
 
-#### Address
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-* 512 Smiley St, Crum Lynne, PA
+[Get free quotes](https://radonroster.com/quotes/?county=delaware)
 
-#### Certified individuals
+## Nearby areas
 
-* Olinchak, Gary (mitigation #3003)
+- [Media](https://radonroster.com/pa/city/media-pa/)
+- [Chester County](https://radonroster.com/pa/county/chester/)
+- [Montgomery County](https://radonroster.com/pa/county/montgomery/)
+- [Philadelphia County](https://radonroster.com/pa/county/philadelphia/)
 
-#### DEP cert IDs
+### Local hiring guides
 
-mitigation #3003
+- [Hiring a radon firm in Media](https://radonroster.com/pa/city/media-pa/radon-guide/)
 
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3003)
+## Related guides
 
-
-## Where can I get radon testing in Delaware County, PA? (11 firms)
-
-Want to test your own home first? If you have never tested, you may qualify for a [free radon test kit in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/).
-
-### Knell, Jon
-
-✓ PA DEP certifiedTesting
-
-Aston1 certified person
-
-#### Address
-
-* 1120 Eleanor Circle, Aston, PA
-
-#### Certified individuals
-
-* Knell, Jon (testing #3699)
-
-#### DEP cert IDs
-
-testing #3699
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3699)
-
-
-### Homepro Systems O
-
-⚠ Name may be cut off in DEP records
-
-✓ PA DEP certifiedTesting
-
-Brookhaven1 certified person
-
-#### Address
-
-* 6301 Hilltop Dr, Brookhaven, PA
-
-#### Certified individuals
-
-* Dreisbach, Jack (testing #8736)
-
-#### DEP cert IDs
-
-testing #8736
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F8736)
-
-
-### Hunt, Jeffrey
-
-✓ PA DEP certifiedTesting
-
-Chadds Ford1 certified person
-
-#### Address
-
-* P.O. Box 1402, Chadds Ford, PA
-
-#### Certified individuals
-
-* Hunt, Jeffrey (testing #3022)
-
-#### DEP cert IDs
-
-testing #3022
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3022)
-
-
-### Spoehr, Jr, Eugene
-
-✓ PA DEP certifiedTesting
-
-Chadds Ford1 certified person
-
-#### Address
-
-* 226 A Ridge Rd, Chadds Ford, PA
-
-#### Certified individuals
-
-* Spoehr, Jr, Eugene (testing #1915)
-
-#### DEP cert IDs
-
-testing #1915
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1915)
-
-
-### Boro Environmental, Inc.
-
-✓ PA DEP certifiedTesting
-
-Glenolden4 certified people
-
-#### Address
-
-* 501 Sharp Ave, Glenolden, PA
-
-#### Certified individuals
-
-* Bruno, Rob (testing #0126)
-* Bruno, Ron (testing #8023)
-* Guttschall, Brian (testing #8541)
-* Novack, Gary (testing #9123)
-
-#### DEP cert IDs
-
-testing #0125 · testing #0126 · testing #8023 · testing #8541 · testing #9123
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F0125)
-
-
-### House Inspect, Inc
-
-✓ PA DEP certifiedTesting
-
-Media2 certified people
-
-#### Address
-
-* 601 N Olive St, Media, PA
-
-#### Certified individuals
-
-* Bradley, Peter (testing #8154)
-* Illingworth, Blaine (testing #8063)
-
-#### DEP cert IDs
-
-testing #8063 · testing #8154
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/WebTestAlpha.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F8063)
-
-
-### House Inspect, Inc
-
-✓ PA DEP certifiedTesting
-
-Media4 certified people
-
-#### Address
-
-* 601 North Olive Street, Media, PA
-
-#### Certified individuals
-
-* Esposito, Fidel (testing #8473)
-* Fisher, Michael (testing #8484)
-* Greenberg, Ted (testing #8474)
-* Lawn, Cindy (testing #8485)
-
-#### DEP cert IDs
-
-testing #8473 · testing #8474 · testing #8484 · testing #8485
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/WebTestAlpha.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F8473)
-
-
-### Peda, Dominick
-
-✓ PA DEP certifiedTesting
-
-Media1 certified person
-
-#### Address
-
-* 40 N Feathering Ln, Media, PA
-
-#### Certified individuals
-
-* Peda, Dominick (testing #2624)
-
-#### DEP cert IDs
-
-testing #2624
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2624)
-
-
-### Fiorelli, Stephen J.
-
-✓ PA DEP certifiedTesting
-
-Ridley Park1 certified person
-
-#### Address
-
-* 700 Braxton Rd, Ridley Park, PA
-
-#### Certified individuals
-
-* Fiorelli, Stephen J. (testing #1609)
-
-#### DEP cert IDs
-
-testing #1609
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1609)
-
-
-### Bednar, Jr., Michael
-
-✓ PA DEP certifiedTesting
-
-Springfield1 certified person
-
-#### Address
-
-* 265 Hemlock Ln, Springfield, PA
-
-#### Certified individuals
-
-* Bednar, Jr., Michael (testing #3740)
-
-#### DEP cert IDs
-
-testing #3740
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3740)
-
-
-### Castle Inspecti
-
-⚠ Name may be cut off in DEP records
-
-✓ PA DEP certifiedTesting
-
-Springfield1 certified person
-
-#### Address
-
-* 20 Thornridge Road, Springfield, PA
-
-#### Certified individuals
-
-* Butler, Christine (testing #8354)
-
-#### DEP cert IDs
-
-testing #8354
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/WebTestAlpha.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F8354)
-
-
-## Which counties border Delaware County, PA?
-
-[Chester](https://radonroster.com/pa/county/chester/) (18 firms) · [Montgomery](https://radonroster.com/pa/county/montgomery/) (29 firms) · [Philadelphia](https://radonroster.com/pa/county/philadelphia/) (10 firms). Firms often serve across county lines.
-
-Adjacency from U.S. Census Bureau county adjacency file.
-
-## Which Delaware County cities have Radon Roster hiring guides?
-
-[Media](https://radonroster.com/pa/city/media-pa/) ([guide](https://radonroster.com/pa/city/media-pa/radon-guide/))
-
-## How do I hire a radon pro in Delaware County, PA?
-
-With 20% of 151,566 basement tests at or above 4 pCi/L (below the 37% statewide share), Delaware County has 1 DEP-certified mitigation firm based locally.
-
-* **Verify:** check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory), ask for the DEP ID ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call 800-237-2366.
-* **Typical cost:** $800-$1,200 for a mitigation system, national range from the [HomeAdvisor cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-radon-gas/).
-* **Selling or buying:** PA's seller disclosure form asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
-
-Detailed local guides: [How to find a radon expert in Media](https://radonroster.com/pa/city/media-pa/radon-guide/)
-
-## Frequently asked questions
-
-**How many certified radon mitigation firms are in Delaware County?**
-
-1 DEP-certified firms offering mitigation and 12 certified radon firms in total list a business address in Delaware County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Delaware County radon tests are high?**
-
-20% of 151,566 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 2.0 pCi/L.
-
-**How much does radon mitigation cost in Delaware County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-**Want firms to contact you?**One request to Delaware mitigators[Request quotes](https://radonroster.com/quotes/?county=delaware)
-
-Data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026. Guides: [What is radon?](https://radonroster.com/what-is-radon/) · [Testing vs mitigation](https://radonroster.com/testing-vs-mitigation/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/)
-
-Our advice
-
-## What should I check before hiring a radon pro in Delaware?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How many certified radon mitigation firms are in Delaware County?**
-
-1 DEP-certified firms offering mitigation and 12 certified radon firms in total list a business address in Delaware County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Delaware County radon tests are high?**
-
-20% of 151,566 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 2.0 pCi/L.
-
-**How much does radon mitigation cost in Delaware County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
+- [Testing versus mitigation](https://radonroster.com/testing-vs-mitigation/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

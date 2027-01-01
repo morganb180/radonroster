@@ -1,342 +1,65 @@
 ---
-title: "Radon Testing & Mitigation in Johnstown, PA | Radon Roster"
-description: "43% of 10,172 basement radon tests in Johnstown, PA were at or above 4 pCi/L (PA DEP data). Find DEP-certified radon testers and mitigators nearby."
+title: "Radon Testing in Johnstown, PA: Results & Certified Firms"
+description: "43% of 10,172 basement radon tests in Johnstown, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/city/johnstown-pa/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Cities](https://radonroster.com/pa/cities/)›Johnstown
+[Pennsylvania](https://radonroster.com/) / [Cambria County](https://radonroster.com/pa/county/cambria/) / Johnstown
 
-# Radon testing & mitigation in Johnstown, PA
+# Radon testing in Johnstown, PA
 
-**Quick answer:** For homeowners, buyers and sellers in Johnstown, PA: 43% of 10,172 basement radon tests with a Johnstown address in PA DEP's records were at or above EPA's 4 pCi/L action level, about the same as Cambria County (43%) and above the statewide 37%. Test first; if you're at 4 pCi/L or higher, hire a PA DEP-certified mitigator. Radon Roster lists 2 certified firms based in Johnstown, and you can [request free quotes through Radon Roster](https://radonroster.com/quotes/?city=johnstown).
+Johnstown is in Cambria County. 2 PA DEP-certified radon firms are based in Johnstown. The directory below also includes nearby firms.
 
-Johnstown sits in Cambria County. In the PA DEP test dataset, 10,172 basement radon tests carry a Johnstown address. Their median was **3.5 pCi/L**, and **43%** came in at or above EPA's 4 pCi/L action level. Across all of Cambria County it was 43%, and statewide 37%. Even where the average is lower, neighboring houses can test very differently, so every home should be tested.
+Updated Jan 1, 2027
 
-## Johnstown radon test data
+## Radon test results in Johnstown
 
-Johnstown**43%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 10,172 | 43% | 3.5 |
+| First floor | 1,016 | 22% | 1.5 |
 
-Cambria Co.**43%**
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes. City figures use the municipality or mailing-address name.
 
-Statewide**37%**
+Across Cambria County, 43% of basement tests were at or above EPA's action level; statewide, the share was 37%.
 
-Share of basement tests ≥ 4 pCi/L
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**3.5**median pCi/L
+## Certified radon firms for Johnstown
 
-**10,172**tests on record
+- [Timothy Spicher](https://radonroster.com/pa/firms/timothy-spicher-f3707/): Testing · Nanty Glo · 5.0/5 from 65 Google reviews · Top rated · DEP #3707
+- [Restoration Contracting Services In](https://radonroster.com/pa/firms/restoration-contracting-services-in-f3219/): Mitigation · Testing · New Kensington · Westmoreland County · 4.9/5 from 175 Google reviews · Top rated · DEP #3219
+- [Helping Solutions](https://radonroster.com/pa/firms/helping-solutions-llc-f2854/): Mitigation · Testing · Altoona · Blair County · 5.0/5 from 5 Google reviews · DEP #2854
+- [Keith Carpenter](https://radonroster.com/pa/firms/keith-carpenter-f2037/): Mitigation · Johnstown · 5.0/5 from 3 Google reviews · DEP #2037
+- [Jeffrey Smith](https://radonroster.com/pa/firms/jeffrey-smith-f2165/): Testing · Ebensburg · 3.4/5 from 5 Google reviews · DEP #2165
+- [Alexander Martin](https://radonroster.com/pa/firms/alexander-martin-f3631/): Mitigation · Testing · New Florence · Westmoreland County · DEP #3631
+- [Eric Schuller](https://radonroster.com/pa/firms/eric-schuller-f3708/): Testing · Johnstown · DEP #3708
+- [Jerry A. Petrill](https://radonroster.com/pa/firms/jerry-a-petrill-f1801/): Mitigation · Greensburg · Westmoreland County · DEP #1801
+- [Main Street Radon Remediation](https://radonroster.com/pa/firms/main-street-radon-remediation-f3689/): Mitigation · Testing · Irwin · Westmoreland County · DEP #3689
+- [Mathew Blank](https://radonroster.com/pa/firms/mathew-blank-f3696/): Mitigation · Trafford · Westmoreland County · DEP #3696
 
-**2**firms based here
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-City figures come from the municipality / mailing-address name in [PA DEP's Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (computed 2026-10-11). They count tests, not homes.
+## Before you hire
 
-Below are the PA DEP-certified firms with a business address in Johnstown, then other firms in Cambria County, then mitigation firms in the counties next door. Certified pros often travel, so ask each one whether they cover your street.
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-[**Read the Johnstown radon hiring guide →**](https://radonroster.com/pa/city/johnstown-pa/radon-guide/) (how to verify certification, questions to ask, costs, FAQ)
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-## Which certified radon firms are based in Johnstown, PA? (2)
+**Get quotes for Johnstown**
 
-Radon Roster lists 2 PA DEP-certified radon firms with a business address in Johnstown; 1 of them is certified for mitigation.
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-[Mitigation1](#local-mitigation)[Testing1](#local-testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+[Get free quotes](https://radonroster.com/quotes/?county=cambria)
 
-## Who installs radon mitigation systems in Johnstown, PA? (1 firm)
+## Nearby areas
 
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
+- [Cambria County](https://radonroster.com/pa/county/cambria/)
+- [Altoona](https://radonroster.com/pa/city/altoona-pa/)
+- [Greensburg](https://radonroster.com/pa/city/greensburg-pa/)
 
-### Carpenter, Keith
+## Related guides
 
-✓ PA DEP certifiedMitigation
-
-Johnstown1 certified person
-
-#### Address
-
-* 124 Old Colony Dr, Johnstown, PA
-
-#### Certified individuals
-
-* Carpenter, Keith (mitigation #2037)
-
-#### DEP cert IDs
-
-mitigation #2037
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2037)
-
-
-## Where can I get radon testing in Johnstown, PA? (1 firm)
-
-### Schuller, Eric
-
-✓ PA DEP certifiedTesting
-
-Johnstown1 certified person
-
-#### Address
-
-* 337 Russell Ave, Johnstown, PA
-
-#### Certified individuals
-
-* Schuller, Eric (testing #3708)
-
-#### DEP cert IDs
-
-testing #3708
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3708)
-
-
-## Which other certified radon firms are in Cambria County? (2)
-
-Radon Roster lists 2 more PA DEP-certified firms elsewhere in Cambria County. Certified pros often travel, so ask whether they cover your street in Johnstown.
-
-Mitigation 0[Testing2](#county-testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
-
-## Where else can I get radon testing in Cambria County? (2 firms)
-
-### Smith, Jeffrey
-
-✓ PA DEP certifiedTesting
-
-Ebensburg1 certified person
-
-#### Address
-
-* 1263 Manor Dr, Ebensburg, PA
-
-#### Certified individuals
-
-* Smith, Jeffrey (testing #2165)
-
-#### DEP cert IDs
-
-testing #2165
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2165)
-
-
-### Spicher, Timothy
-
-✓ PA DEP certifiedTesting
-
-Nanty Glo1 certified person
-
-#### Address
-
-* 239 Fords Corner Rd, Nanty Glo, PA
-
-#### Certified individuals
-
-* Spicher, Timothy (testing #3707)
-
-#### DEP cert IDs
-
-testing #3707
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3707)
-
-
-## Which radon mitigation firms near Johnstown are in neighboring counties? (6)
-
-6 PA DEP-certified mitigation firms are based in counties next to Cambria County. Ask each one whether it serves your address in Johnstown.
-
-### Helping Solutions LLC
-
-✓ PA DEP certifiedMitigationTestingBlair County
-
-Altoona2 certified people
-
-#### Address
-
-* 3499 Kettle Rd, Altoona, PA
-
-#### Certified individuals
-
-* Ake, Justin (testing #2854, mitigation #2854)
-* Link, Richard (testing #9075)
-
-#### DEP cert IDs
-
-mitigation #2854 · testing #2854 · testing #3404 · testing #9075
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2854)
-
-
-### Blank, Mathew
-
-✓ PA DEP certifiedMitigationWestmoreland County
-
-Trafford1 certified person
-
-#### Address
-
-* 120 Loyola Ln, Trafford, PA
-
-#### Certified individuals
-
-* Blank, Mathew (mitigation #3696)
-
-#### DEP cert IDs
-
-mitigation #3696
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3696)
-
-
-### Main Street Radon Remediation
-
-✓ PA DEP certifiedMitigationTestingWestmoreland County
-
-Irwin1 certified person
-
-#### Address
-
-* 13610 Lincoln Way, Irwin, PA
-
-#### Certified individuals
-
-* Warhold, Chad (testing #3689, mitigation #3689)
-
-#### DEP cert IDs
-
-mitigation #3689 · mitigation #3690 · testing #3689 · testing #3690
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3689)
-
-
-### Martin, Alexander
-
-✓ PA DEP certifiedMitigationTestingWestmoreland County
-
-New Florence1 certified person
-
-#### Address
-
-* 156 N View Hts, New Florence, PA
-
-#### Certified individuals
-
-* Martin, Alexander (testing #3631, mitigation #3631)
-
-#### DEP cert IDs
-
-mitigation #3631 · testing #3631
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3631)
-
-
-### Petrill, Jerry A.
-
-✓ PA DEP certifiedMitigationWestmoreland County
-
-Greensburg1 certified person
-
-#### Address
-
-* 290 Forbes Trail Rd, Greensburg, PA
-
-#### Certified individuals
-
-* Petrill, Jerry A. (mitigation #1801)
-
-#### DEP cert IDs
-
-mitigation #1801
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1801)
-
-
-### Restoration Contracting Services In
-
-⚠ Name may be cut off in DEP records
-
-✓ PA DEP certifiedMitigationTestingWestmoreland County
-
-New Kensington3 certified people
-
-#### Address
-
-* 720 Anderson St, New Kensington, PA
-
-#### Certified individuals
-
-* Angelini, Kenneth (mitigation #7534)
-* Bonura, Jr., Michael (testing #3219, mitigation #3219)
-* Bonura, Zeke (mitigation #7650)
-
-#### DEP cert IDs
-
-mitigation #3219 · mitigation #3220 · mitigation #7534 · mitigation #7650 · testing #3219
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3219)
-
-
-## Cambria County radon test data
-
-Cambria**43%**
-
-Statewide**37%**
-
-Share of basement tests ≥ 4 pCi/L
-
-**3.4**median basement pCi/L
-
-**16,349**basement tests on record
-
-**#42**of 67 PA counties by share ≥ 4
-
-First floor: **22%** of 1,016 tests ≥ 4 pCi/L, median 1.5
-
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
-
-[All Cambria County listings →](https://radonroster.com/pa/county/cambria/) · [Johnstown radon guide](https://radonroster.com/pa/city/johnstown-pa/radon-guide/)
-
-**Want firms to contact you?**One request to Johnstown mitigators[Request quotes](https://radonroster.com/quotes/?city=johnstown)
-
-## Which cities near Johnstown have radon pages?
-
-[Altoona](https://radonroster.com/pa/city/altoona-pa/) · [Greensburg](https://radonroster.com/pa/city/greensburg-pa/)
-
-Firm data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026; test statistics computed 2026-10-11 from PA DEP's Radon Test Results.
-
-Our advice
-
-## What should I check before hiring a radon pro in Johnstown?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How common is high radon in Johnstown, PA?**
-
-43% of 10,172 basement radon tests with a Johnstown address in PA DEP's records were at or above EPA's 4 pCi/L action level (median 3.5 pCi/L). Statewide the share is 37%. Only a test tells you your home's level.
-
-**Which DEP-certified radon firms are in or near Johnstown?**
-
-Radon Roster lists 2 PA DEP-certified firms based in Johnstown, 2 more elsewhere in Cambria County and 6 mitigation firms in neighboring counties. Check any firm's cert ID in the PA DEP Radon Services Directory or call 800-237-2366.
-
-**What radon level should be fixed?**
-
-EPA recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
-
-**How much does radon mitigation cost near Johnstown?**
-
-We don't have Johnstown-specific price data. PA DEP says most radon mitigation systems typically cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-More guides: [Johnstown radon hiring guide](https://radonroster.com/pa/city/johnstown-pa/radon-guide/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/) · [Free test kits](https://radonroster.com/free-radon-test-kit-pennsylvania/) · [Mitigation in PA](https://radonroster.com/radon-mitigation-pennsylvania/) · [What is radon?](https://radonroster.com/what-is-radon/)
-
-Nearby city pages[Altoona](https://radonroster.com/pa/city/altoona-pa/) · [Greensburg](https://radonroster.com/pa/city/greensburg-pa/)
+- [How to hire a radon firm in Johnstown](https://radonroster.com/pa/city/johnstown-pa/radon-guide/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

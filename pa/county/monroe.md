@@ -1,351 +1,76 @@
 ---
-title: "Radon Testing & Mitigation in Monroe County, PA"
-description: "11 DEP-certified radon firms in Monroe County, PA. 46% of 39,824 basement tests were at or above 4 pCi/L. See DEP cert IDs and contacts."
+title: "Radon Testing in Monroe County, PA: Results & Certified Firms"
+description: "46% of 39,824 basement radon tests in Monroe County, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/county/monroe/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Counties](https://radonroster.com/pa/counties/)›Monroe
+[Pennsylvania](https://radonroster.com/) / [Counties](https://radonroster.com/pa/counties/) / Monroe
 
-# Radon testing & mitigation in Monroe County, PA
+# Radon testing in Monroe County, PA
 
-46% of basement tests here came back at or above 4 pCi/L, well above the statewide 37%. That means about one in 2 homes tested needs a fix.
+11 PA DEP-certified radon firms list a business address in Monroe County; 3 offer mitigation.
 
-## Monroe County radon test data
+Updated Jan 1, 2027
 
-Monroe**46%**
+## Radon test results in Monroe County
 
-Statewide**37%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 39,824 | 46% | 3.6 |
+| First floor | 10,923 | 17% | 1.5 |
 
-Share of basement tests ≥ 4 pCi/L
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes.
 
-**3.6**median basement pCi/L
+By the share of basement tests at or above EPA's action level, Monroe County ranks #34 of 67 Pennsylvania counties. Statewide, 37% of basement tests were high.
 
-**39,824**basement tests on record
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**#34**of 67 PA counties by share ≥ 4
+## Certified radon firms for Monroe County
 
-First floor: **17%** of 10,923 tests ≥ 4 pCi/L, median 1.5
+- [Dewey Kerns](https://radonroster.com/pa/firms/dewey-kerns-f3005/): Testing · Effort · 5.0/5 from 24 Google reviews · Top rated · DEP #3005
+- [Paul Suhrie](https://radonroster.com/pa/firms/paul-suhrie-f2855/): Testing · East Stroudsburg · 4.9/5 from 53 Google reviews · Top rated · DEP #2855
+- [A R M Environmental](https://radonroster.com/pa/firms/a-r-m-environmental-llc-f2303/): Mitigation · Testing · Tannersville · 4.4/5 from 24 Google reviews · DEP #2303
+- [Benjamin Levine](https://radonroster.com/pa/firms/benjamin-levine-f3656/): Mitigation · East Stroudsburg · DEP #3656
+- [Comfortspec Home](https://radonroster.com/pa/firms/comfortspec-home-f8780/): Testing · Brodheadsville · DEP #8780
+- [Housemasters of the Poconos](https://radonroster.com/pa/firms/housemasters-of-the-poconos-f3302/): Testing · Canadensis · DEP #3302
+- [Jeffrey Nicholls](https://radonroster.com/pa/firms/jeffrey-nicholls-f0256/): Testing · Tannersville · DEP #0256
+- [Jeffrey Ronzel](https://radonroster.com/pa/firms/jeffrey-ronzel-f3300/): Testing · Kunkletown · DEP #3300
+- [Matt Abell](https://radonroster.com/pa/firms/matt-abell-f3632/): Mitigation · Testing · Stroudsburg · DEP #3632
+- [Robert Steinmetz](https://radonroster.com/pa/firms/robert-steinmetz-f3480/): Testing · Saylorsburg · DEP #3480
+- [Thomas Schiavone](https://radonroster.com/pa/firms/thomas-schiavone-f3377/): Testing · Stroudsburg · DEP #3377
 
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-**11 DEP-certified firms** have a business address in Monroe County (3 offer mitigation), with 18 certified individuals between them. [Get free quotes](https://radonroster.com/quotes/?county=monroe)
+## Before you hire
 
-[Mitigation3](#mitigation)[Testing8](#testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-## Who installs radon mitigation systems in Monroe County, PA? (3 firms)
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
+If you are selling, Pennsylvania's [seller disclosure form](https://radonroster.com/pa/real-estate-radon-disclosure/) asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
 
-### Levine, Benjamin
+**Get quotes for Monroe County**
 
-✓ PA DEP certifiedMitigation
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-East Stroudsburg1 certified person
+[Get free quotes](https://radonroster.com/quotes/?county=monroe)
 
-#### Address
+## Nearby areas
 
-* 110 Music Center Dr, East Stroudsburg, PA
+- [Stroudsburg](https://radonroster.com/pa/city/stroudsburg-pa/)
+- [Carbon County](https://radonroster.com/pa/county/carbon/)
+- [Lackawanna County](https://radonroster.com/pa/county/lackawanna/)
+- [Luzerne County](https://radonroster.com/pa/county/luzerne/)
+- [Northampton County](https://radonroster.com/pa/county/northampton/)
+- [Pike County](https://radonroster.com/pa/county/pike/)
+- [Wayne County](https://radonroster.com/pa/county/wayne/)
 
-#### Certified individuals
+### Local hiring guides
 
-* Levine, Benjamin (mitigation #3656)
+- [Hiring a radon firm in Stroudsburg](https://radonroster.com/pa/city/stroudsburg-pa/radon-guide/)
 
-#### DEP cert IDs
+## Related guides
 
-mitigation #3656
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3656)
-
-
-### Abell, Matt
-
-✓ PA DEP certifiedMitigationTesting
-
-Stroudsburg1 certified person
-
-#### Address
-
-* 304 Wallace St, Stroudsburg, PA
-
-#### Certified individuals
-
-* Abell, Matt (testing #3632, mitigation #3632)
-
-#### DEP cert IDs
-
-mitigation #3632 · testing #3632
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3632)
-
-
-### A R M Environmental LLC
-
-✓ PA DEP certifiedMitigationTesting
-
-Tannersville2 certified people
-
-#### Address
-
-* P O Box 733, Tannersville, PA
-
-#### Certified individuals
-
-* Gibson, Garhett (testing #9080, mitigation #7687)
-* Gibson, Gregory (testing #2303, mitigation #2303)
-
-#### DEP cert IDs
-
-mitigation #2303 · mitigation #2439 · mitigation #7687 · testing #2303 · testing #2439 · testing #9080
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2303)
-
-
-## Where can I get radon testing in Monroe County, PA? (8 firms)
-
-Want to test your own home first? If you have never tested, you may qualify for a [free radon test kit in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/).
-
-### Comfortspec Home
-
-⚠ Name may be cut off in DEP records
-
-✓ PA DEP certifiedTesting
-
-Brodheadsville1 certified person
-
-#### Address
-
-* 2222 Route 115, Brodheadsville, PA
-
-#### Certified individuals
-
-* Williams, Ronald (testing #8780)
-
-#### DEP cert IDs
-
-testing #8780
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/WebTestAlpha.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F8780)
-
-
-### Housemasters Of The Poconos
-
-✓ PA DEP certifiedTesting
-
-Canadensis7 certified people
-
-#### Address
-
-* 129 Ironwood Road, Canadensis, PA
-
-#### Certified individuals
-
-* Costenbader, Richard R. (testing #8977)
-* Deesch, Sarah (testing #9058)
-* Guth, Nicole (testing #8975)
-* Martoccio, Brian N. (testing #8976)
-* Mortola, Naomi (testing #9057)
-* Slusher, Jr., Robert (testing #3302)
-* Weber, Gary (testing #8979)
-
-#### DEP cert IDs
-
-testing #3302 · testing #3533 · testing #8975 · testing #8976 · testing #8977 · testing #8979 · testing #9057 · testing #9058
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3302)
-
-
-### Suhrie, Paul
-
-✓ PA DEP certifiedTesting
-
-East Stroudsburg1 certified person
-
-#### Address
-
-* 2648 Majestic Ct, East Stroudsburg, PA
-
-#### Certified individuals
-
-* Suhrie, Paul (testing #2855)
-
-#### DEP cert IDs
-
-testing #2855
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2855)
-
-
-### Kerns, Dewey
-
-✓ PA DEP certifiedTesting
-
-Effort1 certified person
-
-#### Address
-
-* Po Box 263, Effort, PA
-
-#### Certified individuals
-
-* Kerns, Dewey (testing #3005)
-
-#### DEP cert IDs
-
-testing #3005
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3005)
-
-
-### Ronzel, Jeffrey
-
-✓ PA DEP certifiedTesting
-
-Kunkletown1 certified person
-
-#### Address
-
-* 1248 Greenway Ln, Kunkletown, PA
-
-#### Certified individuals
-
-* Ronzel, Jeffrey (testing #3300)
-
-#### DEP cert IDs
-
-testing #3300
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3300)
-
-
-### Steinmetz, Robert
-
-✓ PA DEP certifiedTesting
-
-Saylorsburg1 certified person
-
-#### Address
-
-* 1514 Hickory Court, Saylorsburg, PA
-
-#### Certified individuals
-
-* Steinmetz, Robert (testing #3480)
-
-#### DEP cert IDs
-
-testing #3480
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3480)
-
-
-### Schiavone, Thomas
-
-✓ PA DEP certifiedTesting
-
-Stroudsburg1 certified person
-
-#### Address
-
-* 8090 Running Valley Rd, Stroudsburg, PA
-
-#### Certified individuals
-
-* Schiavone, Thomas (testing #3377)
-
-#### DEP cert IDs
-
-testing #3377
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3377)
-
-
-### Nicholls, Jeffrey
-
-✓ PA DEP certifiedTesting
-
-Tannersville1 certified person
-
-#### Address
-
-* Po Box 300, Tannersville, PA
-
-#### Certified individuals
-
-* Nicholls, Jeffrey (testing #0256)
-
-#### DEP cert IDs
-
-testing #0256
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F0256)
-
-
-## Which counties border Monroe County, PA?
-
-[Carbon](https://radonroster.com/pa/county/carbon/) (2 firms) · [Lackawanna](https://radonroster.com/pa/county/lackawanna/) (9 firms) · [Luzerne](https://radonroster.com/pa/county/luzerne/) (13 firms) · [Northampton](https://radonroster.com/pa/county/northampton/) (7 firms) · [Pike](https://radonroster.com/pa/county/pike/) (7 firms) · [Wayne](https://radonroster.com/pa/county/wayne/) (4 firms). Firms often serve across county lines.
-
-Adjacency from U.S. Census Bureau county adjacency file.
-
-## Which Monroe County cities have Radon Roster hiring guides?
-
-[Stroudsburg](https://radonroster.com/pa/city/stroudsburg-pa/) ([guide](https://radonroster.com/pa/city/stroudsburg-pa/radon-guide/))
-
-## How do I hire a radon pro in Monroe County, PA?
-
-With 46% of 39,824 basement tests at or above 4 pCi/L (above the 37% statewide share), Monroe County has 3 DEP-certified mitigation firms based locally.
-
-* **Verify:** check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory), ask for the DEP ID ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call 800-237-2366.
-* **Typical cost:** $800-$1,200 for a mitigation system, national range from the [HomeAdvisor cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-radon-gas/).
-* **Selling or buying:** PA's seller disclosure form asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
-
-Detailed local guides: [How to find a radon expert in Stroudsburg](https://radonroster.com/pa/city/stroudsburg-pa/radon-guide/)
-
-## Frequently asked questions
-
-**How many certified radon mitigation firms are in Monroe County?**
-
-3 DEP-certified firms offering mitigation and 11 certified radon firms in total list a business address in Monroe County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Monroe County radon tests are high?**
-
-46% of 39,824 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 3.6 pCi/L.
-
-**How much does radon mitigation cost in Monroe County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-**Want firms to contact you?**One request to Monroe mitigators[Request quotes](https://radonroster.com/quotes/?county=monroe)
-
-Data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026. Guides: [What is radon?](https://radonroster.com/what-is-radon/) · [Testing vs mitigation](https://radonroster.com/testing-vs-mitigation/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/)
-
-Our advice
-
-## What should I check before hiring a radon pro in Monroe?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How many certified radon mitigation firms are in Monroe County?**
-
-3 DEP-certified firms offering mitigation and 11 certified radon firms in total list a business address in Monroe County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Monroe County radon tests are high?**
-
-46% of 39,824 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 3.6 pCi/L.
-
-**How much does radon mitigation cost in Monroe County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
+- [Testing versus mitigation](https://radonroster.com/testing-vs-mitigation/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

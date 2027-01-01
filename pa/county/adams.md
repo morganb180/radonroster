@@ -1,245 +1,77 @@
 ---
-title: "Radon Testing & Mitigation in Adams County, PA"
-description: "6 DEP-certified radon firms in Adams County, PA. 44% of 16,668 basement tests were at or above 4 pCi/L. See DEP cert IDs and contacts."
+title: "Radon Testing in Adams County, PA: Results & Certified Firms"
+description: "44% of 16,668 basement radon tests in Adams County, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/county/adams/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Counties](https://radonroster.com/pa/counties/)›Adams
+[Pennsylvania](https://radonroster.com/) / [Counties](https://radonroster.com/pa/counties/) / Adams
 
-# Radon testing & mitigation in Adams County, PA
+# Radon testing in Adams County, PA
 
-44% of basement tests here came back at or above 4 pCi/L, above the statewide 37%. That means about one in 2 homes tested needs a fix.
+6 PA DEP-certified radon firms list a business address in Adams County; 1 offers mitigation.
 
-## Adams County radon test data
+Updated Jan 1, 2027
 
-Adams**44%**
+## Radon test results in Adams County
 
-Statewide**37%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 16,668 | 44% | 3.4 |
+| First floor | 2,785 | 17% | 1.4 |
 
-Share of basement tests ≥ 4 pCi/L
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes.
 
-**3.4**median basement pCi/L
+By the share of basement tests at or above EPA's action level, Adams County ranks #40 of 67 Pennsylvania counties. Statewide, 37% of basement tests were high.
 
-**16,668**basement tests on record
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**#40**of 67 PA counties by share ≥ 4
+## Certified radon firms for Adams County
 
-First floor: **17%** of 2,785 tests ≥ 4 pCi/L, median 1.4
+- [Top Dawg Inspections](https://radonroster.com/pa/firms/top-dawg-inspections-f2985/): Testing · Gettysburg · 4.8/5 from 74 Google reviews · Top rated · DEP #2985
+- [Radon Protection Services of Gettysburg](https://radonroster.com/pa/firms/radon-protection-services-of-gettysburg-f0275/): Mitigation · Testing · Gettysburg · 5.0/5 from 4 Google reviews · DEP #0275
+- [Mason Dixon Home](https://radonroster.com/pa/firms/mason-dixon-home-f8304/): Testing · Gettysburg · 5.0/5 from 2 Google reviews · DEP #8304
+- [Darrell Barrick](https://radonroster.com/pa/firms/darrell-barrick-f3623/): Testing · Hanover · DEP #3623
+- [S.A.F.E. Inspection Services](https://radonroster.com/pa/firms/s-a-f-e-inspection-services-llc-f2193/): Testing · East Berlin · DEP #2193
+- [Travis Henline](https://radonroster.com/pa/firms/travis-henline-f3760/): Testing · Aspers · DEP #3760
 
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
+### Mitigation firms in nearby counties
 
-**6 DEP-certified firms** have a business address in Adams County (1 offer mitigation), with 12 certified individuals between them. [Get free quotes](https://radonroster.com/quotes/?county=adams)
+- [Precision Inspections & Radon Solutions](https://radonroster.com/pa/firms/precision-inspections-and-radon-solutions-f2404/): Mitigation · Testing · Mechanicsburg · Cumberland County · 5.0/5 from 102 Google reviews · Top rated · DEP #2404
+- [American Radon Solutions](https://radonroster.com/pa/firms/american-radon-solutions-inc-f1418/): Mitigation · Camp Hill · Cumberland County · 5.0/5 from 46 Google reviews · Top rated · DEP #1418
+- [The Mitigator](https://radonroster.com/pa/firms/seymour-levine-f2735/): Mitigation · Testing · Central Pennsylvania · 5.0/5 from 34 Google reviews · Top rated · DEP #2735
+- [Jooik Ro](https://radonroster.com/pa/firms/jooik-ro-f2760/): Mitigation · Testing · Carlisle · Cumberland County · 5.0/5 from 16 Google reviews · DEP #2760
+- [Absolute Radon Mitigation](https://radonroster.com/pa/firms/absolute-radon-mitigation-llc-f1965/): Mitigation · Testing · York · York County · 4.2/5 from 25 Google reviews · DEP #1965
+- [Mike Sheely](https://radonroster.com/pa/firms/mike-sheely-f2691/): Mitigation · Enola · Cumberland County · 4.0/5 from 35 Google reviews · DEP #2691
 
-[Mitigation1](#mitigation)[Testing5](#testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-## Who installs radon mitigation systems in Adams County, PA? (1 firm)
+## Before you hire
 
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-### Radon Protection Services Of Gettysburg
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-✓ PA DEP certifiedMitigationTesting
+If you are selling, Pennsylvania's [seller disclosure form](https://radonroster.com/pa/real-estate-radon-disclosure/) asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
 
-Gettysburg5 certified people
+**Get quotes for Adams County**
 
-#### Address
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-* 282 Longstreet Dr, Gettysburg, PA
+[Get free quotes](https://radonroster.com/quotes/?county=adams)
 
-#### Certified individuals
+## Nearby areas
 
-* Anderson, Robert (testing #1688, mitigation #1688)
-* Caruso, John (testing #8714)
-* Giuffreda, Matthew (testing #9120)
-* Giuffreda, Matthew P. (mitigation #7624)
-* Gorman, Steven (testing #9067)
+- [Gettysburg](https://radonroster.com/pa/city/gettysburg-pa/)
+- [Cumberland County](https://radonroster.com/pa/county/cumberland/)
+- [Franklin County](https://radonroster.com/pa/county/franklin/)
+- [York County](https://radonroster.com/pa/county/york/)
 
-#### DEP cert IDs
+### Local hiring guides
 
-mitigation #0275 · mitigation #1688 · mitigation #7624 · testing #0275 · testing #1688 · testing #8714 · testing #9067 · testing #9120
+- [Hiring a radon firm in Gettysburg](https://radonroster.com/pa/city/gettysburg-pa/radon-guide/)
 
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F0275)
+## Related guides
 
-
-## Where can I get radon testing in Adams County, PA? (5 firms)
-
-Want to test your own home first? If you have never tested, you may qualify for a [free radon test kit in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/).
-
-### Henline, Travis
-
-✓ PA DEP certifiedTesting
-
-Aspers1 certified person
-
-#### Address
-
-* 105A Rice Ln, Aspers, PA
-
-#### Certified individuals
-
-* Henline, Travis (testing #3760)
-
-#### DEP cert IDs
-
-testing #3760
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3760)
-
-
-### S.A.F.E. Inspection Services, LLC
-
-✓ PA DEP certifiedTesting
-
-East Berlin2 certified people
-
-#### Address
-
-* Po Box 343, East Berlin, PA
-
-#### Certified individuals
-
-* Condon, Jeremy (testing #8642)
-* Feeser, Scott (testing #2193)
-
-#### DEP cert IDs
-
-testing #2193 · testing #3013 · testing #8642
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/WebTestAlpha.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2193)
-
-
-### Mason Dixon Home
-
-⚠ Name may be cut off in DEP records
-
-✓ PA DEP certifiedTesting
-
-Gettysburg1 certified person
-
-#### Address
-
-* 282 Longstreet Dr, Gettysburg, PA
-
-#### Certified individuals
-
-* Anderson, Robert (testing #8304)
-
-#### DEP cert IDs
-
-testing #8304
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/WebTestAlpha.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F8304)
-
-
-### Top Dawg Inspections
-
-✓ PA DEP certifiedTesting
-
-Gettysburg2 certified people
-
-#### Address
-
-* 817 Storms Store Rd, Gettysburg, PA
-
-#### Certified individuals
-
-* Clugston, Devrynn (testing #9046)
-* Lyons, Winfield (testing #2985)
-
-#### DEP cert IDs
-
-testing #2985 · testing #2996 · testing #9046
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2985)
-
-
-### Barrick, Darrell
-
-✓ PA DEP certifiedTesting
-
-Hanover1 certified person
-
-#### Address
-
-* 37 Knisley Dr, Hanover, PA
-
-#### Certified individuals
-
-* Barrick, Darrell (testing #3623)
-
-#### DEP cert IDs
-
-testing #3623
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3623)
-
-
-## Which counties border Adams County, PA?
-
-[Cumberland](https://radonroster.com/pa/county/cumberland/) (6 firms) · [Franklin](https://radonroster.com/pa/county/franklin/) (5 firms) · [York](https://radonroster.com/pa/county/york/) (8 firms). Firms often serve across county lines.
-
-Adjacency from U.S. Census Bureau county adjacency file.
-
-## Which Adams County cities have Radon Roster hiring guides?
-
-[Gettysburg](https://radonroster.com/pa/city/gettysburg-pa/) ([guide](https://radonroster.com/pa/city/gettysburg-pa/radon-guide/))
-
-## How do I hire a radon pro in Adams County, PA?
-
-With 44% of 16,668 basement tests at or above 4 pCi/L (above the 37% statewide share), Adams County has 1 DEP-certified mitigation firm based locally.
-
-* **Verify:** check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory), ask for the DEP ID ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call 800-237-2366.
-* **Typical cost:** $800-$1,200 for a mitigation system, national range from the [HomeAdvisor cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-radon-gas/).
-* **Selling or buying:** PA's seller disclosure form asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
-
-Detailed local guides: [How to find a radon expert in Gettysburg](https://radonroster.com/pa/city/gettysburg-pa/radon-guide/)
-
-## Frequently asked questions
-
-**How many certified radon mitigation firms are in Adams County?**
-
-1 DEP-certified firms offering mitigation and 6 certified radon firms in total list a business address in Adams County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Adams County radon tests are high?**
-
-44% of 16,668 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 3.4 pCi/L.
-
-**How much does radon mitigation cost in Adams County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-**Want firms to contact you?**One request to Adams mitigators[Request quotes](https://radonroster.com/quotes/?county=adams)
-
-Data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026. Guides: [What is radon?](https://radonroster.com/what-is-radon/) · [Testing vs mitigation](https://radonroster.com/testing-vs-mitigation/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/)
-
-Our advice
-
-## What should I check before hiring a radon pro in Adams?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How many certified radon mitigation firms are in Adams County?**
-
-1 DEP-certified firms offering mitigation and 6 certified radon firms in total list a business address in Adams County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Adams County radon tests are high?**
-
-44% of 16,668 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 3.4 pCi/L.
-
-**How much does radon mitigation cost in Adams County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
+- [Testing versus mitigation](https://radonroster.com/testing-vs-mitigation/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

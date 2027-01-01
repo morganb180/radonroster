@@ -1,257 +1,70 @@
 ---
-title: "Radon Testing & Mitigation in Pike County, PA | Radon Roster"
-description: "7 DEP-certified radon firms in Pike County, PA. 38% of 21,604 basement tests were at or above 4 pCi/L. See DEP cert IDs and contacts."
+title: "Radon Testing in Pike County, PA: Results & Certified Firms"
+description: "38% of 21,604 basement radon tests in Pike County, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/county/pike/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Counties](https://radonroster.com/pa/counties/)›Pike
+[Pennsylvania](https://radonroster.com/) / [Counties](https://radonroster.com/pa/counties/) / Pike
 
-# Radon testing & mitigation in Pike County, PA
+# Radon testing in Pike County, PA
 
-38% of basement tests here came back at or above 4 pCi/L, about level with the statewide 37%. That means about one in 3 homes tested needs a fix.
+7 PA DEP-certified radon firms list a business address in Pike County; 1 offers mitigation.
 
-## Pike County radon test data
+Updated Jan 1, 2027
 
-Pike**38%**
+## Radon test results in Pike County
 
-Statewide**37%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 21,604 | 38% | 2.9 |
+| First floor | 6,846 | 13% | 1.3 |
 
-Share of basement tests ≥ 4 pCi/L
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes.
 
-**2.9**median basement pCi/L
+By the share of basement tests at or above EPA's action level, Pike County ranks #50 of 67 Pennsylvania counties. Statewide, 37% of basement tests were high.
 
-**21,604**basement tests on record
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**#50**of 67 PA counties by share ≥ 4
+## Certified radon firms for Pike County
 
-First floor: **13%** of 6,846 tests ≥ 4 pCi/L, median 1.3
+- [Precise Home](https://radonroster.com/pa/firms/precise-home-f2189/): Testing · Hawley · 5.0/5 from 352 Google reviews · Top rated · DEP #2189
+- [Precise Home Inspections](https://radonroster.com/pa/firms/precise-home-inspections-llc-f2817/): Testing · Lords Valley · 5.0/5 from 352 Google reviews · Top rated · DEP #2817
+- [Randy Knesnik](https://radonroster.com/pa/firms/randy-knesnik-f1880/): Mitigation · Milford · 5.0/5 from 7 Google reviews · DEP #1880
+- [GBC Nova Group](https://radonroster.com/pa/firms/gbc-nova-group-f3551/): Testing · Shohola · DEP #3551
+- [Matthew Cline](https://radonroster.com/pa/firms/matthew-cline-f3508/): Testing · Matamoras · DEP #3508
+- [Ronald Moraski](https://radonroster.com/pa/firms/ronald-moraski-f3236/): Testing · Tafton · DEP #3236
+- [Sean Minogue](https://radonroster.com/pa/firms/sean-minogue-f3495/): Testing · Dingmans Ferry · DEP #3495
 
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
+### Mitigation firms in nearby counties
 
-**7 DEP-certified firms** have a business address in Pike County (1 offer mitigation), with 12 certified individuals between them. [Get free quotes](https://radonroster.com/quotes/?county=pike)
+- [Northern Radon Solutions](https://radonroster.com/pa/firms/northern-radon-solutions-f3370/): Mitigation · Honesdale · Wayne County · 5.0/5 from 10 Google reviews · DEP #3370
+- [A R M Environmental](https://radonroster.com/pa/firms/a-r-m-environmental-llc-f2303/): Mitigation · Testing · Tannersville · Monroe County · 4.4/5 from 24 Google reviews · DEP #2303
+- [Benjamin Levine](https://radonroster.com/pa/firms/benjamin-levine-f3656/): Mitigation · East Stroudsburg · Monroe County · DEP #3656
+- [Matt Abell](https://radonroster.com/pa/firms/matt-abell-f3632/): Mitigation · Testing · Stroudsburg · Monroe County · DEP #3632
 
-[Mitigation1](#mitigation)[Testing6](#testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-## Who installs radon mitigation systems in Pike County, PA? (1 firm)
+## Before you hire
 
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-### Knesnik, Randy
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-✓ PA DEP certifiedMitigation
+If you are selling, Pennsylvania's [seller disclosure form](https://radonroster.com/pa/real-estate-radon-disclosure/) asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
 
-Milford1 certified person
+**Get quotes for Pike County**
 
-#### Address
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-* 413 Long Meadow Rd, Milford, PA
+[Get free quotes](https://radonroster.com/quotes/?county=pike)
 
-#### Certified individuals
+## Nearby areas
 
-* Knesnik, Randy (mitigation #1880)
+- [Monroe County](https://radonroster.com/pa/county/monroe/)
+- [Wayne County](https://radonroster.com/pa/county/wayne/)
 
-#### DEP cert IDs
+## Related guides
 
-mitigation #1880
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1880)
-
-
-## Where can I get radon testing in Pike County, PA? (6 firms)
-
-Want to test your own home first? If you have never tested, you may qualify for a [free radon test kit in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/).
-
-### Minogue, Sean
-
-✓ PA DEP certifiedTesting
-
-Dingmans Ferry1 certified person
-
-#### Address
-
-* 145 Fox Rd, Dingmans Ferry, PA
-
-#### Certified individuals
-
-* Minogue, Sean (testing #3495)
-
-#### DEP cert IDs
-
-testing #3495
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3495)
-
-
-### Precise Home
-
-✓ PA DEP certifiedTesting
-
-Hawley1 certified person
-
-#### Address
-
-* 2901 Hemlock Farms, Hawley, PA
-
-#### Certified individuals
-
-* Schachter, Joel W. (testing #2189)
-
-#### DEP cert IDs
-
-testing #2189
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2189)
-
-
-### Precise Home Inspections, LLC
-
-✓ PA DEP certifiedTesting
-
-Lords Valley1 certified person
-
-#### Address
-
-* 2901 Hemlock Farms, Lords Valley, PA
-
-#### Certified individuals
-
-* Schachter, Flint (testing #8715)
-
-#### DEP cert IDs
-
-testing #2817 · testing #8715
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2817)
-
-
-### Cline, Matthew
-
-✓ PA DEP certifiedTesting
-
-Matamoras1 certified person
-
-#### Address
-
-* 310 Avenue G, Matamoras, PA
-
-#### Certified individuals
-
-* Cline, Matthew (testing #3508)
-
-#### DEP cert IDs
-
-testing #3508
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3508)
-
-
-### Nova Group, Gbc
-
-✓ PA DEP certifiedTesting
-
-Shohola6 certified people
-
-#### Address
-
-* 700 Route 6, Suite 1, Shohola, PA
-
-#### Certified individuals
-
-* Fiorentino-Strawn, Thomas (testing #9061)
-* Galasso, Anthony J (testing #3551)
-* Hamer, Anthony (testing #9140)
-* Nova Group, Gbc (testing #3635)
-* Wright, Ethan (testing #9144)
-* Wroblewski, Madeline (testing #3634)
-
-#### DEP cert IDs
-
-testing #3551 · testing #3634 · testing #3635 · testing #9061 · testing #9140 · testing #9144
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3551)
-
-
-### Moraski, Ronald
-
-✓ PA DEP certifiedTesting
-
-Tafton1 certified person
-
-#### Address
-
-* 104 Deer Path, Tafton, PA
-
-#### Certified individuals
-
-* Moraski, Ronald (testing #3236)
-
-#### DEP cert IDs
-
-testing #3236
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3236)
-
-
-## Which counties border Pike County, PA?
-
-[Monroe](https://radonroster.com/pa/county/monroe/) (11 firms) · [Wayne](https://radonroster.com/pa/county/wayne/) (4 firms). Firms often serve across county lines.
-
-Adjacency from U.S. Census Bureau county adjacency file.
-
-## How do I hire a radon pro in Pike County, PA?
-
-With 38% of 21,604 basement tests at or above 4 pCi/L (near the 37% statewide share), Pike County has 1 DEP-certified mitigation firm based locally.
-
-* **Verify:** check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory), ask for the DEP ID ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call 800-237-2366.
-* **Typical cost:** $800-$1,200 for a mitigation system, national range from the [HomeAdvisor cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-radon-gas/).
-* **Selling or buying:** PA's seller disclosure form asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
-
-## Frequently asked questions
-
-**How many certified radon mitigation firms are in Pike County?**
-
-1 DEP-certified firms offering mitigation and 7 certified radon firms in total list a business address in Pike County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Pike County radon tests are high?**
-
-38% of 21,604 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 2.9 pCi/L.
-
-**How much does radon mitigation cost in Pike County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-**Want firms to contact you?**One request to Pike mitigators[Request quotes](https://radonroster.com/quotes/?county=pike)
-
-Data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026. Guides: [What is radon?](https://radonroster.com/what-is-radon/) · [Testing vs mitigation](https://radonroster.com/testing-vs-mitigation/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/)
-
-Our advice
-
-## What should I check before hiring a radon pro in Pike?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How many certified radon mitigation firms are in Pike County?**
-
-1 DEP-certified firms offering mitigation and 7 certified radon firms in total list a business address in Pike County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Pike County radon tests are high?**
-
-38% of 21,604 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 2.9 pCi/L.
-
-**How much does radon mitigation cost in Pike County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
+- [Testing versus mitigation](https://radonroster.com/testing-vs-mitigation/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)

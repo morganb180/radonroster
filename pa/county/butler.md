@@ -1,379 +1,86 @@
 ---
-title: "Radon Testing & Mitigation in Butler County, PA"
-description: "12 DEP-certified radon firms in Butler County, PA. 47% of 45,628 basement tests were at or above 4 pCi/L. See DEP cert IDs and contacts."
+title: "Radon Testing in Butler County, PA: Results & Certified Firms"
+description: "47% of 45,628 basement radon tests in Butler County, PA were at or above 4 pCi/L. Compare local test results and PA DEP-certified testing and mitigation firms."
 canonical: https://radonroster.com/pa/county/butler/
 ---
 
-[Pennsylvania](https://radonroster.com/)›[Counties](https://radonroster.com/pa/counties/)›Butler
+[Pennsylvania](https://radonroster.com/) / [Counties](https://radonroster.com/pa/counties/) / Butler
 
-# Radon testing & mitigation in Butler County, PA
+# Radon testing in Butler County, PA
 
-47% of basement tests here came back at or above 4 pCi/L, well above the statewide 37%. That means about one in 2 homes tested needs a fix.
+11 PA DEP-certified radon firms list a business address in Butler County; 1 offers mitigation.
 
-## Butler County radon test data
+Updated Jan 1, 2027
 
-Butler**47%**
+## Radon test results in Butler County
 
-Statewide**37%**
+| Level | Tests | ≥ 4 pCi/L | Median pCi/L |
+| --- | ---: | ---: | ---: |
+| Basement | 45,628 | 47% | 3.6 |
+| First floor | 3,207 | 30% | 2.2 |
 
-Share of basement tests ≥ 4 pCi/L
+[PA DEP Radon Test Results](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k), calculated Oct 11, 2026. Counts are tests, including repeat and post-mitigation tests, not homes.
 
-**3.6**median basement pCi/L
+By the share of basement tests at or above EPA's action level, Butler County ranks #32 of 67 Pennsylvania counties. Statewide, 37% of basement tests were high.
 
-**45,628**basement tests on record
+Only a test tells you your own home's level. [EPA](https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean) recommends fixing a home at 4 pCi/L or higher and considering a fix between 2 and 4 pCi/L.
 
-**#32**of 67 PA counties by share ≥ 4
+## Certified radon firms for Butler County
 
-First floor: **30%** of 3,207 tests ≥ 4 pCi/L, median 2.2
+- [Joshua Supik](https://radonroster.com/pa/firms/joshua-supik-f3320/): Testing · Cabot · 5.0/5 from 354 Google reviews · Top rated · DEP #3320
+- [Kennihan Plumbing and Heating](https://radonroster.com/pa/firms/kennihan-plumbing-and-heating-inc-f3535/): Mitigation · Valencia · 4.7/5 from 925 Google reviews · Top rated · DEP #3535
+- [William Staniland](https://radonroster.com/pa/firms/william-staniland-f2734/): Testing · Cranberry Townsh · 5.0/5 from 6 Google reviews · DEP #2734
+- [Brian Kampi](https://radonroster.com/pa/firms/brian-kampi-f2618/): Testing · Mars · 4.3/5 from 12 Google reviews · DEP #2618
+- [Ecs Mid-Atlantic](https://radonroster.com/pa/firms/ecs-mid-atlantic-llc-f3275/): Testing · Cranberry Townsh · 4.0/5 from 4 Google reviews · DEP #3275
+- [Aaron West](https://radonroster.com/pa/firms/aaron-west-f3709/): Testing · Cranberry Townsh · DEP #3709
+- [Amerispec Home In](https://radonroster.com/pa/firms/amerispec-home-in-f8729/): Testing · Harmony · DEP #8729
+- [Cei/Housemaster Home Inspections](https://radonroster.com/pa/firms/cei-housemaster-home-inspections-f1230/): Testing · Cranberry Townsh · DEP #1230
+- [Onega](https://radonroster.com/pa/firms/onega-llc-f2522/): Testing · Harmony · DEP #2522
+- [Richard Barto](https://radonroster.com/pa/firms/richard-barto-f2477/): Testing · Slippery Rock · DEP #2477
+- [Shelbi Ritenour](https://radonroster.com/pa/firms/shelbi-ritenour-f3562/): Testing · Saxonburg · DEP #3562
 
-Source: computed 2026-10-11 from PA DEP's [Radon Test Results, Sept 1986 - Current](https://data.pa.gov/Energy-and-the-Environment/Radon-Test-Results-September-1986-Current-Annual-C/vkjb-sx3k) (data.pa.gov, public domain). Counts tests, not homes: repeat and post-mitigation tests are included. Only a test tells you your home's level.
+### Mitigation firms in nearby counties
 
-**12 DEP-certified firms** have a business address in Butler County (1 offer mitigation), with 25 certified individuals between them. [Get free quotes](https://radonroster.com/quotes/?county=butler)
+- [Alpha Radon](https://radonroster.com/pa/firms/alpha-radon-llc-f3321/): Mitigation · Testing · Aliquippa · Beaver County · 5.0/5 from 209 Google reviews · Top rated · DEP #3322
+- [Jon Shaffer](https://radonroster.com/pa/firms/jon-shaffer-f2499/): Mitigation · Pittsburgh · Allegheny County · 4.0/5 from 1 Google review · DEP #2499
+- [Radon Detection and Control](https://radonroster.com/pa/firms/radon-detection-and-control-f0492/): Mitigation · Testing · South Heights · Beaver County · 3.5/5 from 30 Google reviews · DEP #0492
+- [Brian C. Bacchus](https://radonroster.com/pa/firms/brian-c-bacchus-f1771/): Mitigation · Testing · Wexford · Allegheny County · DEP #1771
+- [Paul Muller](https://radonroster.com/pa/firms/paul-muller-f3326/): Mitigation · Freedom · Beaver County · DEP #3326
+- [Steel City Radon](https://radonroster.com/pa/firms/steel-city-radon-f2002/): Mitigation · Pittsburgh · Allegheny County · DEP #2002
 
-[Mitigation1](#mitigation)[Testing11](#testing)Labs 0Listed here by town, then name; the web page sorts by Google rating · never by payment
+Firm locations and certifications are from PA DEP lists dated Oct 1, 2026. Google ratings are as of Dec 25, 2026; Top rated means 4.5 stars or more from at least 20 reviews. Firms cannot pay to rank higher. Ask whether a firm serves your address.
 
-## Who installs radon mitigation systems in Butler County, PA? (1 firm)
+## Before you hire
 
-Firms certified to install radon reduction systems. Firms that also test are shown here once.
+Check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory) and ask to see its current DEP certification ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call the PA Radon Hotline at 800-237-2366.
 
-### Kennihan Plumbing And Heating Inc
+According to PA DEP, most radon mitigation systems in Pennsylvania cost $800–$1,200; see [what affects the cost](https://radonroster.com/radon-mitigation-cost/). Get at least two written quotes, and retest the home after installation.
 
-✓ PA DEP certifiedMitigation
+If you are selling, Pennsylvania's [seller disclosure form](https://radonroster.com/pa/real-estate-radon-disclosure/) asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
 
-Valencia4 certified people
+**Get quotes for Butler County**
 
-#### Address
+We connect you with up to 3 nearby certified firms. They contact you directly.
 
-* 530 Steiner Bridge Rd, Valencia, PA
+[Get free quotes](https://radonroster.com/quotes/?county=butler)
 
-#### Certified individuals
+## Nearby areas
 
-* Himme, Gregory L. (mitigation #7632)
-* Kennihan, Jerome (mitigation #7719)
-* Kennihan, William (mitigation #3535)
-* Tosi, Zachary C. (mitigation #7630)
+- [Cranberry Township](https://radonroster.com/pa/city/cranberry-township-pa/)
+- [Allegheny County](https://radonroster.com/pa/county/allegheny/)
+- [Armstrong County](https://radonroster.com/pa/county/armstrong/)
+- [Beaver County](https://radonroster.com/pa/county/beaver/)
+- [Clarion County](https://radonroster.com/pa/county/clarion/)
+- [Lawrence County](https://radonroster.com/pa/county/lawrence/)
+- [Mercer County](https://radonroster.com/pa/county/mercer/)
+- [Venango County](https://radonroster.com/pa/county/venango/)
 
-#### DEP cert IDs
+### Local hiring guides
 
-mitigation #3535 · mitigation #3536 · mitigation #7630 · mitigation #7632 · mitigation #7719
+- [Hiring a radon firm in Cranberry Township](https://radonroster.com/pa/city/cranberry-township-pa/radon-guide/)
 
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyMitigation.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3535)
+## Related guides
 
-
-## Where can I get radon testing in Butler County, PA? (11 firms)
-
-Want to test your own home first? If you have never tested, you may qualify for a [free radon test kit in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/).
-
-### Supik, Joshua
-
-✓ PA DEP certifiedTesting
-
-Cabot1 certified person
-
-#### Address
-
-* 144 Wetzel Rd, Cabot, PA
-
-#### Certified individuals
-
-* Supik, Joshua (testing #3320)
-
-#### DEP cert IDs
-
-testing #3320
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3320)
-
-
-### Cei/Housemaster Home Inspections
-
-✓ PA DEP certifiedTesting
-
-Cranberry Townsh8 certified people
-
-#### Address
-
-* 9125 Marshall Rd Ste B12, Cranberry Townsh, PA
-
-#### Certified individuals
-
-* Ayers, Dan (testing #3385)
-* Cilik, Ivan (testing #2873)
-* Crane, Fred (testing #8327)
-* Crane, Kevin (testing #2011)
-* Laporta, Jr., Ronald (testing #3327)
-* Marlier, Steven (testing #9096)
-* Polczynski, Scott (testing #8838)
-* Richardson, Jr., George (testing #8664)
-
-#### DEP cert IDs
-
-testing #1230 · testing #2011 · testing #2012 · testing #2873 · testing #3327 · testing #3385 · testing #8327 · testing #8664 · testing #8838 · testing #9096
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F1230)
-
-
-### Ecs Mid-Atlantic LLC
-
-✓ PA DEP certifiedTesting
-
-Cranberry Townsh3 certified people
-
-#### Address
-
-* 100 E Kensinger Dr, Cranberry Townsh, PA
-
-#### Certified individuals
-
-* Behrens, Brian (testing #3763)
-* Swick, Ariana (testing #9148)
-* Wolf, Jamie (testing #9147)
-
-#### DEP cert IDs
-
-testing #3275 · testing #3763 · testing #9147 · testing #9148
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3275)
-
-
-### Staniland, William
-
-✓ PA DEP certifiedTesting
-
-Cranberry Townsh1 certified person
-
-#### Address
-
-* 706 Russett Meadow Ct, Cranberry Townsh, PA
-
-#### Certified individuals
-
-* Staniland, William (testing #2734)
-
-#### DEP cert IDs
-
-testing #2734
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2734)
-
-
-### West, Aaron
-
-✓ PA DEP certifiedTesting
-
-Cranberry Townsh1 certified person
-
-#### Address
-
-* 1675 Route 228 #1068, Cranberry Townsh, PA
-
-#### Certified individuals
-
-* West, Aaron (testing #3709)
-
-#### DEP cert IDs
-
-testing #3709
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3709)
-
-
-### Amerispec Home In
-
-⚠ Name may be cut off in DEP records
-
-✓ PA DEP certifiedTesting
-
-Harmony3 certified people
-
-#### Address
-
-* 100 Rylie Dr, Harmony, PA
-
-#### Certified individuals
-
-* Campbell, Jason (testing #8896)
-* Onega, Richard N (testing #8729)
-* Peffer, Leonard (testing #8897)
-
-#### DEP cert IDs
-
-testing #8729 · testing #8896 · testing #8897
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf) [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/WebTestAlpha.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F8729)
-
-
-### Onega LLC
-
-✓ PA DEP certifiedTesting
-
-HarmonyCertified firm
-
-#### Address
-
-* 100 Rylie Dr, Harmony, PA
-
-#### Certified individuals
-
-* None listed separately
-
-#### DEP cert IDs
-
-testing #2522
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2522)
-
-
-### Onega LLC
-
-✓ PA DEP certifiedTesting
-
-Harmony1 certified person
-
-#### Address
-
-* 100 Rylie Dr, Harmony, PA
-
-#### Certified individuals
-
-* Onega, Richard (testing #2386)
-
-#### DEP cert IDs
-
-testing #2386
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2386)
-
-
-### Kampi, Brian
-
-✓ PA DEP certifiedTesting
-
-Mars1 certified person
-
-#### Address
-
-* 2175 Ridge Dr, Mars, PA
-
-#### Certified individuals
-
-* Kampi, Brian (testing #2618)
-
-#### DEP cert IDs
-
-testing #2618
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2618)
-
-
-### Ritenour, Shelbi
-
-✓ PA DEP certifiedTesting
-
-Saxonburg1 certified person
-
-#### Address
-
-* 315 Knoch Rd, Saxonburg, PA
-
-#### Certified individuals
-
-* Ritenour, Shelbi (testing #3562)
-
-#### DEP cert IDs
-
-testing #3562
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F3562)
-
-
-### Barto, Richard
-
-✓ PA DEP certifiedTesting
-
-Slippery Rock1 certified person
-
-#### Address
-
-* 112 Shields Ln, Slippery Rock, PA
-
-#### Certified individuals
-
-* Barto, Richard (testing #2477)
-
-#### DEP cert IDs
-
-testing #2477
-
-Source: [DEP list](https://files.dep.state.pa.us/RadiationProtection/RadonDivision/RDPortalFiles/2026/10_01/CountyTest.pdf), retrieved 2026-10-11 · [Claim, correct or remove this listing](https://radonroster.com/claim-listing/?firm=F2477)
-
-
-## Which counties border Butler County, PA?
-
-[Allegheny](https://radonroster.com/pa/county/allegheny/) (44 firms) · [Armstrong](https://radonroster.com/pa/county/armstrong/) (2 firms) · [Beaver](https://radonroster.com/pa/county/beaver/) (6 firms) · [Clarion](https://radonroster.com/pa/county/clarion/) (0 firms) · [Lawrence](https://radonroster.com/pa/county/lawrence/) (2 firms) · [Mercer](https://radonroster.com/pa/county/mercer/) (0 firms) · [Venango](https://radonroster.com/pa/county/venango/) (2 firms). Firms often serve across county lines.
-
-Adjacency from U.S. Census Bureau county adjacency file.
-
-## Which Butler County cities have Radon Roster hiring guides?
-
-[Cranberry Township](https://radonroster.com/pa/city/cranberry-township-pa/) ([guide](https://radonroster.com/pa/city/cranberry-township-pa/radon-guide/))
-
-## How do I hire a radon pro in Butler County, PA?
-
-With 47% of 45,628 basement tests at or above 4 pCi/L (above the 37% statewide share), Butler County has 1 DEP-certified mitigation firm based locally.
-
-* **Verify:** check the firm in the [PA DEP Radon Services Directory](https://www.pa.gov/agencies/dep/programs-and-services/radiation-protection/radon-division/radon-services-directory), ask for the DEP ID ([25 Pa. Code Chapter 240](https://files.dep.state.pa.us/RadiationProtection/BureauOfRadiationProtection/BRPPortalFiles/Chapter_240_2015-04-23.pdf)), or call 800-237-2366.
-* **Typical cost:** $800-$1,200 for a mitigation system, national range from the [HomeAdvisor cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-radon-gas/).
-* **Selling or buying:** PA's seller disclosure form asks about known radon and past tests ([49 Pa. Code § 35.335a](https://www.pacodeandbulletin.gov/secure/pacode/data/049/chapter35/s35.335a.html)).
-
-Detailed local guides: [How to find a radon expert in Cranberry Township](https://radonroster.com/pa/city/cranberry-township-pa/radon-guide/)
-
-## Frequently asked questions
-
-**How many certified radon mitigation firms are in Butler County?**
-
-1 DEP-certified firms offering mitigation and 12 certified radon firms in total list a business address in Butler County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Butler County radon tests are high?**
-
-47% of 45,628 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 3.6 pCi/L.
-
-**How much does radon mitigation cost in Butler County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
-
-**Want firms to contact you?**One request to Butler mitigators[Request quotes](https://radonroster.com/quotes/?county=butler)
-
-Data last verified 2026-10-11 against PA DEP certification lists dated 10/01/2026. Guides: [What is radon?](https://radonroster.com/what-is-radon/) · [Testing vs mitigation](https://radonroster.com/testing-vs-mitigation/) · [Mitigation cost](https://radonroster.com/radon-mitigation-cost/)
-
-Our advice
-
-## What should I check before hiring a radon pro in Butler?
-
-1. Ask for the DEP cert ID and match it to the listing.
-2. Get at least two written quotes for mitigation.
-3. Retest after the system is installed.
-
-PA Radon Hotline **800-237-2366**
-
-Typical mitigation cost
-
-$800–$1,200
-
-PA DEP: most installs. No local price data; quotes vary by foundation type.
-
-[Estimate your cost →](https://radonroster.com/radon-mitigation-cost/)
-
-## Frequently asked questions (added 2026-10-28)
-
-**How many certified radon mitigation firms are in Butler County?**
-
-1 DEP-certified firms offering mitigation and 12 certified radon firms in total list a business address in Butler County (PA DEP lists dated 10/01/2026). Firms from neighboring counties may also serve the area.
-
-**What share of Butler County radon tests are high?**
-
-47% of 45,628 basement tests in PA DEP's records were at or above EPA's 4 pCi/L action level, with a median of 3.6 pCi/L.
-
-**How much does radon mitigation cost in Butler County?**
-
-We don't have county-specific price data. PA DEP says most systems cost $800-$1,200. Get written quotes from DEP-certified mitigators.
+- [Testing versus mitigation](https://radonroster.com/testing-vs-mitigation/)
+- [How to test your home for radon](https://radonroster.com/radon-testing-pennsylvania/)
+- [Free radon test kits in Pennsylvania](https://radonroster.com/free-radon-test-kit-pennsylvania/)
