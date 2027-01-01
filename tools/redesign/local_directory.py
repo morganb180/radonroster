@@ -377,8 +377,8 @@ def render(b, kind, slug):
 
     h = re.sub(r'<script type="application/ld[+]json">(.*?)</script>', fix_ld, h, flags=re.S)
     h = re.sub(r'("dateModified":\s*")[0-9-]+(")', r"\g<1>" + LOCAL_DATE + r"\g<2>", h)
-    h = re.sub(r'<link rel="stylesheet" href="/assets/(?:guide|local-directory)\.css">', "", h)
-    h = h.replace("</head>", '<link rel="stylesheet" href="/assets/guide.css"><link rel="stylesheet" href="/assets/local-directory.css"></head>', 1)
+    h = re.sub(r'<link rel="stylesheet" href="/assets/(?:guide|local-directory)\.css(?:\?v=[0-9]+)?">', "", h)
+    h = h.replace("</head>", '<link rel="stylesheet" href="/assets/guide.css"><link rel="stylesheet" href="/assets/local-directory.css?v=20270101"></head>', 1)
     out = h + "<body>" + b.header("/pa/counties/") + '<main id="main"><article class="guide rl">' + body + "</article></main>" + b.footer() + "</body></html>"
     b.write(path, out)
 
